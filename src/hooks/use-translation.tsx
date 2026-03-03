@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
@@ -13,9 +12,11 @@ type LanguageContextType = {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
+  // Start with a stable default value that matches the server
   const [lang, setLang] = useState<Language>('vi');
 
   useEffect(() => {
+    // Only access localStorage after mount to avoid hydration mismatch
     const saved = localStorage.getItem('app_lang') as Language;
     if (saved && (saved === 'vi' || saved === 'zh')) {
       setLang(saved);
