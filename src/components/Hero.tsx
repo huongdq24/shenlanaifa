@@ -3,12 +3,11 @@
 import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Car, Home, Shield, Router } from 'lucide-react';
 
 export function Hero() {
   const { t } = useTranslation();
-  const heroImg = PlaceHolderImages.find(img => img.id === 'hero-main');
+  const bannerUrl = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539875/banner01_qyiuag.webp";
 
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-slate-50 to-white dark:from-slate-950 dark:to-slate-900 py-12 lg:py-24">
@@ -64,17 +63,15 @@ export function Hero() {
           <div className="flex-1 relative animate-in fade-in slide-in-from-right-8 duration-700 delay-200 w-full">
             <div className="relative w-full aspect-square max-w-sm md:max-w-lg mx-auto">
               <div className="absolute inset-0 bg-gradient-to-tr from-green-100 to-transparent dark:from-green-900/30 rounded-full opacity-50 blur-3xl"></div>
-              {heroImg && (
-                <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden drop-shadow-2xl">
-                  <Image 
-                    src={heroImg.imageUrl} 
-                    alt={heroImg.description} 
-                    fill 
-                    className="object-contain"
-                    data-ai-hint={heroImg.imageHint}
-                  />
-                </div>
-              )}
+              <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden drop-shadow-2xl">
+                <Image 
+                  src={bannerUrl} 
+                  alt="Shenlanaifa Industrial Coating" 
+                  fill 
+                  className="object-contain"
+                  priority
+                />
+              </div>
               <div className="absolute bottom-2 right-2 md:bottom-0 md:right-0 bg-white dark:bg-slate-800 p-3 md:p-4 rounded-xl shadow-lg border-l-4 border-primary z-20 max-w-[150px] md:max-w-[200px] animate-pulse">
                 <p className="text-xs md:text-sm font-bold text-primary">{t.hero.topQuality}</p>
                 <p className="text-[10px] md:text-xs text-muted-foreground">{t.hero.isoCert}</p>
