@@ -1,82 +1,83 @@
-
 'use client';
 
 import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Button } from '@/components/ui/button';
-import { ChevronRight, Cpu, ShieldCheck, Factory } from 'lucide-react';
+import { Car, Home, Shield, Router } from 'lucide-react';
 
 export function Hero() {
   const { t } = useTranslation();
   const heroImg = PlaceHolderImages.find(img => img.id === 'hero-main');
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-primary/5 to-white dark:from-slate-950 dark:to-slate-900 py-20 lg:py-32">
-      <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 translate-x-1/2 pointer-events-none"></div>
+    <section className="relative overflow-hidden bg-gradient-to-b from-slate-50 to-white dark:from-slate-950 dark:to-slate-900 py-16 lg:py-24">
+      <div className="absolute top-0 right-0 w-1/2 h-full bg-gray-100/50 dark:bg-white/5 skew-x-12 transform origin-top-right -z-0"></div>
       <div className="container mx-auto px-4 relative z-10">
-        <div className="flex flex-col lg:flex-row items-center gap-16">
-          <div className="flex-1 space-y-8 animate-in fade-in slide-in-from-left-8 duration-700">
-            <div className="space-y-4">
-              <span className="text-primary font-bold tracking-[0.3em] uppercase text-sm block">{t.hero.subtitle}</span>
-              <h1 className="text-4xl lg:text-6xl font-black text-slate-900 dark:text-white leading-[1.1]">
-                {t.hero.title} <br/>
-                <span className="text-primary">{t.hero.highlight}</span>
-              </h1>
-              <p className="text-lg text-muted-foreground border-l-4 border-secondary pl-4 max-w-xl">
-                {t.hero.description}
-              </p>
-            </div>
+        <div className="flex flex-col lg:flex-row items-center gap-12">
+          <div className="flex-1 space-y-6 animate-in fade-in slide-in-from-left-8 duration-700">
+            <h2 className="text-2xl font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest">{t.hero.subtitle}</h2>
+            <h1 className="text-4xl lg:text-5xl font-extrabold text-primary leading-tight">
+              {t.hero.title} <br/>
+              <span className="text-slate-800 dark:text-white">{t.hero.highlight}</span>
+            </h1>
+            <p className="text-lg text-gray-600 dark:text-gray-300 max-w-xl border-l-4 border-secondary pl-4">
+              {t.hero.description}
+            </p>
 
-            <div className="flex flex-wrap gap-4">
-              <Button className="h-14 px-8 rounded-full text-lg font-bold gap-2 group shadow-xl">
-                {t.hero.ctaPrimary} <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </Button>
-              <Button variant="outline" className="h-14 px-8 rounded-full text-lg font-bold shadow-sm">
-                {t.hero.ctaSecondary}
-              </Button>
-            </div>
-
-            <div className="grid grid-cols-3 gap-6 pt-8 max-w-lg">
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mx-auto mb-2 text-primary group-hover:scale-110 transition-transform">
-                  <Cpu className="w-6 h-6" />
+            <div className="grid grid-cols-4 gap-4 pt-8 max-w-lg">
+              <div className="flex flex-col items-center text-center group cursor-pointer">
+                <div className="w-16 h-16 rounded-full border-2 border-gray-200 dark:border-gray-700 flex items-center justify-center bg-white dark:bg-slate-800 group-hover:border-primary group-hover:text-primary transition-all duration-300 shadow-sm">
+                  <Car className="w-8 h-8" />
                 </div>
-                <span className="text-[10px] font-bold uppercase text-muted-foreground">{t.common.autoElectronics}</span>
+                <span className="text-[10px] mt-2 font-bold uppercase text-slate-600 dark:text-slate-400">
+                  {t.applications.auto}
+                </span>
               </div>
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mx-auto mb-2 text-primary group-hover:scale-110 transition-transform">
-                  <ShieldCheck className="w-6 h-6" />
+              <div className="flex flex-col items-center text-center group cursor-pointer">
+                <div className="w-16 h-16 rounded-full border-2 border-gray-200 dark:border-gray-700 flex items-center justify-center bg-white dark:bg-slate-800 group-hover:border-primary group-hover:text-primary transition-all duration-300 shadow-sm">
+                  <Home className="w-8 h-8" />
                 </div>
-                <span className="text-[10px] font-bold uppercase text-muted-foreground">{t.common.defense}</span>
+                <span className="text-[10px] mt-2 font-bold uppercase text-slate-600 dark:text-slate-400">
+                  {t.common.homeAppliances}
+                </span>
               </div>
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mx-auto mb-2 text-primary group-hover:scale-110 transition-transform">
-                  <Factory className="w-6 h-6" />
+              <div className="flex flex-col items-center text-center group cursor-pointer">
+                <div className="w-16 h-16 rounded-full border-2 border-gray-200 dark:border-gray-700 flex items-center justify-center bg-white dark:bg-slate-800 group-hover:border-primary group-hover:text-primary transition-all duration-300 shadow-sm">
+                  <Shield className="w-8 h-8" />
                 </div>
-                <span className="text-[10px] font-bold uppercase text-muted-foreground">{t.common.telecom}</span>
+                <span className="text-[10px] mt-2 font-bold uppercase text-slate-600 dark:text-slate-400">
+                  {t.common.defense}
+                </span>
+              </div>
+              <div className="flex flex-col items-center text-center group cursor-pointer">
+                <div className="w-16 h-16 rounded-full border-2 border-gray-200 dark:border-gray-700 flex items-center justify-center bg-white dark:bg-slate-800 group-hover:border-primary group-hover:text-primary transition-all duration-300 shadow-sm">
+                  <Router className="w-8 h-8" />
+                </div>
+                <span className="text-[10px] mt-2 font-bold uppercase text-slate-600 dark:text-slate-400">
+                  {t.common.telecom}
+                </span>
               </div>
             </div>
           </div>
 
           <div className="flex-1 relative animate-in fade-in slide-in-from-right-8 duration-700 delay-200">
-            <div className="relative w-full aspect-square max-w-[500px] mx-auto">
-              <div className="absolute inset-0 bg-primary/20 blur-3xl rounded-full opacity-50"></div>
+            <div className="relative w-full aspect-square max-w-lg mx-auto">
+              <div className="absolute inset-0 bg-gradient-to-tr from-green-100 to-transparent dark:from-green-900/30 rounded-full opacity-50 blur-3xl"></div>
               {heroImg && (
-                <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden shadow-2xl border-8 border-white dark:border-slate-800">
+                <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden drop-shadow-2xl">
                   <Image 
                     src={heroImg.imageUrl} 
                     alt={heroImg.description} 
                     fill 
-                    className="object-cover"
+                    className="object-contain"
                     data-ai-hint={heroImg.imageHint}
                   />
                 </div>
               )}
-              <div className="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-xl z-20 border-l-4 border-primary">
-                <p className="text-xs font-black text-primary uppercase mb-1">{t.hero.topQuality}</p>
-                <p className="text-xl font-bold leading-tight">{t.hero.isoCert}</p>
+              <div className="absolute bottom-0 right-0 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-lg border-l-4 border-primary z-20 max-w-[200px] animate-pulse">
+                <p className="text-sm font-bold text-primary">{t.hero.topQuality}</p>
+                <p className="text-xs text-muted-foreground">{t.hero.isoCert}</p>
               </div>
             </div>
           </div>

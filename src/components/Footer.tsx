@@ -1,4 +1,3 @@
-
 'use client';
 
 import React from 'react';
@@ -6,87 +5,71 @@ import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { MapPin, Phone, Mail, Clock, Send, Facebook, Info } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Send } from 'lucide-react';
 
 export function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer id="contact" className="bg-primary text-white pt-20 pb-10">
+    <footer id="contact" className="bg-primary text-white pt-16 pb-8 border-t-4 border-secondary">
       <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-4 gap-12 mb-16">
+        <h2 className="text-center text-2xl font-bold uppercase mb-12 tracking-wider">{t.contact.title}</h2>
+        
+        <div className="grid md:grid-cols-3 gap-12">
+          {/* Address */}
           <div className="space-y-6">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-white rounded flex items-center justify-center text-primary font-bold text-xl">S</div>
-              <h2 className="text-2xl font-bold uppercase tracking-wider">Shenlanaifa</h2>
+            <h3 className="font-bold text-lg uppercase border-b border-white/20 pb-2 mb-4 inline-block">{t.contact.address}</h3>
+            <div className="flex items-start gap-3 text-sm text-green-100">
+              <MapPin className="w-5 h-5 text-secondary shrink-0" />
+              <p>{t.contact.addressText}</p>
             </div>
-            <p className="text-primary-foreground/80 text-sm leading-relaxed">
-              {t.contact.brandDesc}
-            </p>
-            <div className="flex gap-4">
-              <Button variant="outline" size="icon" className="rounded-full border-white/20 bg-white/10 hover:bg-white/20 text-white">
-                <Facebook className="w-4 h-4" />
-              </Button>
-              <Button variant="outline" size="icon" className="rounded-full border-white/20 bg-white/10 hover:bg-white/20 text-white">
-                <Info className="w-4 h-4" />
-              </Button>
+            <div className="flex items-center gap-3 text-sm text-green-100">
+              <Phone className="w-5 h-5 text-secondary shrink-0" />
+              <p>+84 989111312</p>
+            </div>
+            <div className="flex items-center gap-3 text-sm text-green-100">
+              <Mail className="w-5 h-5 text-secondary shrink-0" />
+              <p>shenlanaifa2@gmail.com</p>
             </div>
           </div>
 
-          <div>
-            <h3 className="text-lg font-bold mb-6 flex items-center gap-2">
-              <MapPin className="w-5 h-5 text-secondary" />
-              {t.contact.address}
-            </h3>
-            <p className="text-primary-foreground/80 text-sm leading-relaxed">
-              {t.contact.addressText}
-            </p>
-            <div className="mt-6 space-y-4">
-              <div className="flex items-center gap-3 text-sm">
-                <Phone className="w-4 h-4 text-secondary" />
-                <span>+84 989111312</span>
-              </div>
-              <div className="flex items-center gap-3 text-sm">
-                <Mail className="w-4 h-4 text-secondary" />
-                <span>shenlanaifa2@gmail.com</span>
-              </div>
+          {/* Work Hours */}
+          <div className="space-y-6">
+            <h3 className="font-bold text-lg uppercase border-b border-white/20 pb-2 mb-4 inline-block">{t.contact.workHours}</h3>
+            <div className="flex items-center gap-3 text-sm text-green-100">
+              <Clock className="w-5 h-5 text-secondary shrink-0" />
+              <p>{t.contact.monSat}</p>
+            </div>
+            <div className="flex items-center gap-3 text-sm text-green-100">
+              <Clock className="w-5 h-5 text-secondary shrink-0" />
+              <p>{t.contact.sunday}</p>
             </div>
           </div>
 
-          <div>
-            <h3 className="text-lg font-bold mb-6 flex items-center gap-2">
-              <Clock className="w-5 h-5 text-secondary" />
-              {t.contact.workHours}
-            </h3>
-            <ul className="space-y-3 text-sm text-primary-foreground/80">
-              <li className="flex justify-between">
-                <span>{t.contact.monSat}:</span>
-                <span className="font-medium text-white">{t.contact.workHoursTime}</span>
-              </li>
-              <li className="flex justify-between">
-                <span>{t.contact.sunday}:</span>
-                <span className="font-medium text-white">{t.contact.closed}</span>
-              </li>
-            </ul>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/10">
-            <h3 className="text-lg font-bold mb-4 flex items-center gap-2">
-              <Send className="w-5 h-5 text-secondary" />
-              {t.contact.sendInquiry}
-            </h3>
+          {/* Inquiry Form */}
+          <div className="space-y-4">
+            <h3 className="font-bold text-lg uppercase border-b border-white/20 pb-2 mb-4 inline-block">{t.contact.sendInquiry}</h3>
             <form className="space-y-3">
-              <Input placeholder={t.contact.formName} className="bg-white/5 border-white/10 text-white placeholder:text-white/40 h-10" />
-              <Input placeholder={t.contact.formEmail} className="bg-white/5 border-white/10 text-white placeholder:text-white/40 h-10" />
-              <Textarea placeholder={t.contact.formMsg} className="bg-white/5 border-white/10 text-white placeholder:text-white/40 min-h-[80px]" />
-              <Button className="w-full bg-secondary hover:bg-secondary/90 text-white font-bold h-10">
+              <Input 
+                className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
+                placeholder={t.contact.formName} 
+              />
+              <Input 
+                className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
+                placeholder={t.contact.formEmail} 
+              />
+              <Textarea 
+                className="bg-white text-gray-800 placeholder:text-gray-400 border-none min-h-[80px]" 
+                placeholder={t.contact.formMsg} 
+              />
+              <Button className="w-full bg-secondary hover:bg-secondary/90 text-white font-bold h-10 shadow-lg">
                 {t.contact.formSubmit}
               </Button>
             </form>
           </div>
         </div>
 
-        <div className="pt-8 border-t border-white/10 text-center text-xs text-primary-foreground/40">
+        <div className="mt-16 pt-8 border-t border-white/10 text-center text-xs text-green-200">
           <p>{t.common.copyright}</p>
         </div>
       </div>

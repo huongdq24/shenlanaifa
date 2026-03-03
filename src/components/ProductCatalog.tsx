@@ -1,81 +1,99 @@
-
 'use client';
 
 import React from 'react';
 import { useTranslation } from '@/hooks/use-translation';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Shield, Zap, Droplets, FlaskConical } from 'lucide-react';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function ProductCatalog() {
   const { t } = useTranslation();
+  const certImgs = PlaceHolderImages.filter(img => img.id.startsWith('cert-'));
 
   const products = [
-    { 
-      id: 'uv', 
-      icon: <Zap className="w-10 h-10" />, 
-      data: t.products.uv,
-      color: 'bg-blue-500'
-    },
-    { 
-      id: 'pu', 
-      icon: <Shield className="w-10 h-10" />, 
-      data: t.products.pu,
-      color: 'bg-green-500'
-    },
-    { 
-      id: 'silicone', 
-      icon: <Droplets className="w-10 h-10" />, 
-      data: t.products.silicone,
-      color: 'bg-orange-500'
-    },
-    { 
-      id: 'acrylic', 
-      icon: <FlaskConical className="w-10 h-10" />, 
-      data: t.products.acrylic,
-      color: 'bg-purple-500'
-    }
+    { id: 'uv', data: t.products.uv },
+    { id: 'pu', data: t.products.pu },
+    { id: 'silicone', data: t.products.silicone },
+    { id: 'acrylic', data: t.products.acrylic }
   ];
 
   return (
-    <section id="products" className="py-24 bg-white dark:bg-slate-950">
+    <section id="products" className="py-16 bg-white dark:bg-slate-950">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div className="max-w-xl">
-            <h2 className="text-sm font-bold text-primary uppercase tracking-[0.3em] mb-4">{t.products.sectionSubtitle}</h2>
-            <h3 className="text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
-              {t.products.sectionTitle} <br/><span className="text-primary">{t.products.sectionHighlight}</span>
-            </h3>
-          </div>
-          <p className="text-muted-foreground max-w-sm">
-            {t.products.sectionDesc}
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {products.map((p) => (
-            <Card key={p.id} className="group hover:shadow-2xl transition-all duration-300 border-none bg-slate-50 dark:bg-slate-900 overflow-hidden">
-              <div className={`h-2 w-full ${p.color}`}></div>
-              <CardHeader className="pb-2">
-                <div className={`mb-4 w-16 h-16 rounded-xl flex items-center justify-center text-white ${p.color} shadow-lg group-hover:scale-110 transition-transform duration-300`}>
-                  {p.icon}
-                </div>
-                <Badge variant="outline" className="w-fit mb-2 font-mono text-[10px] opacity-70">
+        <div className="grid lg:grid-cols-12 gap-12">
+          {/* Product List */}
+          <div className="lg:col-span-5 space-y-10">
+            {products.map((p) => (
+              <div key={p.id} className="group cursor-default">
+                <h3 className="text-xl font-bold text-slate-800 dark:text-slate-100 uppercase mb-1 group-hover:text-primary transition-colors">
+                  {p.data.name}
+                </h3>
+                <p className="text-sm text-muted-foreground mb-2 font-mono">
                   {p.data.code}
-                </Badge>
-                <CardTitle className="text-xl group-hover:text-primary transition-colors">{p.data.name}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-sm text-muted-foreground leading-relaxed text-justify">
+                </p>
+                <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed text-justify">
                   {p.data.desc}
                 </p>
-                <div className="mt-6 pt-6 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity">
-                  <span className="text-xs font-bold uppercase tracking-widest text-primary cursor-pointer hover:underline">{t.common.seeDetails}</span>
-                  <div className="h-0.5 w-12 bg-primary"></div>
+                <div className="h-0.5 w-12 bg-secondary mt-4 group-hover:w-full transition-all duration-500"></div>
+              </div>
+            ))}
+          </div>
+
+          {/* Company Intro & Stats */}
+          <div className="lg:col-span-7">
+            <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-8 shadow-sm h-full border border-slate-100 dark:border-slate-800">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="h-10 w-1 bg-primary rounded-full"></div>
+                <div>
+                  <h2 className="text-3xl font-bold uppercase text-slate-800 dark:text-white">
+                    {t.about.sectionSubtitle.split(' ')[0]} <span className="text-primary">{t.about.sectionSubtitle.split(' ')[1]}</span>
+                  </h2>
+                  <p className="text-gray-500 dark:text-gray-400 italic mt-1 font-medium">{t.about.motto}</p>
                 </div>
-              </CardContent>
-            </Card>
-          ))}
+              </div>
+              
+              <h3 className="text-xl font-bold text-primary mb-4">{t.about.title}</h3>
+              
+              <div className="flex flex-col md:flex-row gap-6">
+                <div className="flex-1 text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-4 text-justify">
+                  <p>{t.about.content1}</p>
+                  <p>{t.about.content2}</p>
+                  <p className="font-medium text-primary">{t.contact.brandDesc}</p>
+                </div>
+                
+                <div className="md:w-48 flex flex-col gap-4">
+                  <div className="bg-primary text-white p-4 rounded text-center shadow-lg hover:-translate-y-1 transition-transform duration-300">
+                    <div className="text-3xl font-black mb-1">10+</div>
+                    <div className="text-[10px] uppercase font-bold tracking-wider opacity-90">{t.common.certificates}</div>
+                  </div>
+                  <div className="bg-primary text-white p-4 rounded text-center shadow-lg hover:-translate-y-1 transition-transform duration-300">
+                    <div className="text-3xl font-black mb-1">100+</div>
+                    <div className="text-[10px] uppercase font-bold tracking-wider opacity-90">{t.applications.title}</div>
+                  </div>
+                  <div className="bg-primary text-white p-4 rounded text-center shadow-lg hover:-translate-y-1 transition-transform duration-300">
+                    <div className="text-3xl font-black mb-1">1000+</div>
+                    <div className="text-[10px] uppercase font-bold tracking-wider opacity-90">{t.common.customers}</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Certificates Preview */}
+              <div className="mt-8 grid grid-cols-4 gap-2">
+                {[1, 2, 3, 4].map((i) => (
+                  <div key={i} className="bg-white dark:bg-slate-800 p-1 shadow border border-gray-200 dark:border-gray-700 aspect-[3/4] relative overflow-hidden">
+                    <Image 
+                      src={`https://picsum.photos/seed/${i+50}/300/400`} 
+                      alt="Certificate" 
+                      fill 
+                      className="object-cover" 
+                      data-ai-hint="certificate"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
