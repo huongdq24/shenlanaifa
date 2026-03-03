@@ -8,8 +8,8 @@ import { Textarea } from '@/components/ui/textarea';
 import { MapPin, Phone, Mail, Clock, Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
-// Replace this with your actual Google Apps Script Web App URL
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz_XXXXXXXXX/exec';
+// Updated with the user-provided Google Apps Script Web App URL
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxQiV5qdFS8JypTkgJc2J_XexaNLr5b1UIzUweEdNps1-2UM_oDc-uXdCsIghOP9E_mIw/exec';
 
 export function Footer() {
   const { t } = useTranslation();
@@ -42,8 +42,7 @@ export function Footer() {
 
     try {
       // Note: We use 'no-cors' mode for Google Apps Script to avoid CORS preflight issues
-      // with the redirect that Google uses. However, 'no-cors' means we can't read the response body.
-      // For a better experience, we can try standard fetch if the script is configured correctly.
+      // with the redirect that Google uses. 
       await fetch(SCRIPT_URL, {
         method: 'POST',
         mode: 'no-cors',
