@@ -48,10 +48,10 @@ export default function Home() {
             </div>
             <div className="space-y-8 max-w-5xl mx-auto">
               {[
-                { step: 1, data: t.advantages.one, img: 'https://picsum.photos/seed/adv1/800/600', reverse: false },
-                { step: 2, data: t.advantages.two, img: 'https://picsum.photos/seed/adv2/800/600', reverse: true },
-                { step: 3, data: t.advantages.three, img: 'https://picsum.photos/seed/adv3/800/600', reverse: false },
-                { step: 4, data: t.advantages.four, img: 'https://picsum.photos/seed/adv4/800/600', reverse: true }
+                { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
+                { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
+                { step: 3, data: t.advantages.three, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/4_kf2wum.webp', reverse: false },
+                { step: 4, data: t.advantages.four, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/5_ntymn3.webp', reverse: true }
               ].map((item) => (
                 <div key={item.step} className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group`}>
                   <div className="p-6 md:p-8 md:w-1/2 flex items-start gap-4">
