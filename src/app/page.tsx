@@ -3,12 +3,11 @@
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { ProductCatalog } from '@/components/ProductCatalog';
-import { AIRecommender } from '@/components/AIRecommender';
 import { InnovationSection } from '@/components/InnovationSection';
 import { Footer } from '@/components/Footer';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
-import { ShieldCheck, Leaf, Zap, Shield, HelpCircle, Activity, Users, EyeOff, TrendingUp } from 'lucide-react';
+import { ShieldCheck, Leaf, Zap, Shield, Users, EyeOff, TrendingUp } from 'lucide-react';
 
 export default function Home() {
   const { t } = useTranslation();
@@ -42,9 +41,6 @@ export default function Home() {
              </h2>
           </div>
         </section>
-
-        {/* AI Recommender Section */}
-        <AIRecommender />
 
         {/* Advantages Green Section */}
         <section className="py-20 bg-primary text-white">
