@@ -19,6 +19,14 @@ export const translations = {
       topQuality: 'Sản phẩm chất lượng cao',
       isoCert: 'Phù hợp tiêu chuẩn quốc tế ISO',
     },
+    innovation: {
+      title: 'ĐỔI MỚI CÔNG NGHỆ AI',
+      subtitle: 'Tương lai của ngành vật liệu mới',
+      desc: 'Chúng tôi ứng dụng trí tuệ nhân tạo trong việc mô phỏng và kiểm soát chất lượng bề mặt sơn, đảm bảo độ bao phủ hoàn hảo 100% trên mọi địa hình vi mạch phức tạp.',
+      feature1: 'Mô phỏng 3D vi mạch',
+      feature2: 'Phân tích độ bền thông minh',
+      feature3: 'Tự động hóa sản xuất AI',
+    },
     common: {
       brandSub: 'Vật Liệu Mới',
       yearsExp: 'Năm Kinh Nghiệm',
@@ -175,6 +183,14 @@ export const translations = {
       ctaSecondary: '免费咨询',
       topQuality: '高品质产品',
       isoCert: '符合ISO国际标准',
+    },
+    innovation: {
+      title: 'AI 驱动的技术创新',
+      subtitle: '新材料产业的未来',
+      desc: '我们利用人工智能来模拟和控制涂层质量，确保在任何复杂的电路板地形上实现 100% 的完美覆盖。',
+      feature1: '3D 电路模拟',
+      feature2: '智能耐久性分析',
+      feature3: 'AI 自动化生产',
     },
     common: {
       brandSub: '新材料',

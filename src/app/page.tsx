@@ -4,6 +4,7 @@ import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { ProductCatalog } from '@/components/ProductCatalog';
 import { AIRecommender } from '@/components/AIRecommender';
+import { InnovationSection } from '@/components/InnovationSection';
 import { Footer } from '@/components/Footer';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
@@ -24,45 +25,33 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white">
+    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden">
       <Header />
       <main className="flex-grow">
         <Hero />
         
         <ProductCatalog />
 
+        <InnovationSection />
+
         {/* Quality quote */}
         <section className="py-12 bg-slate-50 dark:bg-slate-900 border-y dark:border-slate-800">
           <div className="container mx-auto px-4 text-center">
-             <h2 className="text-2xl font-bold uppercase tracking-widest text-slate-800 dark:text-white">
+             <h2 className="text-xl md:text-2xl font-bold uppercase tracking-widest text-slate-800 dark:text-white">
                {t.common.qualityQuote}
              </h2>
           </div>
         </section>
 
-        {/* Factory Gallery */}
-        <section className="py-8 bg-white dark:bg-slate-950 overflow-hidden">
-          <div className="flex gap-4 justify-center overflow-x-auto pb-4 px-4 no-scrollbar">
-            {[101, 102, 103, 104].map((seed) => (
-              <div key={seed} className="relative w-64 h-40 flex-shrink-0 rounded-lg overflow-hidden shadow-md group">
-                <Image 
-                  src={`https://picsum.photos/seed/${seed}/640/400`} 
-                  alt="Factory" 
-                  fill 
-                  className="object-cover group-hover:scale-110 transition duration-500" 
-                  data-ai-hint="factory"
-                />
-              </div>
-            ))}
-          </div>
-        </section>
+        {/* AI Recommender Section */}
+        <AIRecommender />
 
         {/* Advantages Green Section */}
         <section className="py-20 bg-primary text-white">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
-              <p className="text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
+              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
+              <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
             </div>
             <div className="space-y-8 max-w-5xl mx-auto">
               {[
@@ -72,14 +61,14 @@ export default function Home() {
                 { step: 4, data: t.advantages.four, img: 'https://picsum.photos/seed/adv4/800/600', reverse: true }
               ].map((item) => (
                 <div key={item.step} className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group`}>
-                  <div className="p-8 md:w-1/2 flex items-start gap-4">
-                    <span className="text-8xl font-black text-white/20 leading-none">{item.step}</span>
+                  <div className="p-6 md:p-8 md:w-1/2 flex items-start gap-4">
+                    <span className="text-6xl md:text-8xl font-black text-white/20 leading-none">{item.step}</span>
                     <div>
                       <h3 className="font-bold text-lg mb-2 text-secondary">{item.data.title}</h3>
                       <p className="text-sm text-gray-200 text-justify leading-relaxed">{item.data.desc}</p>
                     </div>
                   </div>
-                  <div className="md:w-1/2 h-64 md:h-auto relative overflow-hidden">
+                  <div className="md:w-1/2 h-48 md:h-auto relative overflow-hidden">
                     <Image src={item.img} alt={item.data.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" />
                   </div>
                 </div>
@@ -88,14 +77,11 @@ export default function Home() {
           </div>
         </section>
 
-        {/* AI Recommender Section */}
-        <AIRecommender />
-
         {/* Application Grid */}
         <section id="applications" className="py-20 bg-white dark:bg-slate-950">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold uppercase text-primary mb-2">{t.applications.title}</h2>
+              <h2 className="text-2xl md:text-3xl font-bold uppercase text-primary mb-2">{t.applications.title}</h2>
               <p className="text-gray-500 dark:text-gray-400 italic">{t.common.deepUnderstanding}</p>
               <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full"></div>
             </div>
@@ -110,7 +96,7 @@ export default function Home() {
                     data-ai-hint={field.hint}
                   />
                   <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors flex items-end justify-center pb-4">
-                    <span className="text-white font-bold text-xs md:text-sm text-center px-2">{field.title}</span>
+                    <span className="text-white font-bold text-[10px] md:text-sm text-center px-2">{field.title}</span>
                   </div>
                 </div>
               ))}
@@ -121,24 +107,24 @@ export default function Home() {
         {/* Why choose us icons grid (Dark version) */}
         <section className="py-16 bg-primary text-white border-t border-white/10">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold uppercase mb-12 relative inline-block">
+            <h2 className="text-2xl md:text-3xl font-bold uppercase mb-12 relative inline-block">
               {t.advantages.title}
               <span className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-1/2 h-0.5 bg-secondary"></span>
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 max-w-5xl mx-auto">
               {[
-                { icon: <EyeOff className="w-12 h-12" />, label: t.common.transparentLabel },
-                { icon: <ShieldCheck className="w-12 h-12" />, label: t.common.protectChips },
-                { icon: <Leaf className="w-12 h-12" />, label: t.common.ecoLabel },
-                { icon: <Zap className="w-12 h-12" />, label: t.common.fastCureLabel },
-                { icon: <Shield className="w-12 h-12" />, label: t.common.insulationLabel },
-                { icon: <TrendingUp className="w-12 h-12" />, label: t.common.excellentPerformanceLabel },
+                { icon: <EyeOff className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.transparentLabel },
+                { icon: <ShieldCheck className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.protectChips },
+                { icon: <Leaf className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.ecoLabel },
+                { icon: <Zap className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.fastCureLabel },
+                { icon: <Shield className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.insulationLabel },
+                { icon: <TrendingUp className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.excellentPerformanceLabel },
               ].map((item, idx) => (
                 <div key={idx} className="flex flex-col items-center group">
                   <div className="mb-3 text-secondary group-hover:scale-110 transition-transform duration-300">
                     {item.icon}
                   </div>
-                  <h4 className="font-bold text-sm uppercase tracking-wider">{item.label}</h4>
+                  <h4 className="font-bold text-[10px] md:text-sm uppercase tracking-wider">{item.label}</h4>
                 </div>
               ))}
             </div>
@@ -148,7 +134,7 @@ export default function Home() {
         {/* Human Interaction section */}
         <section className="py-20 bg-slate-50 dark:bg-slate-900">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row items-center gap-12 bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm max-w-5xl mx-auto">
+            <div className="flex flex-col md:flex-row items-center gap-12 bg-white dark:bg-slate-800 rounded-2xl p-6 md:p-8 shadow-sm max-w-5xl mx-auto">
               <div className="md:w-1/2 relative h-64 w-full md:h-80 rounded-xl overflow-hidden shadow-lg">
                 <Image 
                   src="https://picsum.photos/seed/team/800/600" 
@@ -160,8 +146,8 @@ export default function Home() {
               </div>
               <div className="md:w-1/2 space-y-6">
                 <div className="flex items-center gap-3 text-primary">
-                  <Users className="w-10 h-10 text-primary" />
-                  <h2 className="text-2xl font-bold uppercase text-slate-800 dark:text-white">{t.common.humanInteraction}</h2>
+                  <Users className="w-8 h-8 md:w-10 md:h-10 text-primary" />
+                  <h2 className="text-xl md:text-2xl font-bold uppercase text-slate-800 dark:text-white">{t.common.humanInteraction}</h2>
                 </div>
                 <ul className="space-y-4">
                   <li>
@@ -186,10 +172,10 @@ export default function Home() {
         <section className="py-16 bg-white dark:bg-slate-950 border-t dark:border-slate-800">
           <div className="container mx-auto px-4 text-center">
             <h3 className="text-xl font-bold text-primary mb-2">{t.common.ourClients}</h3>
-            <p className="text-lg font-bold text-slate-700 dark:text-slate-200 mb-8">{t.common.lookForwardToService}</p>
-            <div className="grid grid-cols-3 md:grid-cols-6 gap-8 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+            <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8">{t.common.lookForwardToService}</p>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 md:gap-8 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
               {['BYD', 'BMZ', 'ROAD ROVER', 'SHINRY', 'EMERSON', 'VERTIV', 'STATE GRID', 'ECOFLOW', 'SRNE', 'GYE', 'KONKA', 'HMD'].map(brand => (
-                <div key={brand} className="font-black text-xl text-gray-400 hover:text-primary transition-colors cursor-default">
+                <div key={brand} className="font-black text-sm md:text-xl text-gray-400 hover:text-primary transition-colors cursor-default">
                   {brand}
                 </div>
               ))}

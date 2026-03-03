@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -6,6 +5,12 @@
       "description": "Industrial Chemicals and Circuit Boards",
       "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200",
       "imageHint": "circuit board"
+    },
+    {
+      "id": "ai-innovation",
+      "description": "AI designing futuristic circuit coatings",
+      "imageUrl": "https://picsum.photos/seed/ai-gen/1200/600",
+      "imageHint": "cyberpunk electronics"
     },
     {
       "id": "cert-1",
