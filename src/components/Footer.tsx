@@ -61,7 +61,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-primary-foreground/80">
               <li className="flex justify-between">
                 <span>{t.contact.monSat}:</span>
-                <span className="font-medium text-white">8:30AM - 5:30PM</span>
+                <span className="font-medium text-white">{t.contact.workHoursTime}</span>
               </li>
               <li className="flex justify-between">
                 <span>{t.contact.sunday}:</span>

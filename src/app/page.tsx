@@ -60,12 +60,12 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-4">
                 {certImg && (
                   <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-lg border-4 border-white dark:border-slate-800">
-                    <Image src={certImg.imageUrl} alt="ISO Certification" fill className="object-cover" />
+                    <Image src={certImg.imageUrl} alt={t.common.isoAlt} fill className="object-cover" />
                   </div>
                 )}
                 {factoryImg && (
                   <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-lg mt-8 border-4 border-white dark:border-slate-800">
-                    <Image src={factoryImg.imageUrl} alt="Factory interior" fill className="object-cover" />
+                    <Image src={factoryImg.imageUrl} alt={t.common.factoryAlt} fill className="object-cover" />
                   </div>
                 )}
               </div>

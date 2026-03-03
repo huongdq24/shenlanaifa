@@ -35,6 +35,8 @@ export const translations = {
       homeAppliances: 'Điện gia dụng',
       category: 'Danh mục',
       copyright: '© 2023 Công Ty TNHH Vật Liệu Mới Shenlanaifa. Bảo lưu mọi quyền.',
+      isoAlt: 'Chứng nhận ISO',
+      factoryAlt: 'Nhà máy hiện đại',
     },
     products: {
       sectionSubtitle: 'Danh mục sản phẩm',
@@ -88,6 +90,7 @@ export const translations = {
       resultTitle: 'Đề xuất từ chuyên gia AI',
       resultSubtitle: 'Dựa trên yêu cầu kỹ thuật của bạn',
       emptyState: 'Nhập thông tin bên trái để nhận đề xuất sản phẩm tối ưu từ chuyên gia AI của chúng tôi.',
+      badge: 'Công nghệ AI',
     },
     contact: {
       title: 'Liên hệ với chúng tôi',
@@ -105,6 +108,7 @@ export const translations = {
       formMsg: 'Nội dung tin nhắn',
       formSubmit: 'Gửi yêu cầu',
       brandDesc: 'Thương hiệu hàng đầu về giải pháp sơn ba chống toàn cầu. 15 năm chuyên tâm kiến tạo và phát triển.',
+      workHoursTime: '8:30AM - 5:30PM',
     }
   },
   zh: {
@@ -140,6 +144,8 @@ export const translations = {
       homeAppliances: '家用电器',
       category: '类别',
       copyright: '© 2023 深圳深蓝乃发新材料有限公司。 版权所有。',
+      isoAlt: 'ISO 认证',
+      factoryAlt: '现代化工厂',
     },
     products: {
       sectionSubtitle: '产品目录',
@@ -193,6 +199,7 @@ export const translations = {
       resultTitle: 'AI 专家建议',
       resultSubtitle: '基于您的技术要求',
       emptyState: '在左侧输入信息，获取我们 AI 专家的最佳产品建议。',
+      badge: 'AI 驱动',
     },
     contact: {
       title: '联系我们',
@@ -209,7 +216,8 @@ export const translations = {
       formEmail: '联系邮箱',
       formMsg: '留言内容',
       formSubmit: '发送请求',
-      brandDesc: '全球三防涂层解决方案领先 brand。15年专注研发与创新。',
+      brandDesc: '全球三防涂层解决方案领先品牌。15年专注研发与创新。',
+      workHoursTime: '8:30AM - 5:30PM',
     }
   }
 };
