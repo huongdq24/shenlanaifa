@@ -10,44 +10,58 @@ export const translations = {
       aiTool: 'Tư vấn AI',
     },
     hero: {
-      subtitle: 'Sơn Tam Chống (Sơn phủ 3 trong 1)',
-      title: 'NGHIÊN CỨU · SẢN XUẤT · KINH DOANH',
-      highlight: 'GIẢI QUYẾT VẤN ĐỀ KHÓ KHĂN',
-      description: 'Trong lĩnh vực bảo vệ bề mặt sản phẩm và linh kiện điện tử cao cấp.',
+      line1: 'SƠN BO MẠCH 3 TRONG 1',
+      line2: 'NGHIÊN CỨU, SẢN XUẤT, KINH DOANH',
+      line3: 'GIẢI QUYẾT VẤN ĐỀ KHÓ KHĂN',
+      line4: 'TRONG BẢO VỆ BỀ MẶT SẢN PHẨM',
       ctaPrimary: 'Khám phá ngay',
-      ctaSecondary: 'Tư vấn miễn phí',
-      topQuality: 'Sản phẩm chất lượng cao',
-      isoCert: 'Phù hợp tiêu chuẩn quốc tế ISO',
+      ctaSecondary: 'Xem Video',
     },
-    innovation: {
-      title: 'ĐỔI MỚI CÔNG NGHỆ AI',
-      subtitle: 'Tương lai của ngành vật liệu mới',
-      desc: 'Chúng tôi ứng dụng trí tuệ nhân tạo trong việc mô phỏng và kiểm soát chất lượng bề mặt sơn, đảm bảo độ bao phủ hoàn hảo 100% trên mọi địa hình vi mạch phức tạp.',
-      feature1: 'Mô phỏng 3D vi mạch',
-      feature2: 'Phân tích độ bền thông minh',
-      feature3: 'Tự động hóa sản xuất AI',
+    applications: {
+      title: 'Lĩnh vực ứng dụng',
+      auto: 'Điện tử ô tô',
+      autoEn: 'Automotive Electronics',
+      home: 'Điện gia dụng',
+      homeEn: 'Home Appliance Industry',
+      defense: 'Công nghiệp quốc phòng',
+      defenseEn: 'Defense Industry',
+      telecom: 'Viễn thông',
+      telecomEn: 'Communication Power Supply',
+      industrial: 'Bo mạch công nghiệp',
+      pcba: 'Mạch PCBA',
+      lighting: 'Chiếu sáng LED',
+      instrument: 'Thiết bị đo lường',
+      storage: 'Thiết bị lưu trữ di động',
+      power: 'Nguồn viễn thông',
+      telecomFull: 'Thiết bị truyền thông'
+    },
+    advantages: {
+      title: 'Ưu điểm vượt trội',
+      one: {
+        title: 'Chất lượng hàng đầu',
+        desc: 'Sản phẩm đạt tiêu chuẩn quốc tế, bảo vệ bo mạch tối ưu trong môi trường khắc nghiệt.'
+      },
+      two: {
+        title: 'Công nghệ tiên tiến',
+        desc: 'Nghiên cứu và phát triển liên tục để mang lại giải pháp phủ bề mặt hiệu quả nhất.'
+      },
+      three: {
+        title: 'Dịch vụ chuyên nghiệp',
+        desc: 'Đội ngũ kỹ thuật hỗ trợ 24/7, phản hồi nhanh chóng mọi yêu cầu của khách hàng.'
+      },
+      four: {
+        title: 'Hợp tác bền vững',
+        desc: 'Chúng tôi cam kết đồng hành lâu dài, mang lại giá trị thực cho đối tác.'
+      }
     },
     common: {
-      brandSub: 'Vật Liệu Mới',
+      brandSub: '深蓝耐发',
       yearsExp: 'Năm Kinh Nghiệm',
       certificates: 'Chứng Nhận',
       customers: 'Khách Hàng',
       seeDetails: 'Xem chi tiết',
-      reason: 'Lý do đề xuất',
-      keyFeatures: 'Tính năng nổi bật',
-      note: 'Lưu ý',
-      autoElectronics: 'Điện tử ô tô',
-      defense: 'Quốc phòng',
-      telecom: 'Viễn thông',
-      homeAppliances: 'Điện gia dụng',
       category: 'Danh mục',
       copyright: '© 2026 Công Ty TNHH Vật Liệu Mới Shenlanaifa. Bảo lưu mọi quyền.',
-      isoAlt: 'Chứng nhận ISO',
-      factoryAlt: 'Nhà máy hiện đại',
-      trust: 'Tin cậy',
-      quality: 'Chất lượng',
-      innovation: 'Sáng tạo',
-      service: 'Dịch vụ',
       qualityQuote: 'CHỈ CÓ CHẤT LƯỢNG TỐT MỚI TẠO NÊN THƯƠNG HIỆU',
       experienceQuote: 'Chuyên tâm canh tác suốt 15 năm',
       deepUnderstanding: 'Thấu hiểu nhu cầu · Hợp tác lâu dài',
@@ -60,18 +74,17 @@ export const translations = {
       professionalEfficiencyDesc: 'Tiết kiệm thời gian, hỗ trợ 7x24 giờ',
       ourClients: 'Khách hàng chúng tôi phục vụ',
       lookForwardToService: 'Mong đợi được phục vụ quý khách',
-      transparentLabel: 'Không màu trong suốt',
-      protectChips: 'Bảo vệ chip điện tử',
+      transparentLabel: 'Trong suốt',
+      protectChips: 'Bảo vệ chip',
       ecoLabel: 'Thân thiện môi trường',
       fastCureLabel: 'Đóng rắn nhanh',
-      insulationLabel: 'Cách điện chống ăn mòn',
-      excellentPerformanceLabel: 'Hiệu suất vượt trội',
+      insulationLabel: 'Cách điện tốt',
+      excellentPerformanceLabel: 'Hiệu suất tuyệt vời',
+      reason: 'Lý do',
+      keyFeatures: 'Tính năng chính',
+      note: 'Ghi chú'
     },
     products: {
-      sectionSubtitle: 'Danh mục sản phẩm',
-      sectionTitle: 'GIẢI PHÁP SƠN PHỦ',
-      sectionHighlight: 'ĐA DẠNG CHUYÊN SÂU',
-      sectionDesc: 'Cung cấp đầy đủ các hệ sơn từ UV, PU đến Silicone đáp ứng mọi tiêu chuẩn khắt khe nhất.',
       uv: {
         name: 'KEO PHỦ UV',
         code: 'UV系列涂覆胶',
@@ -94,42 +107,12 @@ export const translations = {
       },
     },
     about: {
-      sectionSubtitle: 'Về chúng tôi',
       title: 'GIỚI THIỆU CÔNG TY',
       titleFull: 'Công Ty TNHH Vật Liệu Mới Shenlanaifa',
+      sectionSubtitle: 'Về chúng tôi',
       motto: 'Chuyên tâm · Nỗ lực · Đoàn kết · Quyết thắng',
       content1: 'Công ty TNHH Vật liệu mới Shenlanaifa là doanh nghiệp công nghệ cao chuyên nghiên cứu, sản xuất và kinh doanh sơn chống ẩm, chống bụi, chống ăn mòn.',
       content2: 'Chúng tôi sở hữu đội ngũ R&D chuyên nghiệp, hợp tác chặt chẽ với nhiều viện nghiên cứu hóa học, không ngừng nâng cao chất lượng sản phẩm.',
-    },
-    advantages: {
-      title: 'Tại sao chọn chúng tôi',
-      one: {
-        title: 'Thương hiệu hàng đầu · Giá cả cạnh tranh',
-        desc: 'Nhà sản xuất trực tiếp, giá cả hợp lý. 15 năm kinh nghiệm chuyên sâu. Dây chuyền sản xuất và thiết bị kiểm tra hiện đại.',
-      },
-      two: {
-        title: 'Hậu thuẫn vững chắc · Tin cậy tuyệt đối',
-        desc: 'Doanh nghiệp công nghệ cao quốc gia. Đội ngũ tiến sĩ vật liệu mới từ nước ngoài. Đối tác tin cậy của nhiều tập đoàn Fortune 500.',
-      },
-      three: {
-        title: 'Công nghệ tiên tiến · Đảm bảo chất lượng',
-        desc: 'Nhiều bằng sáng chế độc quyền. Phòng thí nghiệm độc lập. Đạt chứng nhận ISO9001 và ISO14001.',
-      },
-      four: {
-        title: 'Phản hồi cực nhanh · Hậu mãi tận tâm',
-        desc: 'Hệ thống logistics và hậu mãi hoàn thiện. Phản hồi trong 1 phút, hỗ trợ 24/7. Tư vấn kỹ thuật 1:1 chuyên nghiệp.',
-      }
-    },
-    applications: {
-      title: 'Lĩnh vực ứng dụng',
-      auto: 'Điện tử ô tô',
-      industrial: 'Bo mạch công nghiệp',
-      pcba: 'Mạch PCBA',
-      lighting: 'Chiếu sáng LED',
-      instrument: 'Thiết bị đo lường',
-      storage: 'Thiết bị lưu trữ di động',
-      power: 'Nguồn viễn thông',
-      telecom: 'Thiết bị truyền thông'
     },
     contact: {
       title: 'Liên hệ với chúng tôi',
@@ -151,23 +134,10 @@ export const translations = {
       success: 'Gửi yêu cầu thành công!',
       error: 'Có lỗi xảy ra, vui lòng thử lại sau.'
     },
-    ai: {
-      badge: 'Trợ lý ảo thông minh',
-      title: 'Tư vấn sản phẩm AI',
-      description: 'Nhận đề xuất chuyên nghiệp về loại sơn phủ phù hợp nhất với yêu cầu kỹ thuật của bạn.',
-      appLabel: 'Mô tả ứng dụng',
-      inputPlaceholder: 'Ví dụ: Phủ bảo vệ mạch điều khiển máy giặt trong môi trường ẩm ướt...',
-      envLabel: 'Môi trường làm việc',
-      envPlaceholder: 'Nhiệt độ, hóa chất, độ ẩm...',
-      propLabel: 'Tính chất mong muốn',
-      propPlaceholder: 'Cách điện, trong suốt, khô nhanh...',
-      materialLabel: 'Vật liệu nền',
-      materialPlaceholder: 'PCB, nhựa, kim loại...',
-      submit: 'Phân tích & Đề xuất',
-      loading: 'Đang phân tích...',
-      resultTitle: 'Kết quả tư vấn',
-      resultSubtitle: 'Dựa trên yêu cầu của bạn, chúng tôi đề xuất:',
-      emptyState: 'Nhập thông tin bên trái để nhận đề xuất từ chuyên gia AI.',
+    nav: {
+      products: 'Sản phẩm',
+      applications: 'Ứng dụng',
+      contact: 'Liên hệ',
     }
   },
   zh: {
@@ -179,44 +149,58 @@ export const translations = {
       aiTool: 'AI 咨询',
     },
     hero: {
-      subtitle: '三防漆 (三合一电路板涂层)',
-      title: '研发 · 生产 · 销售',
-      highlight: '解决疑难问题',
-      description: '专注于高端电子元件 and 产品表面的防护涂层。',
+      line1: '三防漆 (三合一电路板涂层)',
+      line2: '研发 · 生产 · 销售',
+      line3: '解决疑难问题',
+      line4: '专注于产品表面防护',
       ctaPrimary: '立即探索',
-      ctaSecondary: '免费咨询',
-      topQuality: '高品质产品',
-      isoCert: '符合ISO国际标准',
+      ctaSecondary: '观看视频',
     },
-    innovation: {
-      title: 'AI 驱动的技术创新',
-      subtitle: '新材料产业的未来',
-      desc: '我们利用人工智能来模拟 and 控制涂层质量，确保在任何复杂的电路板地形上实现 100% 的完美覆盖。',
-      feature1: '3D 电路模拟',
-      feature2: '智能耐久性分析',
-      feature3: 'AI 自动化生产',
+    applications: {
+      title: '产品应用领域',
+      auto: '汽车电子',
+      autoEn: 'Automotive Electronics',
+      home: '家用电器',
+      homeEn: 'Home Appliance Industry',
+      defense: '国防军工',
+      defenseEn: 'Defense Industry',
+      telecom: '通讯设备',
+      telecomEn: 'Communication Power Supply',
+      industrial: '工控主板',
+      pcba: 'PCBA电路板',
+      lighting: 'LED照明',
+      instrument: '仪器仪表',
+      storage: '移动存储设备',
+      power: '通信电源',
+      telecomFull: '通讯设备'
+    },
+    advantages: {
+      title: '核心优势',
+      one: {
+        title: '顶级品质',
+        desc: '产品达到国际标准，在严苛环境下为电路板提供最佳保护。'
+      },
+      two: {
+        title: '先进技术',
+        desc: '持续研发，为您提供最高效的表面涂层解决方案。'
+      },
+      three: {
+        title: '专业服务',
+        desc: '技术团队 24/7 提供支持，快速响应客户的各项需求。'
+      },
+      four: {
+        title: '长久合作',
+        desc: '我们致力于长期陪伴，为合作伙伴创造真实价值。'
+      }
     },
     common: {
-      brandSub: '新材料',
+      brandSub: '深蓝耐发',
       yearsExp: '年经验',
       certificates: '项认证',
       customers: '家客户',
       seeDetails: '查看详情',
-      reason: '推荐理由',
-      keyFeatures: '主要特点',
-      note: '备注',
-      autoElectronics: '汽车电子',
-      defense: '国防军工',
-      telecom: '通信设备',
-      homeAppliances: '家用电器',
       category: '类别',
       copyright: '© 2026 深圳市深蓝耐发新材料有限公司. 版权所有.',
-      isoAlt: 'ISO 认证',
-      factoryAlt: '现代化工厂',
-      trust: '放心信赖',
-      quality: '质量保证',
-      innovation: '持续创新',
-      service: '高效服务',
       qualityQuote: '唯有优良品质才能成就品牌',
       experienceQuote: '专注耕耘十五载',
       deepUnderstanding: '深懂需求 · 长久合作',
@@ -229,18 +213,17 @@ export const translations = {
       professionalEfficiencyDesc: '节省时间，7x24小时支持',
       ourClients: '我们服务的客户',
       lookForwardToService: '期待为您服务',
-      transparentLabel: '无色透明',
-      protectChips: '保护电子芯片',
-      ecoLabel: '绿色环保',
+      transparentLabel: '透明',
+      protectChips: '保护芯片',
+      ecoLabel: '环保',
       fastCureLabel: '快速固化',
-      insulationLabel: '绝缘防腐',
-      excellentPerformanceLabel: '性能卓越',
+      insulationLabel: '绝缘性好',
+      excellentPerformanceLabel: '卓越性能',
+      reason: '原因',
+      keyFeatures: '主要特征',
+      note: '备注'
     },
     products: {
-      sectionSubtitle: '产品目录',
-      sectionTitle: '涂层解决方案',
-      sectionHighlight: '专业多元化',
-      sectionDesc: '提供从 UV、PU 到有机硅的完整涂层体系，满足最严格的标准。',
       uv: {
         name: 'UV三防漆',
         code: 'UV系列涂覆胶',
@@ -263,42 +246,12 @@ export const translations = {
       },
     },
     about: {
-      sectionSubtitle: '关于我们',
       title: '公司简介',
       titleFull: '深圳市深蓝耐发新材料有限公司',
+      sectionSubtitle: '关于我们',
       motto: '专注 · 努力 · 团结 · 决胜',
       content1: '深圳市深蓝耐发新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产 and 销售的高新技术企业。',
       content2: '我们拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力 and 产品质量。',
-    },
-    advantages: {
-      title: '为什么选择我们',
-      one: {
-        title: '一线品牌 · 二线价格',
-        desc: '源头厂家，合理定价。专注三防漆领域15年。拥有先进的生产线 and 检测设备，满足客户对高品质三防漆的需求。',
-      },
-      two: {
-        title: '坚实后盾 · 放心信赖',
-        desc: '国家级高新技术企业，位于省级重点化工园区生产。拥有一批留学归国的新材料博士团队，属行业先锋。是世界500强多家集团值得信赖的三防漆合作伙伴。',
-      },
-      three: {
-        title: '技术先进 · 质量保证',
-        desc: '拥有多项独家发明专利，10余人研发团队及独立实验室。通过ISO9001质量管理体系 and ISO14001环境管理体系认证。拥有先进的生产线 and 检测设备。',
-      },
-      four: {
-        title: '极速响应 · 贴心售后',
-        desc: '完善的物流 and 售后服务体系，让客户完全放心。客服团队1分钟内响应，提供7x24小时在线支持。专业工程师团队提供如“伴侣”般的一对一技术咨询服务。',
-      }
-    },
-    applications: {
-      title: '产品应用领域',
-      auto: '汽车电子',
-      industrial: '工控主板',
-      pcba: 'PCBA电路板',
-      lighting: 'LED照明',
-      instrument: '仪器仪表',
-      storage: '移动存储设备',
-      power: '通信电源',
-      telecom: '通讯设备'
     },
     contact: {
       title: '联系我们',
@@ -320,23 +273,10 @@ export const translations = {
       success: '咨询已成功发送！',
       error: '发生错误，请稍后再试。'
     },
-    ai: {
-      badge: '智能AI助理',
-      title: 'AI 产品推荐',
-      description: '输入您的应用需求，我们的AI专家将为您推荐最合适的涂层解决方案。',
-      appLabel: '应用描述',
-      inputPlaceholder: '例如：在潮湿环境下保护洗衣机控制板...',
-      envLabel: '环境条件',
-      envPlaceholder: '温度、化学接触、湿度...',
-      propLabel: '所需属性',
-      propPlaceholder: '绝缘、透明、快速固化...',
-      materialLabel: '待涂覆材料',
-      materialPlaceholder: 'PCB、塑料、金属...',
-      submit: '分析并推荐',
-      loading: '正在分析...',
-      resultTitle: '咨询结果',
-      resultSubtitle: '根据您的需求，我们推荐：',
-      emptyState: '在左侧输入信息以获取AI专家的建议。',
+    nav: {
+      products: '产品中心',
+      applications: '应用领域',
+      contact: '联系我们',
     }
   }
 };
