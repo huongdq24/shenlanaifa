@@ -15,6 +15,13 @@ export default function Home() {
   const certImg = PlaceHolderImages.find(img => img.id === 'cert-1');
   const factoryImg = PlaceHolderImages.find(img => img.id === 'factory-interior');
 
+  const applicationSectors = [
+    { title: t.common.autoElectronics, hint: 'car interior' },
+    { title: t.common.defense, hint: 'radar system' },
+    { title: t.common.telecom, hint: 'server rack' },
+    { title: t.common.homeAppliances, hint: 'washing machine board' }
+  ];
+
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
@@ -35,7 +42,7 @@ export default function Home() {
                   <p className="text-primary italic font-medium mb-8">
                     {t.about.motto}
                   </p>
-                  <div className="space-y-4 text-muted-foreground leading-relaxed">
+                  <div className="space-y-4 text-muted-foreground leading-relaxed text-justify">
                     <p>{t.about.content1}</p>
                     <p>{t.about.content2}</p>
                   </div>
@@ -83,18 +90,14 @@ export default function Home() {
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {[
-                { title: t.common.autoElectronics, hint: 'car interior' },
-                { title: t.common.defense, hint: 'radar system' },
-                { title: t.common.telecom, hint: 'server rack' },
-                { title: t.common.homeAppliances, hint: 'washing machine board' }
-              ].map((item, idx) => (
+              {applicationSectors.map((item, idx) => (
                 <div key={idx} className="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer">
                   <Image 
                     src={`https://picsum.photos/seed/${idx+100}/600/600`} 
                     alt={item.title} 
                     fill 
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
+                    data-ai-hint={item.hint}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-6">
                     <span className="text-white font-bold text-lg">{item.title}</span>
