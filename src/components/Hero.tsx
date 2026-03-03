@@ -10,7 +10,6 @@ export function Hero() {
   const { t } = useTranslation();
   const pcBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772543630/Gemini_Generated_Image_udvc5rudvc5rudvc_pprp58.png";
   const mobileBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772547302/Gemini_Generated_Image_q04j32q04j32q04j_a5klrw.png";
-  const videoUrl = "https://youtu.be/zCsE8Cz4RjI?t=102";
 
   const appIcons = [
     { icon: <Car />, label: t.applications.auto, labelEn: t.applications.autoEn },
@@ -101,7 +100,7 @@ export function Hero() {
                   asChild 
                   suppressHydrationWarning
                 >
-                  <a href={videoUrl} target="_blank" rel="noopener noreferrer">
+                  <a href="#presentation-video">
                     <Play className="w-5 h-5 md:w-4 md:h-4 fill-current" />
                     {t.hero.ctaSecondary}
                   </a>

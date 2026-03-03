@@ -3,6 +3,7 @@
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { ProductCatalog } from '@/components/ProductCatalog';
+import { VideoSection } from '@/components/VideoSection';
 import { Footer } from '@/components/Footer';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
@@ -39,6 +40,8 @@ export default function Home() {
         <Hero />
         
         <ProductCatalog />
+
+        <VideoSection />
 
         {/* Quality quote */}
         <section className="py-12 bg-slate-50 dark:bg-slate-900 border-y dark:border-slate-800 overflow-hidden">

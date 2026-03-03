@@ -17,6 +17,10 @@ export const translations = {
       ctaPrimary: 'Khám phá ngay',
       ctaSecondary: 'Xem Video',
     },
+    video: {
+      title: 'Giới thiệu sản phẩm',
+      subtitle: 'Xem video quy trình sản xuất và ứng dụng thực tế của Shenlanaifa',
+    },
     applications: {
       title: 'Lĩnh vực ứng dụng',
       auto: 'Điện tử ô tô',
@@ -151,6 +155,10 @@ export const translations = {
       ctaPrimary: '立即探索',
       ctaSecondary: '观看视频',
     },
+    video: {
+      title: '产品介绍',
+      subtitle: '观看深蓝耐发产品生产流程及实际应用视频',
+    },
     applications: {
       title: '产品应用领域',
       auto: '汽车电子',
@@ -220,7 +228,7 @@ export const translations = {
       uv: {
         name: 'UV三防漆',
         code: 'UV系列涂覆胶',
-        desc: '深蓝耐发UV系列涂覆胶是一种透明、低粘度、高性能的涂覆材料，满足电子行业最新要求。UV系列拥有不同粘度的全线产品，满足客户从薄涂到厚涂的不同工艺需求。',
+        desc: '深蓝耐发UV系列涂覆胶是一种透明、低粘度、高性能的涂覆材料，满足电子行业最新要求。UV系列拥有不同粘度的全线产品，满足客户 từ 薄涂到厚涂的不同工艺需求。',
       },
       pu: {
         name: '聚氨酯三防漆',
