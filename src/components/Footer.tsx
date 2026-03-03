@@ -119,6 +119,7 @@ export function Footer() {
                 required
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                suppressHydrationWarning
               />
               <Input 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
@@ -126,6 +127,7 @@ export function Footer() {
                 type="email"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                suppressHydrationWarning
               />
               <Input 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
@@ -133,6 +135,7 @@ export function Footer() {
                 type="tel"
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                suppressHydrationWarning
               />
               <Textarea 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none min-h-[80px]" 
@@ -144,6 +147,7 @@ export function Footer() {
                 type="submit"
                 disabled={loading}
                 className="w-full bg-secondary hover:bg-secondary/90 text-white font-bold h-10 shadow-lg gap-2"
+                suppressHydrationWarning
               >
                 {loading && <Loader2 className="w-4 h-4 animate-spin" />}
                 {t.contact.formSubmit}

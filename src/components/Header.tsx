@@ -46,7 +46,12 @@ export function Header() {
           <div className="hidden md:flex items-center gap-4">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="outline" size="sm" className="gap-2 text-slate-600 dark:text-slate-300 hover:text-primary">
+                <Button 
+                  variant="outline" 
+                  size="sm" 
+                  className="gap-2 text-slate-600 dark:text-slate-300 hover:text-primary"
+                  suppressHydrationWarning
+                >
                   <img 
                     alt={lang === 'zh' ? 'CN' : 'VN'} 
                     className="w-5 h-auto rounded-sm shadow-sm" 
