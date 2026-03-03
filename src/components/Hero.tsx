@@ -8,7 +8,7 @@ import { Car, Cpu, Settings, Radio, Play } from 'lucide-react';
 
 export function Hero() {
   const { t } = useTranslation();
-  const pcBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539875/banner01_qyiuag.webp";
+  const pcBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772543630/Gemini_Generated_Image_udvc5rudvc5rudvc_pprp58.png";
   const mobileBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539875/2_dzzh3x.webp";
   const videoUrl = "https://youtu.be/zCsE8Cz4RjI?t=102";
 
