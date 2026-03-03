@@ -4,7 +4,7 @@
 import React from 'react';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
-import { Globe, Phone, Mail, Menu } from 'lucide-react';
+import { Globe, Phone, Menu } from 'lucide-react';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -22,7 +22,7 @@ export function Header() {
           <div className="w-10 h-10 bg-primary rounded flex items-center justify-center text-white font-bold text-xl">S</div>
           <div className="hidden sm:block">
             <h1 className="font-bold text-lg text-primary leading-none uppercase tracking-wide">Shenlanaifa</h1>
-            <p className="text-[10px] text-muted-foreground uppercase tracking-widest">New Materials</p>
+            <p className="text-[10px] text-muted-foreground uppercase tracking-widest">{t.common.brandSub}</p>
           </div>
         </div>
 

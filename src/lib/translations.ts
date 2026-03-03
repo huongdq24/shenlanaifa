@@ -21,6 +21,7 @@ export const translations = {
       isoCert: 'Chứng nhận Quốc tế ISO',
     },
     common: {
+      brandSub: 'Vật Liệu Mới',
       yearsExp: 'Năm Kinh Nghiệm',
       certificates: 'Chứng Nhận',
       customers: 'Khách Hàng',
@@ -32,6 +33,8 @@ export const translations = {
       defense: 'Quốc phòng',
       telecom: 'Viễn thông',
       homeAppliances: 'Điện gia dụng',
+      category: 'Danh mục',
+      copyright: '© 2023 Công Ty TNHH Vật Liệu Mới Shenlanaifa. Bảo lưu mọi quyền.',
     },
     products: {
       sectionSubtitle: 'Danh mục sản phẩm',
@@ -123,6 +126,7 @@ export const translations = {
       isoCert: 'ISO 国际认证',
     },
     common: {
+      brandSub: '新材料',
       yearsExp: '年经验',
       certificates: '项认证',
       customers: '家客户',
@@ -134,6 +138,8 @@ export const translations = {
       defense: '国防军工',
       telecom: '通信设备',
       homeAppliances: '家用电器',
+      category: '类别',
+      copyright: '© 2023 深圳深蓝乃发新材料有限公司。 版权所有。',
     },
     products: {
       sectionSubtitle: '产品目录',
@@ -203,7 +209,7 @@ export const translations = {
       formEmail: '联系邮箱',
       formMsg: '留言内容',
       formSubmit: '发送请求',
-      brandDesc: '全球三防涂层解决方案领先品牌。15年专注研发与创新。',
+      brandDesc: '全球三防涂层解决方案领先 brand。15年专注研发与创新。',
     }
   }
 };

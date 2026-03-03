@@ -87,7 +87,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/10 text-center text-xs text-primary-foreground/40">
-          <p>© 2023 Công Ty TNHH Vật Liệu Mới Shenlanaifa. All rights reserved.</p>
+          <p>{t.common.copyright}</p>
         </div>
       </div>
     </footer>

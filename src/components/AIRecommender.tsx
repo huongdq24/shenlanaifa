@@ -11,7 +11,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Sparkles, Loader2, CheckCircle2 } from 'lucide-react';
 
 export function AIRecommender() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<ProductRecommendationOutput | null>(null);
 
@@ -26,7 +26,10 @@ export function AIRecommender() {
     e.preventDefault();
     setLoading(true);
     try {
-      const recommendation = await recommendProduct(formData);
+      const recommendation = await recommendProduct({
+        ...formData,
+        language: lang as 'vi' | 'zh'
+      });
       setResult(recommendation);
     } catch (error) {
       console.error(error);
@@ -107,7 +110,7 @@ export function AIRecommender() {
                 <div>
                   <h4 className="text-2xl font-bold text-primary mb-1">{result.recommendedProduct}</h4>
                   <span className="inline-block px-2 py-1 bg-secondary/10 text-secondary rounded text-xs font-bold uppercase tracking-widest">
-                    Category: {result.productCategory}
+                    {t.common.category}: {result.productCategory}
                   </span>
                 </div>
                 
