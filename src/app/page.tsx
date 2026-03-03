@@ -23,7 +23,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden">
+    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden" suppressHydrationWarning>
       <Header />
       <main className="flex-grow">
         <Hero />
@@ -46,12 +46,13 @@ export default function Home() {
               <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
               <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
             </div>
+            
             <div className="space-y-8 max-w-5xl mx-auto">
+              {/* Top 3 Advantages */}
               {[
                 { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
                 { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
                 { step: 3, data: t.advantages.three, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/4_kf2wum.webp', reverse: false },
-                { step: 4, data: t.advantages.four, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/5_ntymn3.webp', reverse: true }
               ].map((item) => (
                 <div key={item.step} className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group`}>
                   <div className="p-6 md:p-8 md:w-1/2 flex items-start gap-4">
@@ -66,6 +67,25 @@ export default function Home() {
                   </div>
                 </div>
               ))}
+
+              {/* Special 4th Advantage - Personnel Image */}
+              <div className="bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col md:flex-row border border-white/20 group">
+                <div className="md:w-1/2 h-64 md:h-80 relative overflow-hidden">
+                  <Image 
+                    src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/5_ntymn3.webp" 
+                    alt={t.advantages.four.title} 
+                    fill 
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700" 
+                  />
+                </div>
+                <div className="p-6 md:p-10 md:w-1/2 flex items-center gap-6">
+                  <span className="text-7xl md:text-9xl font-black text-white/20 leading-none">4</span>
+                  <div>
+                    <h3 className="font-bold text-xl mb-3 text-secondary">{t.advantages.four.title}</h3>
+                    <p className="text-base text-gray-100 text-justify leading-relaxed">{t.advantages.four.desc}</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>
