@@ -21,7 +21,7 @@ export function Footer() {
               <h2 className="text-2xl font-bold uppercase tracking-wider">Shenlanaifa</h2>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
-              Thương hiệu hàng đầu về giải pháp sơn ba chống toàn cầu. 15 năm chuyên tâm kiến tạo và phát triển.
+              {t.contact.brandDesc}
             </p>
             <div className="flex gap-4">
               <Button variant="outline" size="icon" className="rounded-full border-white/20 bg-white/10 hover:bg-white/20 text-white">
@@ -56,16 +56,16 @@ export function Footer() {
           <div>
             <h3 className="text-lg font-bold mb-6 flex items-center gap-2">
               <Clock className="w-5 h-5 text-secondary" />
-              Thời gian làm việc
+              {t.contact.workHours}
             </h3>
             <ul className="space-y-3 text-sm text-primary-foreground/80">
               <li className="flex justify-between">
-                <span>Thứ 2 - Thứ 7:</span>
+                <span>{t.contact.monSat}:</span>
                 <span className="font-medium text-white">8:30AM - 5:30PM</span>
               </li>
               <li className="flex justify-between">
-                <span>Chủ nhật:</span>
-                <span className="font-medium text-white">Nghỉ</span>
+                <span>{t.contact.sunday}:</span>
+                <span className="font-medium text-white">{t.contact.closed}</span>
               </li>
             </ul>
           </div>
@@ -73,7 +73,7 @@ export function Footer() {
           <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/10">
             <h3 className="text-lg font-bold mb-4 flex items-center gap-2">
               <Send className="w-5 h-5 text-secondary" />
-              Gửi yêu cầu
+              {t.contact.sendInquiry}
             </h3>
             <form className="space-y-3">
               <Input placeholder={t.contact.formName} className="bg-white/5 border-white/10 text-white placeholder:text-white/40 h-10" />

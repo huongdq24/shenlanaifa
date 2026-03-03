@@ -52,7 +52,7 @@ export function AIRecommender() {
             <CardContent className="pt-6">
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="space-y-2">
-                  <label className="text-sm font-medium">Mô tả ứng dụng</label>
+                  <label className="text-sm font-medium">{t.ai.appLabel}</label>
                   <Textarea 
                     placeholder={t.ai.inputPlaceholder} 
                     required
@@ -64,7 +64,7 @@ export function AIRecommender() {
                   <div className="space-y-2">
                     <label className="text-sm font-medium">{t.ai.envLabel}</label>
                     <Input 
-                      placeholder="VD: Nhiệt độ cao, ẩm ướt" 
+                      placeholder={t.ai.envPlaceholder} 
                       value={formData.environmentalConditions}
                       onChange={(e) => setFormData({...formData, environmentalConditions: e.target.value})}
                     />
@@ -72,7 +72,7 @@ export function AIRecommender() {
                   <div className="space-y-2">
                     <label className="text-sm font-medium">{t.ai.propLabel}</label>
                     <Input 
-                      placeholder="VD: Trong suốt, nhanh khô" 
+                      placeholder={t.ai.propPlaceholder} 
                       value={formData.desiredProperties}
                       onChange={(e) => setFormData({...formData, desiredProperties: e.target.value})}
                     />
@@ -81,7 +81,7 @@ export function AIRecommender() {
                 <div className="space-y-2">
                   <label className="text-sm font-medium">{t.ai.materialLabel}</label>
                   <Input 
-                    placeholder="VD: PCB, Nhựa, Kim loại" 
+                    placeholder={t.ai.materialPlaceholder} 
                     value={formData.materialToBeCoated}
                     onChange={(e) => setFormData({...formData, materialToBeCoated: e.target.value})}
                   />
@@ -101,7 +101,7 @@ export function AIRecommender() {
                   <CheckCircle2 className="w-6 h-6" />
                   {t.ai.resultTitle}
                 </CardTitle>
-                <CardDescription>Dựa trên yêu cầu kỹ thuật của bạn</CardDescription>
+                <CardDescription>{t.ai.resultSubtitle}</CardDescription>
               </CardHeader>
               <CardContent className="pt-6 space-y-6">
                 <div>
@@ -112,12 +112,12 @@ export function AIRecommender() {
                 </div>
                 
                 <div className="space-y-2">
-                  <h5 className="font-bold">Lý do đề xuất:</h5>
+                  <h5 className="font-bold">{t.common.reason}:</h5>
                   <p className="text-sm leading-relaxed text-muted-foreground">{result.justification}</p>
                 </div>
 
                 <div className="space-y-2">
-                  <h5 className="font-bold">Tính năng nổi bật:</h5>
+                  <h5 className="font-bold">{t.common.keyFeatures}:</h5>
                   <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
                     {result.keyFeatures.map((f, i) => (
                       <li key={i} className="flex items-start gap-2 text-sm">
@@ -130,7 +130,7 @@ export function AIRecommender() {
 
                 {result.notes && (
                   <div className="p-4 bg-muted rounded-lg text-sm italic">
-                    <span className="font-bold not-italic">Lưu ý:</span> {result.notes}
+                    <span className="font-bold not-italic">{t.common.note}:</span> {result.notes}
                   </div>
                 )}
               </CardContent>
@@ -138,7 +138,7 @@ export function AIRecommender() {
           ) : (
             <div className="flex flex-col items-center justify-center text-center p-12 border-2 border-dashed rounded-xl text-muted-foreground">
               <Sparkles className="w-12 h-12 mb-4 opacity-20" />
-              <p>Nhập thông tin bên trái để nhận đề xuất sản phẩm tối ưu từ chuyên gia AI của chúng tôi.</p>
+              <p>{t.ai.emptyState}</p>
             </div>
           )}
         </div>

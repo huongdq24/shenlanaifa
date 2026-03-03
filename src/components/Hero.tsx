@@ -31,10 +31,10 @@ export function Hero() {
 
             <div className="flex flex-wrap gap-4">
               <Button className="h-14 px-8 rounded-full text-lg font-bold gap-2 group shadow-xl">
-                Khám phá ngay <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                {t.hero.ctaPrimary} <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
               <Button variant="outline" className="h-14 px-8 rounded-full text-lg font-bold shadow-sm">
-                Tư vấn miễn phí
+                {t.hero.ctaSecondary}
               </Button>
             </div>
 
@@ -43,19 +43,19 @@ export function Hero() {
                 <div className="w-12 h-12 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mx-auto mb-2 text-primary group-hover:scale-110 transition-transform">
                   <Cpu className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-bold uppercase text-muted-foreground">Điện tử ô tô</span>
+                <span className="text-[10px] font-bold uppercase text-muted-foreground">{t.common.autoElectronics}</span>
               </div>
               <div className="text-center group">
                 <div className="w-12 h-12 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mx-auto mb-2 text-primary group-hover:scale-110 transition-transform">
                   <ShieldCheck className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-bold uppercase text-muted-foreground">Quốc phòng</span>
+                <span className="text-[10px] font-bold uppercase text-muted-foreground">{t.common.defense}</span>
               </div>
               <div className="text-center group">
                 <div className="w-12 h-12 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mx-auto mb-2 text-primary group-hover:scale-110 transition-transform">
                   <Factory className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-bold uppercase text-muted-foreground">Viễn thông</span>
+                <span className="text-[10px] font-bold uppercase text-muted-foreground">{t.common.telecom}</span>
               </div>
             </div>
           </div>
@@ -75,8 +75,8 @@ export function Hero() {
                 </div>
               )}
               <div className="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-xl z-20 border-l-4 border-primary">
-                <p className="text-xs font-black text-primary uppercase mb-1">Top Quality</p>
-                <p className="text-xl font-bold leading-tight">Chứng nhận <br/>Quốc tế ISO</p>
+                <p className="text-xs font-black text-primary uppercase mb-1">{t.hero.topQuality}</p>
+                <p className="text-xl font-bold leading-tight">{t.hero.isoCert}</p>
               </div>
             </div>
           </div>

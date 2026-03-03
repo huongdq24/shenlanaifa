@@ -42,13 +42,13 @@ export function ProductCatalog() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-xl">
-            <h2 className="text-sm font-bold text-primary uppercase tracking-[0.3em] mb-4">Product Catalog</h2>
+            <h2 className="text-sm font-bold text-primary uppercase tracking-[0.3em] mb-4">{t.products.sectionSubtitle}</h2>
             <h3 className="text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
-              GIẢI PHÁP SƠN PHỦ <br/><span className="text-primary">ĐA DẠNG CHUYÊN SÂU</span>
+              {t.products.sectionTitle} <br/><span className="text-primary">{t.products.sectionHighlight}</span>
             </h3>
           </div>
           <p className="text-muted-foreground max-w-sm">
-            Cung cấp đầy đủ các hệ sơn từ UV, PU đến Silicone đáp ứng mọi tiêu chuẩn khắt khe nhất.
+            {t.products.sectionDesc}
           </p>
         </div>
 
@@ -70,7 +70,7 @@ export function ProductCatalog() {
                   {p.data.desc}
                 </p>
                 <div className="mt-6 pt-6 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity">
-                  <span className="text-xs font-bold uppercase tracking-widest text-primary cursor-pointer hover:underline">Xem chi tiết</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-primary cursor-pointer hover:underline">{t.common.seeDetails}</span>
                   <div className="h-0.5 w-12 bg-primary"></div>
                 </div>
               </CardContent>
