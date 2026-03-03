@@ -3,44 +3,26 @@
     {
       "id": "hero-main",
       "description": "Industrial Chemicals and Circuit Boards",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200",
-      "imageHint": "circuit board"
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBvRugcC9ygLXFcgaujsWQiRfdJ8WLRqL2YLK63d7yJYtsY3hzxreA5DQhODR-qJ9Ca6JFn6DJCY95JnksAqxdUOQiNipy9Z280DBIhBJOg8BeLK_SsC0vfH9KhYfHE7fLmcz-PWjXJpMWAgTIIVEMTfpCrqsCLNUTx0gnGw95ayg7QvbnVtv92pHXL6HzrTk7xCAU88EYzSBqyG_z0EP1KE-C6VJwXNGqSLbapqG4AeBLK2lm1h8gUC5v0JqekppIaWezg3nlA23nb",
+      "imageHint": "industrial chemicals"
     },
     {
       "id": "ai-innovation",
       "description": "AI designing futuristic circuit coatings",
-      "imageUrl": "https://picsum.photos/seed/ai-gen/1200/600",
-      "imageHint": "cyberpunk electronics"
+      "imageUrl": "https://picsum.photos/seed/ai-gen/1200/800",
+      "imageHint": "artificial intelligence"
     },
     {
       "id": "cert-1",
       "description": "ISO Certification document",
-      "imageUrl": "https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&q=80&w=400",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDdM7WZO51JpICyTI4joFPmVvMoqo_B9rGNHT4mmgWhqpta-omVYvDr92SJ__W3YmNsQnHOhJ1HeK5JMnhQrdzR7KEsm_We5jTRvMe5HkdCTRZRLn0jXTm6JkXtDUR80ObfvJno0EmSp6KFFLWoELksJkuMc2Tn9UkCGLgTKuEc1996tLJzdoWC_QhkWRR51KLDPZbIgdgNiHcJ7tH8lfv_qlT6KQULfVI2rxzmd3yh6cZvu2NRdveal-nHqo5Dq-GenzfaGNZsZqAn",
       "imageHint": "certificate"
     },
     {
       "id": "factory-interior",
       "description": "Modern Factory Interior",
-      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAt7Kv9r-BntHi3pXfr_afaQXq1BTyY4Ol3GC8FWGL26xmRjr8Y_WDQpTbp6OLjWAjfebmBj8pznydbORBXx1lZ-b-G7lXVMWlizUJ0dQ4qtS0YrNUiZphLi-Pj4ixZOInZVZgp-WKaqAt8hs6O_OHAhaLR-ypsSnMMkCxEYk6RcEwgWegI7Go1OtN-PkL2KKaFmyeEVrzqeifgXk4MYCrocsMYCaMNZwG05coOApPNZzLBl5utEGRzL1HBljHpxHPQFZpqVZGxSYrw",
       "imageHint": "factory"
-    },
-    {
-      "id": "lab-equipment",
-      "description": "High-tech Lab Equipment",
-      "imageUrl": "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&q=80&w=800",
-      "imageHint": "laboratory"
-    },
-    {
-      "id": "car-electronics",
-      "description": "Automotive Electronics",
-      "imageUrl": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=800",
-      "imageHint": "car dashboard"
-    },
-    {
-      "id": "telecom-power",
-      "description": "Telecom Power Infrastructure",
-      "imageUrl": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&q=80&w=800",
-      "imageHint": "telecom tower"
     }
   ]
 }

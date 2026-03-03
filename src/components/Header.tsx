@@ -28,10 +28,16 @@ export function Header() {
 
         <div className="flex items-center gap-4">
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-6">
+          <nav className="hidden md:flex items-center gap-6 mr-6">
+            <a href="#products" className="text-sm font-medium hover:text-primary transition-colors">{t.nav.products}</a>
+            <a href="#applications" className="text-sm font-medium hover:text-primary transition-colors">{t.nav.applications}</a>
+            <a href="#contact" className="text-sm font-medium hover:text-primary transition-colors">{t.nav.contact}</a>
+          </nav>
+
+          <div className="hidden md:flex items-center gap-4">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="sm" className="gap-2 text-slate-600 dark:text-slate-300 hover:text-primary">
+                <Button variant="outline" size="sm" className="gap-2 text-slate-600 dark:text-slate-300 hover:text-primary">
                   <img 
                     alt={lang === 'zh' ? 'CN' : 'VN'} 
                     className="w-5 h-auto rounded-sm shadow-sm" 
@@ -103,7 +109,6 @@ export function Header() {
                   <div className="flex flex-col gap-4">
                     <a href="#products" className="text-lg font-medium hover:text-primary px-2 transition-colors">{t.nav.products}</a>
                     <a href="#applications" className="text-lg font-medium hover:text-primary px-2 transition-colors">{t.nav.applications}</a>
-                    <a href="#ai-tool" className="text-lg font-medium hover:text-primary px-2 transition-colors">{t.nav.aiTool}</a>
                     <a href="#contact" className="text-lg font-medium hover:text-primary px-2 transition-colors">{t.nav.contact}</a>
                   </div>
                 </div>
