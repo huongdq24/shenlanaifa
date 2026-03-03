@@ -27,7 +27,7 @@ export function ProductCatalog() {
             {products.map((p, idx) => (
               <div 
                 key={p.id} 
-                className="group cursor-default animate-in fade-in slide-in-from-left-8 duration-700 fill-mode-both"
+                className="group cursor-default is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-left-8 duration-700 fill-mode-both"
                 style={{ animationDelay: `${idx * 150}ms` }}
               >
                 <h3 className="text-xl font-bold text-slate-800 dark:text-slate-100 uppercase mb-1 group-hover:text-primary transition-colors duration-300">
@@ -45,10 +45,10 @@ export function ProductCatalog() {
           </div>
 
           {/* Company Intro & Stats */}
-          <div className="lg:col-span-7 animate-in fade-in slide-in-from-right-8 duration-1000 fill-mode-both">
+          <div className="lg:col-span-7 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-right-8 duration-1000 fill-mode-both">
             <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-8 shadow-sm h-full border border-slate-100 dark:border-slate-800 hover:shadow-xl transition-shadow duration-500">
               <div className="flex items-center gap-4 mb-6">
-                <div className="h-10 w-1 bg-primary rounded-full animate-in slide-in-from-top duration-1000"></div>
+                <div className="h-10 w-1 bg-primary rounded-full is-visible:animate-in is-visible:slide-in-from-top duration-1000"></div>
                 <div>
                   <h2 className="text-3xl font-bold uppercase text-slate-800 dark:text-white">
                     {t.about.sectionSubtitle.split(' ')[0]} <span className="text-primary">{t.about.sectionSubtitle.split(' ')[1]}</span>
@@ -57,10 +57,10 @@ export function ProductCatalog() {
                 </div>
               </div>
               
-              <h3 className="text-xl font-bold text-primary mb-4 animate-in fade-in duration-700 delay-300">{t.about.title}</h3>
+              <h3 className="text-xl font-bold text-primary mb-4 is-visible:animate-in is-visible:fade-in duration-700 delay-300">{t.about.title}</h3>
               
               <div className="flex flex-col md:flex-row gap-6">
-                <div className="flex-1 text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-4 text-justify animate-in fade-in duration-700 delay-500">
+                <div className="flex-1 text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-4 text-justify is-visible:animate-in is-visible:fade-in duration-700 delay-500">
                   <p>{t.about.content1}</p>
                   <p>{t.about.content2}</p>
                   <p className="font-medium text-primary">{t.contact.brandDesc}</p>
@@ -74,7 +74,7 @@ export function ProductCatalog() {
                   ].map((stat, i) => (
                     <div 
                       key={i} 
-                      className="bg-primary text-white p-4 rounded text-center shadow-lg hover:-translate-y-2 hover:bg-primary/90 transition-all duration-500 animate-in zoom-in-50 duration-500"
+                      className="bg-primary text-white p-4 rounded text-center shadow-lg hover:-translate-y-2 hover:bg-primary/90 transition-all duration-500 is-visible:animate-in is-visible:zoom-in-50 duration-500"
                       style={{ animationDelay: `${700 + i * 150}ms` }}
                     >
                       <div className="text-3xl font-black mb-1">{stat.val}</div>
@@ -89,7 +89,7 @@ export function ProductCatalog() {
                 {[1, 2, 3, 4].map((i) => (
                   <div 
                     key={i} 
-                    className="bg-white dark:bg-slate-800 p-1 shadow-md border border-gray-200 dark:border-gray-700 aspect-[3/4] relative overflow-hidden group/cert animate-in fade-in zoom-in duration-500"
+                    className="bg-white dark:bg-slate-800 p-1 shadow-md border border-gray-200 dark:border-gray-700 aspect-[3/4] relative overflow-hidden group/cert is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500"
                     style={{ animationDelay: `${1200 + i * 100}ms` }}
                   >
                     <Image 
