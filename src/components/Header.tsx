@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
 import { Phone, ChevronDown, Check, Menu, X } from 'lucide-react';
@@ -19,7 +20,15 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full bg-white dark:bg-slate-900 border-b shadow-sm py-4">
       <div className="container mx-auto px-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-gradient-to-br from-secondary to-primary rounded flex items-center justify-center text-white font-bold text-xl">S</div>
+          <div className="relative w-12 h-12">
+            <Image 
+              src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/logo_xf8mj4.webp" 
+              alt="Shenlanaifa Logo" 
+              fill 
+              className="object-contain"
+              priority
+            />
+          </div>
           <div>
             <h1 className="font-bold text-xl text-primary leading-none uppercase tracking-wide">Shenlanaifa</h1>
             <p className="text-[10px] text-muted-foreground uppercase tracking-widest">{t.common.brandSub}</p>
