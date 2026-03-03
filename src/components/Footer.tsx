@@ -1,14 +1,79 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { MapPin, Phone, Mail, Clock, Send } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Loader2 } from 'lucide-react';
+import { useToast } from '@/hooks/use-toast';
+
+// Replace this with your actual Google Apps Script Web App URL
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz_XXXXXXXXX/exec';
 
 export function Footer() {
   const { t } = useTranslation();
+  const { toast } = useToast();
+  const [loading, setLoading] = useState(false);
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    message: ''
+  });
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+
+    // Validation: Name is required, and at least Email or Phone must be provided
+    if (!formData.name.trim()) {
+      return;
+    }
+
+    if (!formData.email.trim() && !formData.phone.trim()) {
+      toast({
+        variant: "destructive",
+        title: t.contact.validationError
+      });
+      return;
+    }
+
+    setLoading(true);
+
+    try {
+      // Note: We use 'no-cors' mode for Google Apps Script to avoid CORS preflight issues
+      // with the redirect that Google uses. However, 'no-cors' means we can't read the response body.
+      // For a better experience, we can try standard fetch if the script is configured correctly.
+      await fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+
+      toast({
+        title: t.contact.success,
+      });
+
+      // Clear form
+      setFormData({
+        name: '',
+        email: '',
+        phone: '',
+        message: ''
+      });
+    } catch (error) {
+      console.error('Submission error:', error);
+      toast({
+        variant: "destructive",
+        title: t.contact.error,
+      });
+    } finally {
+      setLoading(false);
+    }
+  };
 
   return (
     <footer id="contact" className="bg-primary text-white pt-16 pb-8 border-t-4 border-secondary">
@@ -49,20 +114,40 @@ export function Footer() {
           {/* Inquiry Form */}
           <div className="space-y-4">
             <h3 className="font-bold text-lg uppercase border-b border-white/20 pb-2 mb-4 inline-block">{t.contact.sendInquiry}</h3>
-            <form className="space-y-3">
+            <form onSubmit={handleSubmit} className="space-y-3">
               <Input 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
-                placeholder={t.contact.formName} 
+                placeholder={t.contact.formName}
+                required
+                value={formData.name}
+                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               />
               <Input 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
-                placeholder={t.contact.formEmail} 
+                placeholder={t.contact.formEmail}
+                type="email"
+                value={formData.email}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+              />
+              <Input 
+                className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
+                placeholder={t.contact.formPhone}
+                type="tel"
+                value={formData.phone}
+                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               />
               <Textarea 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none min-h-[80px]" 
-                placeholder={t.contact.formMsg} 
+                placeholder={t.contact.formMsg}
+                value={formData.message}
+                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
               />
-              <Button className="w-full bg-secondary hover:bg-secondary/90 text-white font-bold h-10 shadow-lg">
+              <Button 
+                type="submit"
+                disabled={loading}
+                className="w-full bg-secondary hover:bg-secondary/90 text-white font-bold h-10 shadow-lg gap-2"
+              >
+                {loading && <Loader2 className="w-4 h-4 animate-spin" />}
                 {t.contact.formSubmit}
               </Button>
             </form>

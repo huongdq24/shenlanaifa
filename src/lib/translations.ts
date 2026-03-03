@@ -143,9 +143,13 @@ export const translations = {
       sendInquiry: 'Gửi yêu cầu',
       formName: 'Họ và tên',
       formEmail: 'Email liên hệ',
-      formMsg: 'Nội dung tin nhắn',
+      formPhone: 'Số điện thoại',
+      formMsg: 'Nội dung tin nhắn (không bắt buộc)',
       formSubmit: 'Gửi yêu cầu',
       brandDesc: 'Thương hiệu hàng đầu về giải pháp sơn ba chống toàn cầu.',
+      validationError: 'Vui lòng nhập Email hoặc Số điện thoại',
+      success: 'Gửi yêu cầu thành công!',
+      error: 'Có lỗi xảy ra, vui lòng thử lại sau.'
     },
     ai: {
       badge: 'Trợ lý ảo thông minh',
@@ -178,7 +182,7 @@ export const translations = {
       subtitle: '三防漆 (三合一电路板涂层)',
       title: '研发 · 生产 · 销售',
       highlight: '解决疑难问题',
-      description: '专注于高端电子元件和产品表面的防护涂层。',
+      description: '专注于高端电子元件 and 产品表面的防护涂层。',
       ctaPrimary: '立即探索',
       ctaSecondary: '免费咨询',
       topQuality: '高品质产品',
@@ -187,7 +191,7 @@ export const translations = {
     innovation: {
       title: 'AI 驱动的技术创新',
       subtitle: '新材料产业的未来',
-      desc: '我们利用人工智能来模拟和控制涂层质量，确保在任何复杂的电路板地形上实现 100% 的完美覆盖。',
+      desc: '我们利用人工智能来模拟 and 控制涂层质量，确保在任何复杂的电路板地形上实现 100% 的完美覆盖。',
       feature1: '3D 电路模拟',
       feature2: '智能耐久性分析',
       feature3: 'AI 自动化生产',
@@ -245,17 +249,17 @@ export const translations = {
       pu: {
         name: '聚氨酯三防漆',
         code: '聚氨酯系列涂覆胶',
-        desc: '深蓝耐发聚氨酯系列涂覆胶是改性透明的高级电子保护材料，满足电子和机械行业最严格的要求。可在室温和高温下快速固化，气味低，不含苯等芳香族成分。',
+        desc: '深蓝耐发聚氨酯系列涂覆胶是改性透明的高级电子保护材料，满足电子 and 机械行业最严格的要求。可在室温 and 高温下快速固化，气味低，不含苯等芳香族成分。',
       },
       silicone: {
         name: '有机硅三防漆',
         code: '有机硅系列涂覆胶',
-        desc: '深蓝耐发有机硅系列涂覆胶是单组分改性材料，满足电子行业最新要求，可在室温和高温下快速固化。该产品适用于刷涂、喷涂和浸涂等多种工艺。',
+        desc: '深蓝耐发有机硅系列涂覆胶是单组分改性材料，满足电子行业最新要求，可在室温 and 高温下快速固化。该产品适用于刷涂、喷涂 and 浸涂等多种工艺。',
       },
       acrylic: {
         name: '丙烯酸三防漆',
         code: '丙烯酸系列涂覆胶',
-        desc: '深蓝耐发丙烯酸系列涂覆胶是透明改性材料，满足电子行业最新要求，可在室温和高温下快速固化。该产品气味低，不含芳香族成分。',
+        desc: '深蓝耐发丙烯酸系列涂覆胶是透明改性材料，满足电子行业最新要求，可在室温 and 高温下快速固化。该产品气味低，不含芳香族成分。',
       },
     },
     about: {
@@ -263,14 +267,14 @@ export const translations = {
       title: '公司简介',
       titleFull: '深圳市深蓝耐发新材料有限公司',
       motto: '专注 · 努力 · 团结 · 决胜',
-      content1: '深圳市深蓝耐发新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产和销售的高新技术企业。',
+      content1: '深圳市深蓝耐发新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产 and 销售的高新技术企业。',
       content2: '我们拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力 and 产品质量。',
     },
     advantages: {
       title: '为什么选择我们',
       one: {
         title: '一线品牌 · 二线价格',
-        desc: '源头厂家，合理定价。专注三防漆领域15年。拥有先进的生产线和检测设备，满足客户对高品质三防漆的需求。',
+        desc: '源头厂家，合理定价。专注三防漆领域15年。拥有先进的生产线 and 检测设备，满足客户对高品质三防漆的需求。',
       },
       two: {
         title: '坚实后盾 · 放心信赖',
@@ -278,11 +282,11 @@ export const translations = {
       },
       three: {
         title: '技术先进 · 质量保证',
-        desc: '拥有多项独家发明专利，10余人研发团队及独立实验室。通过ISO9001质量管理体系和ISO14001环境管理体系认证。拥有先进的生产线和检测设备。',
+        desc: '拥有多项独家发明专利，10余人研发团队及独立实验室。通过ISO9001质量管理体系 and ISO14001环境管理体系认证。拥有先进的生产线 and 检测设备。',
       },
       four: {
         title: '极速响应 · 贴心售后',
-        desc: '完善的物流和售后服务体系，让客户完全放心。客服团队1分钟内响应，提供7x24小时在线支持。专业工程师团队提供如“伴侣”般的一对一技术咨询服务。',
+        desc: '完善的物流 and 售后服务体系，让客户完全放心。客服团队1分钟内响应，提供7x24小时在线支持。专业工程师团队提供如“伴侣”般的一对一技术咨询服务。',
       }
     },
     applications: {
@@ -308,9 +312,13 @@ export const translations = {
       sendInquiry: '发送咨询',
       formName: '姓名',
       formEmail: '联系邮箱',
-      formMsg: '电话 / 内容',
+      formPhone: '电话号码',
+      formMsg: '电话 / 内容 (可选)',
       formSubmit: '发送',
       brandDesc: '全球领先的三防漆解决方案 brand。',
+      validationError: '请输入邮箱或电话号码',
+      success: '咨询已成功发送！',
+      error: '发生错误，请稍后再试。'
     },
     ai: {
       badge: '智能AI助理',
