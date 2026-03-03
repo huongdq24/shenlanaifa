@@ -74,12 +74,12 @@ export const translations = {
       professionalEfficiencyDesc: 'Tiết kiệm thời gian, hỗ trợ 7x24 giờ',
       ourClients: 'Khách hàng chúng tôi phục vụ',
       lookForwardToService: 'Mong đợi được phục vụ quý khách',
-      transparentLabel: 'Trong suốt',
-      protectChips: 'Bảo vệ chip',
+      transparentLabel: 'Không màu, trong suốt',
+      protectChips: 'Bảo vệ chip điện tử',
       ecoLabel: 'Thân thiện môi trường',
       fastCureLabel: 'Đóng rắn nhanh',
-      insulationLabel: 'Cách điện tốt',
-      excellentPerformanceLabel: 'Hiệu suất tuyệt vời',
+      insulationLabel: 'Cách điện, chống mòn',
+      excellentPerformanceLabel: 'Hiệu suất vượt trội',
       reason: 'Lý do',
       keyFeatures: 'Tính năng chính',
       note: 'Ghi chú'
@@ -133,11 +133,6 @@ export const translations = {
       validationError: 'Vui lòng nhập Email hoặc Số điện thoại',
       success: 'Gửi yêu cầu thành công!',
       error: 'Có lỗi xảy ra, vui lòng thử lại sau.'
-    },
-    nav: {
-      products: 'Sản phẩm',
-      applications: 'Ứng dụng',
-      contact: 'Liên hệ',
     }
   },
   zh: {
@@ -205,20 +200,18 @@ export const translations = {
       experienceQuote: '专注耕耘十五载',
       deepUnderstanding: '深懂需求 · 长久合作',
       humanInteraction: '灵活的人员互动',
-      techAssuranceTitle: '技术保障 · 放心选择',
-      techAssuranceDesc: '实力雄厚，专业团队',
       heartServiceTitle: '用心服务 · 经验丰富',
       heartServiceDesc: '深谙行业，案例丰富',
       professionalEfficiencyTitle: '专业高效 · 及时响应',
       professionalEfficiencyDesc: '节省时间，7x24小时支持',
       ourClients: '我们服务的客户',
       lookForwardToService: '期待为您服务',
-      transparentLabel: '透明',
-      protectChips: '保护芯片',
+      transparentLabel: '无色透明',
+      protectChips: '保护电子芯片',
       ecoLabel: '环保',
       fastCureLabel: '快速固化',
-      insulationLabel: '绝缘性好',
-      excellentPerformanceLabel: '卓越性能',
+      insulationLabel: '绝缘防腐',
+      excellentPerformanceLabel: '性能卓越',
       reason: '原因',
       keyFeatures: '主要特征',
       note: '备注'
@@ -272,11 +265,6 @@ export const translations = {
       validationError: '请输入邮箱或电话号码',
       success: '咨询已成功发送！',
       error: '发生错误，请稍后再试。'
-    },
-    nav: {
-      products: '产品中心',
-      applications: '应用领域',
-      contact: '联系我们',
     }
   }
 };

@@ -126,12 +126,12 @@ export default function Home() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 max-w-5xl mx-auto">
               {[
-                { icon: <EyeOff className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.transparentLabel },
-                { icon: <ShieldCheck className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.protectChips },
-                { icon: <Leaf className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.ecoLabel },
                 { icon: <Zap className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.fastCureLabel },
                 { icon: <Shield className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.insulationLabel },
+                { icon: <ShieldCheck className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.protectChips },
+                { icon: <Leaf className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.ecoLabel },
                 { icon: <TrendingUp className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.excellentPerformanceLabel },
+                { icon: <EyeOff className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.transparentLabel },
               ].map((item, idx) => (
                 <div key={idx} className="flex flex-col items-center group">
                   <div className="mb-3 text-secondary group-hover:scale-110 transition-transform duration-300">
