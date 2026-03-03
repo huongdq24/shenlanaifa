@@ -7,9 +7,19 @@ import { Footer } from '@/components/Footer';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
 import { ShieldCheck, Leaf, Zap, Shield, Users, EyeOff, TrendingUp } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 export default function Home() {
   const { t } = useTranslation();
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 100);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const appFields = [
     { title: t.applications.auto, img: 'https://picsum.photos/seed/app1/600/600', hint: 'car electronics' },
@@ -23,7 +33,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden" suppressHydrationWarning>
+    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden scroll-smooth" suppressHydrationWarning>
       <Header />
       <main className="flex-grow">
         <Hero />
@@ -31,20 +41,20 @@ export default function Home() {
         <ProductCatalog />
 
         {/* Quality quote */}
-        <section className="py-12 bg-slate-50 dark:bg-slate-900 border-y dark:border-slate-800">
+        <section className="py-12 bg-slate-50 dark:bg-slate-900 border-y dark:border-slate-800 overflow-hidden">
           <div className="container mx-auto px-4 text-center">
-             <h2 className="text-xl md:text-2xl font-bold uppercase tracking-widest text-slate-800 dark:text-white">
+             <h2 className="text-xl md:text-2xl font-bold uppercase tracking-widest text-slate-800 dark:text-white animate-in fade-in slide-in-from-bottom-4 duration-1000 fill-mode-both">
                {t.common.qualityQuote}
              </h2>
           </div>
         </section>
 
         {/* Advantages Green Section */}
-        <section className="py-20 bg-primary text-white">
+        <section className="py-20 bg-primary text-white relative">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
-              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
-              <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
+              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2 animate-in fade-in slide-in-from-bottom duration-700 fill-mode-both">{t.about.titleFull}</h2>
+              <p className="text-lg md:text-xl text-green-100 font-light animate-in fade-in slide-in-from-bottom duration-700 delay-200 fill-mode-both">{t.common.experienceQuote}</p>
             </div>
             
             <div className="space-y-8 max-w-5xl mx-auto">
@@ -53,35 +63,39 @@ export default function Home() {
                 { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
                 { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
                 { step: 3, data: t.advantages.three, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/4_kf2wum.webp', reverse: false },
-              ].map((item) => (
-                <div key={item.step} className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group`}>
+              ].map((item, idx) => (
+                <div 
+                  key={item.step} 
+                  className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl animate-in fade-in ${item.reverse ? 'slide-in-from-right-12' : 'slide-in-from-left-12'} duration-1000 fill-mode-both`}
+                  style={{ animationDelay: `${idx * 200}ms` }}
+                >
                   <div className="p-6 md:p-8 md:w-1/2 flex items-start gap-4">
-                    <span className="text-6xl md:text-8xl font-black text-white/20 leading-none">{item.step}</span>
+                    <span className="text-6xl md:text-8xl font-black text-white/20 leading-none group-hover:text-white/40 transition-colors duration-500">{item.step}</span>
                     <div>
-                      <h3 className="font-bold text-lg mb-2 text-secondary">{item.data.title}</h3>
+                      <h3 className="font-bold text-lg mb-2 text-secondary group-hover:scale-105 transition-transform origin-left">{item.data.title}</h3>
                       <p className="text-sm text-gray-200 text-justify leading-relaxed">{item.data.desc}</p>
                     </div>
                   </div>
                   <div className="md:w-1/2 h-48 md:h-auto relative overflow-hidden">
-                    <Image src={item.img} alt={item.data.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" />
+                    <Image src={item.img} alt={item.data.title} fill className="object-cover group-hover:scale-110 transition-transform duration-1000" />
                   </div>
                 </div>
               ))}
 
               {/* Special 4th Advantage - Personnel Image */}
-              <div className="bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col md:flex-row border border-white/20 group">
+              <div className="bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col md:flex-row border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl animate-in fade-in slide-in-from-bottom-12 duration-1000 fill-mode-both">
                 <div className="md:w-1/2 h-64 md:h-80 relative overflow-hidden">
                   <Image 
                     src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/5_ntymn3.webp" 
                     alt={t.advantages.four.title} 
                     fill 
-                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700" 
+                    className="object-cover object-top group-hover:scale-110 transition-transform duration-1000" 
                   />
                 </div>
                 <div className="p-6 md:p-10 md:w-1/2 flex items-center gap-6">
-                  <span className="text-7xl md:text-9xl font-black text-white/20 leading-none">4</span>
+                  <span className="text-7xl md:text-9xl font-black text-white/20 leading-none group-hover:text-white/40 transition-colors duration-500">4</span>
                   <div>
-                    <h3 className="font-bold text-xl mb-3 text-secondary">{t.advantages.four.title}</h3>
+                    <h3 className="font-bold text-xl mb-3 text-secondary group-hover:scale-105 transition-transform origin-left">{t.advantages.four.title}</h3>
                     <p className="text-base text-gray-100 text-justify leading-relaxed">{t.advantages.four.desc}</p>
                   </div>
                 </div>
@@ -94,22 +108,26 @@ export default function Home() {
         <section id="applications" className="py-20 bg-white dark:bg-slate-950">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-2xl md:text-3xl font-bold uppercase text-primary mb-2">{t.applications.title}</h2>
-              <p className="text-gray-500 dark:text-gray-400 italic">{t.common.deepUnderstanding}</p>
-              <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full"></div>
+              <h2 className="text-2xl md:text-3xl font-bold uppercase text-primary mb-2 animate-in fade-in slide-in-from-bottom duration-700 fill-mode-both">{t.applications.title}</h2>
+              <p className="text-gray-500 dark:text-gray-400 italic animate-in fade-in slide-in-from-bottom duration-700 delay-200 fill-mode-both">{t.common.deepUnderstanding}</p>
+              <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full animate-in zoom-in duration-1000"></div>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
               {appFields.map((field, idx) => (
-                <div key={idx} className="relative group overflow-hidden rounded-lg aspect-square">
+                <div 
+                  key={idx} 
+                  className="relative group overflow-hidden rounded-lg aspect-square shadow-md hover:shadow-xl transition-all duration-500 animate-in fade-in zoom-in-95 duration-700 fill-mode-both"
+                  style={{ animationDelay: `${idx * 100}ms` }}
+                >
                   <Image 
                     src={field.img} 
                     alt={field.title} 
                     fill 
-                    className="w-full h-full object-cover group-hover:scale-110 transition duration-500" 
+                    className="w-full h-full object-cover group-hover:scale-110 transition duration-700" 
                     data-ai-hint={field.hint}
                   />
-                  <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors flex items-end justify-center pb-4">
-                    <span className="text-white font-bold text-[10px] md:text-sm text-center px-2">{field.title}</span>
+                  <div className="absolute inset-0 bg-black/50 group-hover:bg-black/20 transition-colors duration-500 flex items-end justify-center pb-4">
+                    <span className="text-white font-bold text-[10px] md:text-sm text-center px-2 group-hover:scale-110 transition-transform duration-500">{field.title}</span>
                   </div>
                 </div>
               ))}
@@ -120,9 +138,9 @@ export default function Home() {
         {/* Why choose us icons grid (Dark version) */}
         <section className="py-16 bg-primary text-white border-t border-white/10">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold uppercase mb-12 relative inline-block">
+            <h2 className="text-2xl md:text-3xl font-bold uppercase mb-12 relative inline-block animate-in fade-in slide-in-from-bottom duration-700 fill-mode-both">
               {t.advantages.title}
-              <span className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-1/2 h-0.5 bg-secondary"></span>
+              <span className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-1/2 h-0.5 bg-secondary animate-in slide-in-from-left duration-1000 fill-mode-both"></span>
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 max-w-5xl mx-auto">
               {[
@@ -133,11 +151,15 @@ export default function Home() {
                 { icon: <TrendingUp className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.excellentPerformanceLabel },
                 { icon: <EyeOff className="w-10 h-10 md:w-12 md:h-12" />, label: t.common.transparentLabel },
               ].map((item, idx) => (
-                <div key={idx} className="flex flex-col items-center group">
-                  <div className="mb-3 text-secondary group-hover:scale-110 transition-transform duration-300">
+                <div 
+                  key={idx} 
+                  className="flex flex-col items-center group animate-in fade-in zoom-in duration-500 fill-mode-both"
+                  style={{ animationDelay: `${idx * 100}ms` }}
+                >
+                  <div className="mb-3 text-secondary group-hover:scale-125 group-hover:rotate-6 transition-all duration-500">
                     {item.icon}
                   </div>
-                  <h4 className="font-bold text-[10px] md:text-sm uppercase tracking-wider">{item.label}</h4>
+                  <h4 className="font-bold text-[10px] md:text-sm uppercase tracking-wider group-hover:text-secondary transition-colors duration-300">{item.label}</h4>
                 </div>
               ))}
             </div>
@@ -145,36 +167,38 @@ export default function Home() {
         </section>
 
         {/* Human Interaction section */}
-        <section className="py-20 bg-slate-50 dark:bg-slate-900">
+        <section className="py-20 bg-slate-50 dark:bg-slate-900 overflow-hidden">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row items-center gap-12 bg-white dark:bg-slate-800 rounded-2xl p-6 md:p-8 shadow-sm max-w-5xl mx-auto">
-              <div className="md:w-1/2 relative h-64 w-full md:h-80 rounded-xl overflow-hidden shadow-lg">
+            <div className="flex flex-col md:flex-row items-center gap-12 bg-white dark:bg-slate-800 rounded-2xl p-6 md:p-8 shadow-sm max-w-5xl mx-auto animate-in fade-in slide-in-from-bottom-12 duration-1000 fill-mode-both">
+              <div className="md:w-1/2 relative h-64 w-full md:h-80 rounded-xl overflow-hidden shadow-lg group">
                 <Image 
                   src="https://picsum.photos/seed/team/800/600" 
                   alt="Team" 
                   fill 
-                  className="object-cover" 
+                  className="object-cover group-hover:scale-110 transition-transform duration-1000" 
                   data-ai-hint="team meeting"
                 />
               </div>
               <div className="md:w-1/2 space-y-6">
-                <div className="flex items-center gap-3 text-primary">
-                  <Users className="w-8 h-8 md:w-10 md:h-10 text-primary" />
+                <div className="flex items-center gap-3 text-primary animate-in fade-in slide-in-from-right duration-700">
+                  <Users className="w-8 h-8 md:w-10 md:h-10 text-primary animate-bounce" />
                   <h2 className="text-xl md:text-2xl font-bold uppercase text-slate-800 dark:text-white">{t.common.humanInteraction}</h2>
                 </div>
                 <ul className="space-y-4">
-                  <li>
-                    <h4 className="font-bold text-primary">{t.common.techAssuranceTitle}</h4>
-                    <p className="text-sm text-gray-500">{t.common.techAssuranceDesc}</p>
-                  </li>
-                  <li>
-                    <h4 className="font-bold text-primary">{t.common.heartServiceTitle}</h4>
-                    <p className="text-sm text-gray-500">{t.common.heartServiceDesc}</p>
-                  </li>
-                  <li>
-                    <h4 className="font-bold text-primary">{t.common.professionalEfficiencyTitle}</h4>
-                    <p className="text-sm text-gray-500">{t.common.professionalEfficiencyDesc}</p>
-                  </li>
+                  {[
+                    { title: t.common.techAssuranceTitle, desc: t.common.techAssuranceDesc },
+                    { title: t.common.heartServiceTitle, desc: t.common.heartServiceDesc },
+                    { title: t.common.professionalEfficiencyTitle, desc: t.common.professionalEfficiencyDesc }
+                  ].map((item, i) => (
+                    <li 
+                      key={i} 
+                      className="animate-in fade-in slide-in-from-right duration-700 fill-mode-both"
+                      style={{ animationDelay: `${400 + i * 200}ms` }}
+                    >
+                      <h4 className="font-bold text-primary group-hover:translate-x-1 transition-transform">{item.title}</h4>
+                      <p className="text-sm text-gray-500">{item.desc}</p>
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
@@ -182,13 +206,17 @@ export default function Home() {
         </section>
 
         {/* Client Brands */}
-        <section className="py-16 bg-white dark:bg-slate-950 border-t dark:border-slate-800">
+        <section className="py-16 bg-white dark:bg-slate-950 border-t dark:border-slate-800 overflow-hidden">
           <div className="container mx-auto px-4 text-center">
-            <h3 className="text-xl font-bold text-primary mb-2">{t.common.ourClients}</h3>
-            <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8">{t.common.lookForwardToService}</p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 md:gap-8 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
-              {['BYD', 'BMZ', 'ROAD ROVER', 'SHINRY', 'EMERSON', 'VERTIV', 'STATE GRID', 'ECOFLOW', 'SRNE', 'GYE', 'KONKA', 'HMD'].map(brand => (
-                <div key={brand} className="font-black text-sm md:text-xl text-gray-400 hover:text-primary transition-colors cursor-default">
+            <h3 className="text-xl font-bold text-primary mb-2 animate-in fade-in duration-1000">{t.common.ourClients}</h3>
+            <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8 animate-in fade-in duration-1000 delay-200">{t.common.lookForwardToService}</p>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 md:gap-8 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-700">
+              {['BYD', 'BMZ', 'ROAD ROVER', 'SHINRY', 'EMERSON', 'VERTIV', 'STATE GRID', 'ECOFLOW', 'SRNE', 'GYE', 'KONKA', 'HMD'].map((brand, i) => (
+                <div 
+                  key={brand} 
+                  className="font-black text-sm md:text-xl text-gray-400 hover:text-primary transition-all cursor-default hover:scale-125 animate-in fade-in zoom-in duration-500 fill-mode-both"
+                  style={{ animationDelay: `${i * 100}ms` }}
+                >
                   {brand}
                 </div>
               ))}
