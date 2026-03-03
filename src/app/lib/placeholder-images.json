@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "Industrial Chemicals and Circuit Boards",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "cert-1",
+      "description": "ISO Certification document",
+      "imageUrl": "https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&q=80&w=400",
+      "imageHint": "certificate"
+    },
+    {
+      "id": "factory-interior",
+      "description": "Modern Factory Interior",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+      "imageHint": "factory"
+    },
+    {
+      "id": "lab-equipment",
+      "description": "High-tech Lab Equipment",
+      "imageUrl": "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&q=80&w=800",
+      "imageHint": "laboratory"
+    },
+    {
+      "id": "car-electronics",
+      "description": "Automotive Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=800",
+      "imageHint": "car dashboard"
+    },
+    {
+      "id": "telecom-power",
+      "description": "Telecom Power Infrastructure",
+      "imageUrl": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&q=80&w=800",
+      "imageHint": "telecom tower"
+    }
+  ]
+}
