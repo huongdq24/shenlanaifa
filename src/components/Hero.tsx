@@ -10,6 +10,7 @@ import { Car, Home, Shield, Router, Play } from 'lucide-react';
 export function Hero() {
   const { t } = useTranslation();
   const bannerUrl = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539875/banner01_qyiuag.webp";
+  const mobileBannerUrl = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539875/2_dzzh3x.webp";
   const videoUrl = "https://youtu.be/zCsE8Cz4RjI?t=102";
 
   return (
@@ -69,11 +70,20 @@ export function Hero() {
             <div className="relative w-full aspect-[4/3] max-w-sm md:max-w-lg mx-auto">
               <div className="absolute inset-0 bg-gradient-to-tr from-green-100 to-transparent dark:from-green-900/30 rounded-full opacity-50 blur-3xl"></div>
               <div className="relative z-10 w-full h-full rounded-3xl overflow-hidden drop-shadow-2xl bg-white dark:bg-slate-800 border-4 border-white/50 dark:border-slate-700/50">
+                {/* Desktop Banner */}
                 <Image 
                   src={bannerUrl} 
-                  alt="Shenlanaifa Industrial Coating" 
+                  alt="Shenlanaifa Industrial Coating Desktop" 
                   fill 
-                  className="object-contain p-2"
+                  className="hidden md:block object-contain p-2"
+                  priority
+                />
+                {/* Mobile Banner */}
+                <Image 
+                  src={mobileBannerUrl} 
+                  alt="Shenlanaifa Industrial Coating Mobile" 
+                  fill 
+                  className="block md:hidden object-contain p-2"
                   priority
                 />
               </div>
