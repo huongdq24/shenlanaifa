@@ -8,7 +8,7 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function ProductCatalog() {
-  const { t, lang } = useTranslation();
+  const { t } = useTranslation();
   
   const certificateImages = [
     "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594522/Layer_3_mcsxzo.png",
@@ -24,12 +24,13 @@ export function ProductCatalog() {
     { id: 'acrylic', data: t.products.acrylic }
   ];
 
-  // Improved title handling for different languages
+  // Robust title handling for multi-language display
   const sectionTitle = t.about.sectionSubtitle;
   let firstPart = sectionTitle;
   let remainingParts = '';
 
-  if (lang !== 'zh' && sectionTitle.includes(' ')) {
+  // Only split if there are actual spaces (works for VI, EN)
+  if (sectionTitle.includes(' ')) {
     const subtitleParts = sectionTitle.split(' ');
     firstPart = subtitleParts[0];
     remainingParts = subtitleParts.slice(1).join(' ');

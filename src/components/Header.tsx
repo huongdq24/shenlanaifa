@@ -4,8 +4,14 @@ import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
-import { Phone, Facebook, Instagram, Menu } from 'lucide-react';
+import { Phone, Facebook, Instagram, Menu, Globe, ChevronDown } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { cn } from '@/lib/utils';
 
 export function Header() {
@@ -15,6 +21,12 @@ export function Header() {
     facebook: "https://www.facebook.com/people/S%C6%A1n-Ph%E1%BB%A7-B%E1%BA%A3o-V%E1%BB%87-Bo-M%E1%BA%A1ch-Shenlan-Aifa/61566172888573/",
     instagram: "https://www.instagram.com/shenlanaifavietnam/"
   };
+
+  const languages = [
+    { code: 'vi', label: 'VN - Tiếng Việt' },
+    { code: 'zh', label: 'CN - 中文' },
+    { code: 'en', label: 'EN - English' }
+  ] as const;
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 animate-in fade-in slide-in-from-top duration-700" suppressHydrationWarning>
@@ -72,45 +84,35 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Split Language Selector */}
-            <div className="flex items-center bg-slate-100 rounded-md p-0.5 border">
-              <button 
-                onClick={() => toggleLanguage('vi')}
-                className={cn(
-                  "px-3 py-1.5 text-xs font-bold rounded transition-all",
-                  lang === 'vi' 
-                    ? "bg-white text-primary shadow-sm" 
-                    : "text-slate-500 hover:text-primary"
-                )}
-                suppressHydrationWarning
-              >
-                VN
-              </button>
-              <button 
-                onClick={() => toggleLanguage('zh')}
-                className={cn(
-                  "px-3 py-1.5 text-xs font-bold rounded transition-all",
-                  lang === 'zh' 
-                    ? "bg-white text-primary shadow-sm" 
-                    : "text-slate-500 hover:text-primary"
-                )}
-                suppressHydrationWarning
-              >
-                CN
-              </button>
-              <button 
-                onClick={() => toggleLanguage('en')}
-                className={cn(
-                  "px-3 py-1.5 text-xs font-bold rounded transition-all",
-                  lang === 'en' 
-                    ? "bg-white text-primary shadow-sm" 
-                    : "text-slate-500 hover:text-primary"
-                )}
-                suppressHydrationWarning
-              >
-                EN
-              </button>
-            </div>
+            {/* Language Selector Dropdown (List format) */}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button 
+                  variant="outline" 
+                  size="sm" 
+                  className="bg-slate-50 border-slate-200 text-xs font-bold gap-1.5 h-9 px-3"
+                  suppressHydrationWarning
+                >
+                  <Globe className="w-3.5 h-3.5 text-primary" />
+                  <span className="uppercase">{lang}</span>
+                  <ChevronDown className="w-3 h-3 opacity-50" />
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="w-40">
+                {languages.map((item) => (
+                  <DropdownMenuItem 
+                    key={item.code}
+                    onClick={() => toggleLanguage(item.code)}
+                    className={cn(
+                      "text-xs font-bold cursor-pointer py-2.5",
+                      lang === item.code ? "bg-primary/5 text-primary" : "text-slate-600"
+                    )}
+                  >
+                    {item.label}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
 
             <Sheet>
               <SheetTrigger asChild>
