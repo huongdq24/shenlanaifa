@@ -148,7 +148,8 @@ export default function Home() {
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-700" 
                     data-ai-hint={field.hint}
                   />
-                  <div className="absolute inset-0 flex items-end justify-center pb-[12%] pointer-events-none">
+                  {/* Adjusted positioning to center text within the blue bar (pb-[14%]) */}
+                  <div className="absolute inset-0 flex items-end justify-center pb-[14%] pointer-events-none">
                     <span className="text-white font-black text-[10px] md:text-xs text-center px-3 uppercase tracking-wider drop-shadow-md group-hover:scale-110 transition-transform duration-500">
                       {field.title}
                     </span>
