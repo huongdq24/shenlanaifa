@@ -4,13 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
-import { Phone, Facebook, Instagram, ChevronDown, Check, Menu } from 'lucide-react';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
+import { Phone, Facebook, Instagram, Menu } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 export function Header() {
@@ -19,6 +13,10 @@ export function Header() {
   const socialLinks = {
     facebook: "https://www.facebook.com/people/S%C6%A1n-Ph%E1%BB%A7-B%E1%BA%A3o-V%E1%BB%87-Bo-M%E1%BA%A1ch-Shenlan-Aifa/61566172888573/",
     instagram: "https://www.instagram.com/shenlanaifavietnam/"
+  };
+
+  const handleToggleLang = () => {
+    toggleLanguage(lang === 'vi' ? 'zh' : 'vi');
   };
 
   return (
@@ -74,35 +72,16 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2">
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button 
-                  variant="ghost" 
-                  size="sm" 
-                  className="gap-2 text-slate-600 hover:text-primary px-2 transition-all"
-                  suppressHydrationWarning
-                >
-                  <img 
-                    alt={lang === 'zh' ? 'CN' : 'VN'} 
-                    className="w-5 h-auto rounded-sm shadow-sm" 
-                    src={lang === 'zh' ? "https://lh3.googleusercontent.com/aida-public/AB6AXuDcYQXpHIHnVQMkPmu0H3A5BOGrDLQJxIZMnJZ5PTrScMhTk6X_ud5GCn0ghWxaIrKwsRQBGrx8MOUCXb8M6A6fauZHghUY1ztDaCo-ukT-WVaz_zlkjKtkZvqTtl6FQOC0X_jHYabelog_fFS3mNOSpBHZVacgkH2j738CPhIpAoMct4cSg0N0cNaUuPBbmXcuJIvYyMOXuwcO_MewrclspD6cTtJ64uwStWXS8ycsbpyCDXlA9pG4V3cjGMAiMB2sajeuGoJVs7kR" : "https://lh3.googleusercontent.com/aida-public/AB6AXuCsXeiJEtlXVeVBUvKT0xS9VyRZvHXOCjBnCPF0O7KL0CVeXWt9nBRxXF3gB_mXk2fAK1TPcWu9dmjfJjXpzEYeTp36a1VU6hLuSNGqq-mA2SsAPmvKsfv3a5Nw1g3dzeUq3ZRh3Snr1kdsqu-xv88WIz2NV6bjzlJ7aTLUnw15z0yU13U7miMxIQHpvXrsW12-l9HCF1KCUu6KRlqKGJbJPVjJwJIPP3URk6DqkaxFYEPGfzsAwRnQTPEl5F10X4U-tlMfy5W7rkTr"} 
-                  />
-                  <ChevronDown className="w-3 h-3" />
-                </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="animate-in fade-in zoom-in-95 duration-200">
-                <DropdownMenuItem onClick={() => toggleLanguage('zh')} className="gap-2 cursor-pointer">
-                  <img alt="CN" className="w-4 h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcYQXpHIHnVQMkPmu0H3A5BOGrDLQJxIZMnJZ5PTrScMhTk6X_ud5GCn0ghWxaIrKwsRQBGrx8MOUCXb8M6A6fauZHghUY1ztDaCo-ukT-WVaz_zlkjKtkZvqTtl6FQOC0X_jHYabelog_fFS3mNOSpBHZVacgkH2j738CPhIpAoMct4cSg0N0cNaUuPBbmXcuJIvYyMOXuwcO_MewrclspD6cTtJ64uwStWXS8ycsbpyCDXlA9pG4V3cjGMAiMB2sajeuGoJVs7kR" />
-                  <span>中文 (CN)</span>
-                  {lang === 'zh' && <Check className="w-3 h-3 ml-auto text-primary" />}
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => toggleLanguage('vi')} className="gap-2 cursor-pointer">
-                  <img alt="VN" className="w-4 h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsXeiJEtlXVeVBUvKT0xS9VyRZvHXOCjBnCPF0O7KL0CVeXWt9nBRxXF3gB_mXk2fAK1TPcWu9dmjfJjXpzEYeTp36a1VU6hLuSNGqq-mA2SsAPmvKsfv3a5Nw1g3dzeUq3ZRh3Snr1kdsqu-xv88WIz2NV6bjzlJ7aTLUnw15z0yU13U7miMxIQHpvXrsW12-l9HCF1KCUu6KRlqKGJbJPVjJwJIPP3URk6DqkaxFYEPGfzsAwRnQTPEl5F10X4U-tlMfy5W7rkTr" />
-                  <span>Tiếng Việt (VN)</span>
-                  {lang === 'vi' && <Check className="w-3 h-3 ml-auto text-primary" />}
-                </DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
+            {/* Simple Text-only Language Toggle */}
+            <Button 
+              variant="ghost" 
+              size="sm" 
+              className="text-slate-600 hover:text-primary px-3 transition-all font-bold text-sm min-w-[40px]"
+              onClick={handleToggleLang}
+              suppressHydrationWarning
+            >
+              {lang === 'vi' ? 'VN' : 'CN'}
+            </Button>
 
             <Sheet>
               <SheetTrigger asChild>
