@@ -9,7 +9,13 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function ProductCatalog() {
   const { t } = useTranslation();
-  const certImgs = PlaceHolderImages.filter(img => img.id.startsWith('cert-'));
+  
+  const certificateImages = [
+    "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594522/Layer_3_mcsxzo.png",
+    "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594522/Layer_2_czly3h.png",
+    "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594522/Layer_5_zxvbvo.png",
+    "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594522/Layer_4_aghmmq.png"
+  ];
 
   const products = [
     { id: 'uv', data: t.products.uv },
@@ -86,20 +92,20 @@ export function ProductCatalog() {
 
               {/* Certificates Preview */}
               <div className="mt-8 grid grid-cols-4 gap-2">
-                {[1, 2, 3, 4].map((i) => (
+                {certificateImages.map((url, i) => (
                   <div 
                     key={i} 
                     className="bg-white dark:bg-slate-800 p-1 shadow-md border border-gray-200 dark:border-gray-700 aspect-[3/4] relative overflow-hidden group/cert is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500"
-                    style={{ animationDelay: `${1200 + i * 100}ms` }}
+                    style={{ animationDelay: `${1200 + (i + 1) * 100}ms` }}
                   >
                     <Image 
-                      src={`https://picsum.photos/seed/${i+50}/300/400`} 
-                      alt="Certificate" 
+                      src={url} 
+                      alt={`Certificate ${i + 1}`} 
                       fill 
-                      className="object-cover group-hover/cert:scale-125 transition-transform duration-1000" 
+                      className="object-contain p-2 group-hover/cert:scale-110 transition-transform duration-1000" 
                       data-ai-hint="certificate"
                     />
-                    <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover/cert:opacity-100 transition-opacity duration-300"></div>
+                    <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover/cert:opacity-100 transition-opacity duration-300"></div>
                   </div>
                 ))}
               </div>
