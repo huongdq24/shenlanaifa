@@ -18,7 +18,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     // Only access localStorage after mount to avoid hydration mismatch
     const saved = localStorage.getItem('app_lang') as Language;
-    if (saved && (saved === 'vi' || saved === 'zh')) {
+    if (saved && (saved === 'vi' || saved === 'zh' || saved === 'en')) {
       setLang(saved);
     }
   }, []);

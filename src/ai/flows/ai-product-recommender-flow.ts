@@ -1,4 +1,3 @@
-
 'use server';
 /**
  * @fileOverview An AI-powered product recommender for Shenlanaifa coating products.
@@ -34,7 +33,7 @@ const ProductRecommendationInputSchema = z.object({
     .string()
     .optional()
     .describe('Preferred application method (e.g., spray, dip, brush).'),
-  language: z.enum(['vi', 'zh']).describe('The language to provide the response in.'),
+  language: z.enum(['vi', 'zh', 'en']).describe('The language to provide the response in.'),
 });
 export type ProductRecommendationInput = z.infer<typeof ProductRecommendationInputSchema>;
 

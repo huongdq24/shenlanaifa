@@ -8,7 +8,7 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function ProductCatalog() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   
   const certificateImages = [
     "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594522/Layer_3_mcsxzo.png",
@@ -24,10 +24,16 @@ export function ProductCatalog() {
     { id: 'acrylic', data: t.products.acrylic }
   ];
 
-  // Logic an toàn để xử lý tiêu đề có hoặc không có khoảng trắng (tránh lỗi khi dùng tiếng Trung)
-  const subtitleParts = t.about.sectionSubtitle.split(' ');
-  const firstPart = subtitleParts[0];
-  const remainingParts = subtitleParts.slice(1).join(' ');
+  // Improved title handling for different languages
+  const sectionTitle = t.about.sectionSubtitle;
+  let firstPart = sectionTitle;
+  let remainingParts = '';
+
+  if (lang !== 'zh' && sectionTitle.includes(' ')) {
+    const subtitleParts = sectionTitle.split(' ');
+    firstPart = subtitleParts[0];
+    remainingParts = subtitleParts.slice(1).join(' ');
+  }
 
   return (
     <section id="products" className="py-16 bg-white dark:bg-slate-950 overflow-hidden">

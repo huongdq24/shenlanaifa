@@ -1,4 +1,4 @@
-export type Language = 'vi' | 'zh';
+export type Language = 'vi' | 'zh' | 'en';
 
 export const translations = {
   vi: {
@@ -275,6 +275,145 @@ export const translations = {
       validationError: '请输入邮箱或电话号码',
       success: '咨询已成功发送！',
       error: '发生错误，请稍后再试。'
+    }
+  },
+  en: {
+    nav: {
+      products: 'Products',
+      about: 'About',
+      applications: 'Applications',
+      contact: 'Contact',
+      aiTool: 'AI Advisor',
+    },
+    hero: {
+      line1: '3-IN-1 CONFORMAL COATING',
+      line2: 'RESEARCH · PRODUCTION · SALES',
+      line3: 'SOLVING CHALLENGES',
+      line4: 'SPECIALIZING IN SURFACE PROTECTION',
+      ctaPrimary: 'Explore Now',
+      ctaSecondary: 'Watch Video',
+    },
+    video: {
+      title: 'Product Introduction',
+      subtitle: 'Watch our production process and real-world application video',
+    },
+    applications: {
+      title: 'Application Areas',
+      auto: 'Automotive Electronics',
+      autoEn: 'Automotive Electronics',
+      home: 'Home Appliances',
+      homeEn: 'Home Appliance Industry',
+      defense: 'Defense Industry',
+      defenseEn: 'Defense Industry',
+      telecom: 'Telecommunications',
+      telecomEn: 'Communication Power Supply',
+      industrial: 'Industrial Control Boards',
+      pcba: 'PCBA Boards',
+      lighting: 'LED Lighting',
+      instrument: 'Instruments',
+      storage: 'Mobile Storage',
+      power: 'Telecom Power',
+      telecomFull: 'Communication Gear',
+      homeKitchen: 'Kitchen & Bath'
+    },
+    advantages: {
+      title: 'Our Advantages',
+      one: {
+        title: 'Top Quality',
+        desc: 'Products meet international standards, providing optimal protection in harsh environments.'
+      },
+      two: {
+        title: 'Advanced Tech',
+        desc: 'Continuous R&D to bring the most effective surface coating solutions.'
+      },
+      three: {
+        title: 'Professional Service',
+        desc: 'Technical team available 24/7, responding quickly to all customer needs.'
+      },
+      four: {
+        title: 'Sustainable Partnership',
+        desc: 'We are committed to long-term cooperation, bringing real value to partners.'
+      }
+    },
+    common: {
+      brandSub: 'SHENLANAIFA',
+      yearsExp: 'Years Exp',
+      certificates: 'Certificates',
+      customers: 'Customers',
+      seeDetails: 'See details',
+      category: 'Category',
+      copyright: '© 2026 Shenlanaifa New Materials Co., Ltd. All rights reserved.',
+      qualityQuote: 'ONLY GOOD QUALITY BUILDS A BRAND',
+      experienceQuote: '15 Years of Dedicated Cultivation',
+      deepUnderstanding: 'Deep Understanding · Long-term Cooperation',
+      humanInteraction: 'Flexible Human Interaction',
+      techAssuranceTitle: 'Technical Assurance · Choose with Peace of Mind',
+      techAssuranceDesc: 'Strong capability, professional team',
+      heartServiceTitle: 'Heartfelt Service · Rich Experience',
+      heartServiceDesc: 'Deep industry knowledge, extensive cases',
+      professionalEfficiencyTitle: 'Professional & Efficient · Timely Response',
+      professionalEfficiencyDesc: 'Time-saving, 7x24 hour support',
+      ourClients: 'Customers We Serve',
+      lookForwardToService: 'Looking forward to serving you',
+      transparentLabel: 'Colorless & Transparent',
+      protectChips: 'Electronic Chip Protection',
+      ecoLabel: 'Eco-Friendly',
+      fastCureLabel: 'Fast Curing',
+      insulationLabel: 'Insulation & Anti-corrosion',
+      excellentPerformanceLabel: 'Excellent Performance',
+      reason: 'Reason',
+      keyFeatures: 'Key Features',
+      note: 'Note'
+    },
+    products: {
+      uv: {
+        name: 'UV COATING',
+        code: 'UV Series Conformal Coating',
+        desc: 'Transparent, low-viscosity, high-performance coating material meeting the latest electronics industry requirements. Full range of viscosities available.',
+      },
+      pu: {
+        name: 'POLYURETHANE COATING',
+        code: 'PU Series Conformal Coating',
+        desc: 'Modified transparent polyurethane coating for premium electronics protection. Fast curing at room/high temperature, low odor, and benzene-free.',
+      },
+      silicone: {
+        name: 'SILICONE COATING',
+        code: 'Silicone Series Conformal Coating',
+        desc: 'One-component modified silicone coating. Fast curing, suitable for brushing, spraying, and dipping processes.',
+      },
+      acrylic: {
+        name: 'ACRYLIC COATING',
+        code: 'Acrylic Series Conformal Coating',
+        desc: 'Transparent modified acrylic coating meeting latest electronic standards. Low odor and free of aromatic components.',
+      },
+    },
+    about: {
+      title: 'COMPANY PROFILE',
+      titleFull: 'Shenlanaifa New Materials Co., Ltd.',
+      sectionSubtitle: 'About Us',
+      motto: 'Focus · Effort · Unity · Victory',
+      content1: 'Shenlanaifa New Materials Co., Ltd. is a high-tech enterprise specialized in R&D, production, and sales of moisture-proof, dust-proof, and anti-corrosion conformal coatings.',
+      content2: 'We have a professional R&D team and work closely with multiple chemical research institutes to continuously improve our quality.',
+    },
+    contact: {
+      title: 'Contact Us',
+      address: 'Office Address',
+      addressText: 'No. 317 Nguyen Quyen St, Kha Le area, Vo Cuong Ward, Bac Ninh Province, Vietnam',
+      phone: 'Phone',
+      email: 'Email',
+      workHours: 'Working Hours',
+      monSat: 'Mon - Sat: 8:30AM - 5:30PM',
+      sunday: 'Sunday: Closed',
+      sendInquiry: 'Send Inquiry',
+      formName: 'Full Name',
+      formEmail: 'Contact Email',
+      formPhone: 'Phone Number',
+      formMsg: 'Message (Optional)',
+      formSubmit: 'Send',
+      brandDesc: 'Global leading brand for conformal coating solutions.',
+      validationError: 'Please enter Email or Phone number',
+      success: 'Inquiry sent successfully!',
+      error: 'An error occurred, please try again later.'
     }
   }
 };
