@@ -31,13 +31,14 @@ export const translations = {
       defenseEn: 'Defense Industry',
       telecom: 'Viễn thông',
       telecomEn: 'Communication Power Supply',
-      industrial: 'Bo mạch công nghiệp',
-      pcba: 'Mạch PCBA',
-      lighting: 'Chiếu sáng LED',
+      industrial: 'Bảng điều khiển công nghiệp',
+      pcba: 'Bo mạch điện tử PCBA',
+      lighting: 'Đèn chiếu sáng',
       instrument: 'Thiết bị đo lường',
       storage: 'Thiết bị lưu trữ di động',
-      power: 'Nguồn viễn thông',
-      telecomFull: 'Thiết bị truyền thông'
+      power: 'Nguồn điện viễn thông',
+      telecomFull: 'Thiết bị truyền thông',
+      homeKitchen: 'Đồ gia dụng nhà bếp và vệ sinh'
     },
     advantages: {
       title: 'Ưu điểm vượt trội',
@@ -68,7 +69,7 @@ export const translations = {
       copyright: '© 2026 Công Ty TNHH Vật Liệu Mới Shenlanaifa. Bảo lưu mọi quyền.',
       qualityQuote: 'CHỈ CÓ CHẤT LƯỢNG TỐT MỚI TẠO NÊN THƯƠNG HIỆU',
       experienceQuote: 'Chuyên tâm canh tác suốt 15 năm',
-      deepUnderstanding: 'Thấu hiểu nhu cầu · Hợp tác lâu dài',
+      deepUnderstanding: 'Thấu hiểu nhu cầu · Kết giao bền lâu',
       humanInteraction: 'Tương tác nhân sự linh hoạt',
       techAssuranceTitle: 'Bảo đảm kỹ thuật · Yên tâm lựa chọn',
       techAssuranceDesc: 'Năng lực hùng hậu, đội ngũ chuyên nghiệp',
@@ -169,13 +170,14 @@ export const translations = {
       defenseEn: 'Defense Industry',
       telecom: '通讯设备',
       telecomEn: 'Communication Power Supply',
-      industrial: '工控主板',
+      industrial: '工业控制板',
       pcba: 'PCBA电路板',
       lighting: 'LED照明',
       instrument: '仪器仪表',
       storage: '移动存储设备',
-      power: '通信电源',
-      telecomFull: '通讯设备'
+      power: '通讯电源',
+      telecomFull: '通讯设备',
+      homeKitchen: '厨卫家电'
     },
     advantages: {
       title: '核心优势',

@@ -35,14 +35,15 @@ export default function Home() {
   }, []);
 
   const appFields = [
-    { title: t.applications.auto, img: 'https://picsum.photos/seed/app1/600/600', hint: 'car electronics' },
-    { title: t.applications.industrial, img: 'https://picsum.photos/seed/app2/600/600', hint: 'industrial control' },
-    { title: t.applications.pcba, img: 'https://picsum.photos/seed/app3/600/600', hint: 'pcb circuit' },
-    { title: t.applications.lighting, img: 'https://picsum.photos/seed/app4/600/600', hint: 'led lighting' },
-    { title: t.applications.instrument, img: 'https://picsum.photos/seed/app5/600/600', hint: 'measuring tool' },
-    { title: t.applications.storage, img: 'https://picsum.photos/seed/app6/600/600', hint: 'storage device' },
-    { title: t.applications.power, img: 'https://picsum.photos/seed/app7/600/600', hint: 'telecom power' },
-    { title: t.applications.telecom, img: 'https://picsum.photos/seed/app8/600/600', hint: 'communication gear' },
+    { title: t.applications.auto, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594857/Layer_2_gebndh.png', hint: 'car electronics' },
+    { title: t.applications.industrial, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594858/Layer_3_hgckfv.png', hint: 'industrial control' },
+    { title: t.applications.pcba, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594858/Layer_4_kjro3k.png', hint: 'pcb circuit' },
+    { title: t.applications.lighting, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594858/Layer_5_pc4f1m.png', hint: 'led lighting' },
+    { title: t.applications.instrument, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594859/Layer_6_br6xki.png', hint: 'measuring tool' },
+    { title: t.applications.storage, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772594858/Layer_7_dzwqdl.png', hint: 'storage device' },
+    { title: t.applications.power, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772595326/Layer_8_t6zdii.png', hint: 'telecom power' },
+    { title: t.applications.telecomFull, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772595371/Layer_9_shpxfr.png', hint: 'communication gear' },
+    { title: t.applications.homeKitchen, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772595373/Layer_10_mm8joi.png', hint: 'kitchen bathroom' },
   ];
 
   const clientLogos = [
@@ -131,7 +132,7 @@ export default function Home() {
               <p className="text-gray-500 dark:text-gray-400 italic">{t.common.deepUnderstanding}</p>
               <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full is-visible:animate-in is-visible:zoom-in duration-1000"></div>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
               {appFields.map((field, idx) => (
                 <div 
                   key={idx} 
@@ -145,8 +146,8 @@ export default function Home() {
                     className="w-full h-full object-cover group-hover:scale-110 transition duration-700" 
                     data-ai-hint={field.hint}
                   />
-                  <div className="absolute inset-0 bg-black/50 group-hover:bg-black/20 transition-colors duration-500 flex items-end justify-center pb-4">
-                    <span className="text-white font-bold text-[10px] md:text-sm text-center px-2 group-hover:scale-110 transition-transform duration-500">{field.title}</span>
+                  <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500 flex items-end justify-center pb-4">
+                    <span className="text-white font-bold text-xs md:text-sm text-center px-2 group-hover:scale-110 transition-transform duration-500">{field.title}</span>
                   </div>
                 </div>
               ))}
