@@ -77,7 +77,7 @@ export function Header() {
               <button 
                 onClick={() => toggleLanguage('vi')}
                 className={cn(
-                  "px-3 py-1 text-[10px] md:text-xs font-bold rounded transition-all",
+                  "px-4 py-1.5 text-xs md:text-sm font-bold rounded transition-all",
                   lang === 'vi' 
                     ? "bg-white text-primary shadow-sm" 
                     : "text-slate-500 hover:text-primary"
@@ -89,7 +89,7 @@ export function Header() {
               <button 
                 onClick={() => toggleLanguage('zh')}
                 className={cn(
-                  "px-3 py-1 text-[10px] md:text-xs font-bold rounded transition-all",
+                  "px-4 py-1.5 text-xs md:text-sm font-bold rounded transition-all",
                   lang === 'zh' 
                     ? "bg-white text-primary shadow-sm" 
                     : "text-slate-500 hover:text-primary"

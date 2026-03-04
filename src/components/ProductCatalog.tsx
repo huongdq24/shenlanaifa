@@ -24,6 +24,11 @@ export function ProductCatalog() {
     { id: 'acrylic', data: t.products.acrylic }
   ];
 
+  // Logic an toàn để xử lý tiêu đề có hoặc không có khoảng trắng (tránh lỗi khi dùng tiếng Trung)
+  const subtitleParts = t.about.sectionSubtitle.split(' ');
+  const firstPart = subtitleParts[0];
+  const remainingParts = subtitleParts.slice(1).join(' ');
+
   return (
     <section id="products" className="py-16 bg-white dark:bg-slate-950 overflow-hidden">
       <div className="container mx-auto px-4">
@@ -57,7 +62,7 @@ export function ProductCatalog() {
                 <div className="h-10 w-1 bg-primary rounded-full is-visible:animate-in is-visible:slide-in-from-top duration-1000"></div>
                 <div>
                   <h2 className="text-3xl font-bold uppercase text-slate-800 dark:text-white">
-                    {t.about.sectionSubtitle.split(' ')[0]} <span className="text-primary">{t.about.sectionSubtitle.split(' ')[1]}</span>
+                    {firstPart} {remainingParts && <span className="text-primary">{remainingParts}</span>}
                   </h2>
                   <p className="text-gray-500 dark:text-gray-400 italic mt-1 font-medium">{t.about.motto}</p>
                 </div>
