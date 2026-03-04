@@ -8,8 +8,8 @@ import { Car, Cpu, Settings, Radio, Play } from 'lucide-react';
 
 export function Hero() {
   const { t } = useTranslation();
-  const pcBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772543630/Gemini_Generated_Image_udvc5rudvc5rudvc_pprp58.png";
-  const mobileBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772547302/Gemini_Generated_Image_q04j32q04j32q04j_a5klrw.png";
+  const pcBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589422/2_oeoyoj.jpg";
+  const mobileBanner = "https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589422/2_oeoyoj.jpg";
 
   const appIcons = [
     { icon: <Car />, label: t.applications.auto, labelEn: t.applications.autoEn },
@@ -67,7 +67,7 @@ export function Hero() {
               {/* Industry Icons Grid (2x2 on Mobile, 4x1 on Desktop) */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 pt-6 max-w-sm md:max-w-none">
                 {appIcons.map((item, idx) => (
-                  <div key={idx} className={`flex flex-col items-center text-center group animate-in zoom-in-50 fade-in duration-500 delay-[${400 + idx * 100}ms]`}>
+                  <div key={idx} className="flex flex-col items-center text-center group animate-in zoom-in-50 fade-in duration-500">
                     <div className="w-16 h-16 md:w-20 md:h-20 rounded-2xl border-2 border-white/40 md:border-slate-300 bg-white/10 md:bg-white/80 backdrop-blur-md flex items-center justify-center text-white md:text-slate-700 group-hover:border-primary group-hover:text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-lg">
                       {React.cloneElement(item.icon as React.ReactElement, { className: "w-7 h-7 md:w-10 md:h-10" })}
                     </div>

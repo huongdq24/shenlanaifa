@@ -123,7 +123,7 @@ export default function Home() {
               <div className="bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col md:flex-row border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom-12 duration-1000 fill-mode-both">
                 <div className="md:w-1/2 h-64 md:h-80 relative overflow-hidden">
                   <Image 
-                    src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/5_ntymn3.webp" 
+                    src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589423/5_xbnjto.png" 
                     alt={t.advantages.four.title} 
                     fill 
                     className="object-cover object-top group-hover:scale-110 transition-transform duration-1000" 
