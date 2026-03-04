@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
 import { Phone, Facebook, Instagram, Menu, Globe, ChevronDown } from 'lucide-react';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle, SheetDescription } from '@/components/ui/sheet';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -102,7 +102,7 @@ export function Header() {
                   <ChevronDown className="w-3 h-3 opacity-50" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-40">
+              <DropdownMenuContent align="end" className="w-48">
                 {languages.map((item) => (
                   <DropdownMenuItem
                     key={item.code}
@@ -125,6 +125,10 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="animate-in slide-in-from-right duration-500">
+                <SheetHeader className="sr-only">
+                  <SheetTitle>Menu</SheetTitle>
+                  <SheetDescription>Navigation links for mobile users</SheetDescription>
+                </SheetHeader>
                 <div className="flex flex-col gap-6 mt-10">
                   <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold" suppressHydrationWarning>
                     <Phone className="w-5 h-5 animate-pulse" />
