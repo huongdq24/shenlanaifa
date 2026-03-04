@@ -132,8 +132,8 @@ export default function Home() {
               <p className="text-gray-500 dark:text-gray-400 italic">{t.common.deepUnderstanding}</p>
               <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full is-visible:animate-in is-visible:zoom-in duration-1000"></div>
             </div>
-            {/* Grid shrunk from max-w-5xl to max-w-4xl */}
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-4xl mx-auto px-4">
+            {/* Using max-w-3xl (768px) to make images around ~240-300px on desktop for higher sharpness */}
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-3xl mx-auto px-4">
               {appFields.map((field, idx) => (
                 <div 
                   key={idx} 
@@ -144,10 +144,10 @@ export default function Home() {
                     src={field.img} 
                     alt={field.title} 
                     fill 
+                    sizes="(max-width: 768px) 50vw, 300px"
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-700" 
                     data-ai-hint={field.hint}
                   />
-                  {/* Overlay removed bg-black/40 and adjusted padding-bottom to align text with the image's green bar */}
                   <div className="absolute inset-0 flex items-end justify-center pb-[12%] pointer-events-none">
                     <span className="text-white font-black text-[10px] md:text-xs text-center px-3 uppercase tracking-wider drop-shadow-md group-hover:scale-110 transition-transform duration-500">
                       {field.title}
