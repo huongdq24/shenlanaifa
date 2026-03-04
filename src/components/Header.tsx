@@ -44,10 +44,13 @@ export function Header() {
         <div className="flex items-center gap-4 md:gap-8">
           {/* Contact Details (Desktop) */}
           <div className="hidden lg:flex items-center gap-6">
-            <div className="flex items-center gap-2 text-slate-700 font-bold text-sm hover:text-primary transition-colors cursor-pointer">
+            <a 
+              href="tel:+84989111312" 
+              className="flex items-center gap-2 text-slate-700 font-bold text-sm hover:text-primary transition-colors cursor-pointer"
+            >
               <Phone className="w-4 h-4 text-primary animate-pulse" />
               <span>0989111312</span>
-            </div>
+            </a>
             <div className="flex items-center gap-3">
               <a 
                 href={socialLinks.facebook} 
@@ -105,10 +108,10 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="right" className="animate-in slide-in-from-right duration-500">
                 <div className="flex flex-col gap-6 mt-10">
-                  <div className="flex items-center gap-4 text-primary font-bold">
+                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold">
                     <Phone className="w-5 h-5 animate-pulse" />
                     <span>0989111312</span>
-                  </div>
+                  </a>
                   <nav className="flex flex-col gap-4 text-lg font-medium">
                     <a href="#products" className="hover:text-primary transition-colors hover:translate-x-1 transition-transform">{t.nav.products}</a>
                     <a href="#applications" className="hover:text-primary transition-colors hover:translate-x-1 transition-transform">{t.nav.applications}</a>

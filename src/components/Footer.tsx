@@ -82,18 +82,32 @@ export function Footer() {
           {/* Address */}
           <div className="space-y-6">
             <h3 className="font-bold text-lg uppercase border-b border-white/20 pb-2 mb-4 inline-block">{t.contact.address}</h3>
-            <div className="flex items-start gap-3 text-sm text-green-100">
-              <MapPin className="w-5 h-5 text-secondary shrink-0" />
+            
+            <a 
+              href="https://www.google.com/maps/search/?api=1&query=317+Nguyễn+Quyền,+Khu+Khả+Lễ,+Võ+Cường,+Bắc+Ninh" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-start gap-3 text-sm text-green-100 hover:text-white transition-colors group"
+            >
+              <MapPin className="w-5 h-5 text-secondary shrink-0 group-hover:scale-110 transition-transform" />
               <p>{t.contact.addressText}</p>
-            </div>
-            <div className="flex items-center gap-3 text-sm text-green-100">
-              <Phone className="w-5 h-5 text-secondary shrink-0" />
+            </a>
+
+            <a 
+              href="tel:+84989111312" 
+              className="flex items-center gap-3 text-sm text-green-100 hover:text-white transition-colors group"
+            >
+              <Phone className="w-5 h-5 text-secondary shrink-0 group-hover:scale-110 transition-transform" />
               <p>+84 989111312</p>
-            </div>
-            <div className="flex items-center gap-3 text-sm text-green-100">
-              <Mail className="w-5 h-5 text-secondary shrink-0" />
+            </a>
+
+            <a 
+              href="mailto:shenlanaifa2@gmail.com" 
+              className="flex items-center gap-3 text-sm text-green-100 hover:text-white transition-colors group"
+            >
+              <Mail className="w-5 h-5 text-secondary shrink-0 group-hover:scale-110 transition-transform" />
               <p>shenlanaifa2@gmail.com</p>
-            </div>
+            </a>
           </div>
 
           {/* Work Hours */}
