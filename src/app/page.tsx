@@ -59,7 +59,9 @@ export default function Home() {
     'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_5_s4t2ma.png',
     'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_13_xh9zod.png',
     'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_3_oa3qkx.png',
-    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_14_nkajt2.png'
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_14_nkajt2.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_2_cuzhsm.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_4_salnym.png'
   ];
 
   return (
@@ -245,7 +247,7 @@ export default function Home() {
           <div className="container mx-auto px-4 text-center">
             <h3 className="text-xl font-bold text-primary mb-2 is-visible:animate-in is-visible:fade-in duration-1000">{t.common.ourClients}</h3>
             <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8 is-visible:animate-in is-visible:fade-in duration-1000 delay-200">{t.common.lookForwardToService}</p>
-            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-6 md:gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-700">
+            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-700">
               {clientLogos.map((logo, i) => (
                 <div 
                   key={i} 
