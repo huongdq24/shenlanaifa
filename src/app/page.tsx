@@ -45,6 +45,23 @@ export default function Home() {
     { title: t.applications.telecom, img: 'https://picsum.photos/seed/app8/600/600', hint: 'communication gear' },
   ];
 
+  const clientLogos = [
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589015/Layer_16_dzecfl.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589015/Layer_11_ig68sd.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589015/Layer_17_melldx.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589013/Layer_12_kcatko.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_6_y18zub.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_15_qmxzuo.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589015/Layer_8_xh7aka.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589015/Layer_10_dhlotp.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589015/Layer_9_hs2gsl.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_7_qlxszt.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_5_s4t2ma.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_13_xh9zod.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_3_oa3qkx.png',
+    'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589014/Layer_14_nkajt2.png'
+  ];
+
   return (
     <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden scroll-smooth" suppressHydrationWarning>
       <Header />
@@ -228,14 +245,19 @@ export default function Home() {
           <div className="container mx-auto px-4 text-center">
             <h3 className="text-xl font-bold text-primary mb-2 is-visible:animate-in is-visible:fade-in duration-1000">{t.common.ourClients}</h3>
             <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8 is-visible:animate-in is-visible:fade-in duration-1000 delay-200">{t.common.lookForwardToService}</p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 md:gap-8 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-700">
-              {['BYD', 'BMZ', 'ROAD ROVER', 'SHINRY', 'EMERSON', 'VERTIV', 'STATE GRID', 'ECOFLOW', 'SRNE', 'GYE', 'KONKA', 'HMD'].map((brand, i) => (
+            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-6 md:gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-700">
+              {clientLogos.map((logo, i) => (
                 <div 
-                  key={brand} 
-                  className="font-black text-sm md:text-xl text-gray-400 hover:text-primary transition-all cursor-default hover:scale-125 is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500 fill-mode-both"
+                  key={i} 
+                  className="relative h-12 md:h-16 w-full flex items-center justify-center hover:scale-110 transition-all cursor-default is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500 fill-mode-both"
                   style={{ animationDelay: `${i * 100}ms` }}
                 >
-                  {brand}
+                  <Image 
+                    src={logo} 
+                    alt={`Client Logo ${i + 1}`} 
+                    fill 
+                    className="object-contain"
+                  />
                 </div>
               ))}
             </div>
