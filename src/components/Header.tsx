@@ -6,6 +6,7 @@ import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
 import { Phone, Facebook, Instagram, Menu } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { cn } from '@/lib/utils';
 
 export function Header() {
   const { t, lang, toggleLanguage } = useTranslation();
@@ -13,10 +14,6 @@ export function Header() {
   const socialLinks = {
     facebook: "https://www.facebook.com/people/S%C6%A1n-Ph%E1%BB%A7-B%E1%BA%A3o-V%E1%BB%87-Bo-M%E1%BA%A1ch-Shenlan-Aifa/61566172888573/",
     instagram: "https://www.instagram.com/shenlanaifavietnam/"
-  };
-
-  const handleToggleLang = () => {
-    toggleLanguage(lang === 'vi' ? 'zh' : 'vi');
   };
 
   return (
@@ -72,16 +69,33 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Simple Text-only Language Toggle */}
-            <Button 
-              variant="ghost" 
-              size="sm" 
-              className="text-slate-600 hover:text-primary px-3 transition-all font-bold text-sm min-w-[40px]"
-              onClick={handleToggleLang}
-              suppressHydrationWarning
-            >
-              {lang === 'vi' ? 'VN' : 'CN'}
-            </Button>
+            {/* Split Language Selector */}
+            <div className="flex items-center bg-slate-100 rounded-md p-0.5 border">
+              <button 
+                onClick={() => toggleLanguage('vi')}
+                className={cn(
+                  "px-3 py-1 text-[10px] md:text-xs font-bold rounded transition-all",
+                  lang === 'vi' 
+                    ? "bg-white text-primary shadow-sm" 
+                    : "text-slate-500 hover:text-primary"
+                )}
+                suppressHydrationWarning
+              >
+                VN
+              </button>
+              <button 
+                onClick={() => toggleLanguage('zh')}
+                className={cn(
+                  "px-3 py-1 text-[10px] md:text-xs font-bold rounded transition-all",
+                  lang === 'zh' 
+                    ? "bg-white text-primary shadow-sm" 
+                    : "text-slate-500 hover:text-primary"
+                )}
+                suppressHydrationWarning
+              >
+                CN
+              </button>
+            </div>
 
             <Sheet>
               <SheetTrigger asChild>
