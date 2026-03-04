@@ -4,7 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
-import { Phone, Facebook, Instagram, MessageCircle, ChevronDown, Check, Menu } from 'lucide-react';
+import { Phone, Facebook, Instagram, ChevronDown, Check, Menu } from 'lucide-react';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -15,6 +15,11 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 export function Header() {
   const { t, lang, toggleLanguage } = useTranslation();
+
+  const socialLinks = {
+    facebook: "https://www.facebook.com/people/S%C6%A1n-Ph%E1%BB%A7-B%E1%BA%A3o-V%E1%BB%87-Bo-M%E1%BA%A1ch-Shenlan-Aifa/61566172888573/",
+    instagram: "https://www.instagram.com/shenlanaifavietnam/"
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 animate-in fade-in slide-in-from-top duration-700" suppressHydrationWarning>
@@ -49,9 +54,22 @@ export function Header() {
               <span>0989111312</span>
             </div>
             <div className="flex items-center gap-3">
-              <a href="#" className="text-primary hover:scale-125 transition-transform duration-300"><Facebook className="w-5 h-5 fill-current" /></a>
-              <a href="#" className="text-primary hover:scale-125 transition-transform duration-300"><MessageCircle className="w-5 h-5 fill-current" /></a>
-              <a href="#" className="text-primary hover:scale-125 transition-transform duration-300"><Instagram className="w-5 h-5" /></a>
+              <a 
+                href={socialLinks.facebook} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-primary hover:scale-125 transition-transform duration-300"
+              >
+                <Facebook className="w-5 h-5 fill-current" />
+              </a>
+              <a 
+                href={socialLinks.instagram} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-primary hover:scale-125 transition-transform duration-300"
+              >
+                <Instagram className="w-5 h-5" />
+              </a>
             </div>
           </div>
 
@@ -104,9 +122,22 @@ export function Header() {
                     <a href="#contact" className="hover:text-primary transition-colors hover:translate-x-1 transition-transform">{t.nav.contact}</a>
                   </nav>
                   <div className="flex items-center gap-4 pt-4 border-t">
-                    <a href="#" className="text-primary hover:scale-125 transition-transform"><Facebook className="w-6 h-6" /></a>
-                    <a href="#" className="text-primary hover:scale-125 transition-transform"><MessageCircle className="w-6 h-6" /></a>
-                    <a href="#" className="text-primary hover:scale-125 transition-transform"><Instagram className="w-6 h-6" /></a>
+                    <a 
+                      href={socialLinks.facebook} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-primary hover:scale-125 transition-transform"
+                    >
+                      <Facebook className="w-6 h-6" />
+                    </a>
+                    <a 
+                      href={socialLinks.instagram} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-primary hover:scale-125 transition-transform"
+                    >
+                      <Instagram className="w-6 h-6" />
+                    </a>
                   </div>
                 </div>
               </SheetContent>
