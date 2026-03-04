@@ -149,7 +149,7 @@ export default function Home() {
                     data-ai-hint={field.hint}
                   />
                   {/* Adjusted positioning to center text within the blue bar (pb-[14%]) */}
-                  <div className="absolute inset-0 flex items-end justify-center pb-[21%] pointer-events-none">
+                  <div className="absolute inset-0 flex items-end justify-center pb-[20.5%] pointer-events-none">
                     <span className="text-white font-black text-[10px] md:text-xs text-center px-3 uppercase tracking-wider drop-shadow-md group-hover:scale-110 transition-transform duration-500">
                       {field.title}
                     </span>

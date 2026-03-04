@@ -4,7 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
-import { Car, Cpu, Settings, Radio, Play } from 'lucide-react';
+import { Car, Cpu, Settings, Radio } from 'lucide-react';
 
 export function Hero() {
   const { t } = useTranslation();
@@ -41,7 +41,7 @@ export function Hero() {
             className="object-cover object-bottom"
             priority
           />
-          {/* Greyish overlay for mobile to match the screenshot style */}
+          {/* Greyish overlay for mobile */}
           <div className="absolute inset-0 bg-slate-900/40 md:hidden" />
         </div>
 
@@ -49,26 +49,26 @@ export function Hero() {
         <div className="absolute inset-0 flex items-start md:items-center pt-10 md:pt-0">
           <div className="container mx-auto px-6 h-full flex flex-col justify-start md:justify-center">
             <div className="max-w-3xl space-y-4 md:space-y-6">
-              <div className="space-y-1">
-                <h3 className="text-sm md:text-xl font-bold text-white md:text-slate-800 tracking-tight uppercase drop-shadow-md md:drop-shadow-none animate-in fade-in slide-in-from-left-8 duration-700">
+              <div className="space-y-2">
+                <h3 className="text-sm md:text-xl font-bold text-white md:text-slate-800 tracking-tight uppercase drop-shadow-md md:drop-shadow-none animate-in fade-in slide-in-from-bottom-4 duration-1000 fill-mode-both">
                   {t.hero.line1}
                 </h3>
-                <h4 className="text-md md:text-2xl font-bold text-white/90 md:text-slate-700 uppercase drop-shadow-md md:drop-shadow-none animate-in fade-in slide-in-from-left-8 duration-700 delay-100">
+                <h4 className="text-md md:text-2xl font-bold text-white/90 md:text-slate-700 uppercase drop-shadow-md md:drop-shadow-none animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200 fill-mode-both">
                   {t.hero.line2}
                 </h4>
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-secondary md:text-primary leading-tight uppercase drop-shadow-lg md:drop-shadow-none animate-in fade-in slide-in-from-left-8 duration-700 delay-200">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-secondary md:text-primary leading-tight uppercase drop-shadow-lg md:drop-shadow-none animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-400 fill-mode-both">
                   {t.hero.line3}
                 </h1>
-                <p className="text-sm md:text-xl font-bold text-white/80 md:text-slate-600 uppercase tracking-widest drop-shadow-md md:drop-shadow-none animate-in fade-in slide-in-from-left-8 duration-700 delay-300">
+                <p className="text-sm md:text-xl font-bold text-white/80 md:text-slate-600 uppercase tracking-widest drop-shadow-md md:drop-shadow-none animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-600 fill-mode-both">
                   {t.hero.line4}
                 </p>
               </div>
 
               {/* Industry Icons Grid (2x2 on Mobile, 4x1 on Desktop) */}
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 pt-6 max-w-sm md:max-w-none">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 pt-8 max-w-sm md:max-w-none animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-800 fill-mode-both">
                 {appIcons.map((item, idx) => (
-                  <div key={idx} className="flex flex-col items-center text-center group animate-in zoom-in-50 fade-in duration-500">
-                    <div className="w-16 h-16 md:w-20 md:h-20 rounded-2xl border-2 border-white/40 md:border-slate-300 bg-white/10 md:bg-white/80 backdrop-blur-md flex items-center justify-center text-white md:text-slate-700 group-hover:border-primary group-hover:text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-lg">
+                  <div key={idx} className="flex flex-col items-center text-center group">
+                    <div className="w-16 h-16 md:w-20 md:h-20 rounded-2xl border-2 border-white/40 md:border-slate-300 bg-white/10 md:bg-white/80 backdrop-blur-md flex items-center justify-center text-white md:text-slate-700 group-hover:border-primary group-hover:text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg">
                       {React.cloneElement(item.icon as React.ReactElement, { className: "w-7 h-7 md:w-10 md:h-10" })}
                     </div>
                     <div className="mt-3 flex flex-col gap-0.5">
