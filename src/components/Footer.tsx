@@ -74,7 +74,7 @@ export function Footer() {
   };
 
   return (
-    <footer id="contact" className="bg-primary text-white pt-16 pb-8 border-t-4 border-secondary">
+    <footer id="contact" className="bg-primary text-white pt-16 pb-8 border-t-4 border-secondary" suppressHydrationWarning>
       <div className="container mx-auto px-4">
         <h2 className="text-center text-2xl font-bold uppercase mb-12 tracking-wider">{t.contact.title}</h2>
         
@@ -156,6 +156,7 @@ export function Footer() {
                 placeholder={t.contact.formMsg}
                 value={formData.message}
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                suppressHydrationWarning
               />
               <Button 
                 type="submit"

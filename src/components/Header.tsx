@@ -23,9 +23,9 @@ export function Header() {
   };
 
   const languages = [
-    { code: 'vi', label: 'VN - Tiếng Việt' },
-    { code: 'zh', label: 'CN - 中文' },
-    { code: 'en', label: 'EN - English' }
+    { code: 'vi', label: 'VN' },
+    { code: 'zh', label: 'CN' },
+    { code: 'en', label: 'EN' }
   ] as const;
 
   return (
@@ -84,39 +84,30 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Language Selector Dropdown (List format) */}
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button 
-                  variant="outline" 
-                  size="sm" 
-                  className="bg-slate-50 border-slate-200 text-xs font-bold gap-1.5 h-9 px-3"
+            {/* Language Selector (Direct Selection List) */}
+            <div className="flex items-center bg-slate-100 rounded-md p-0.5 border" suppressHydrationWarning>
+              {languages.map((item) => (
+                <Button
+                  key={item.code}
+                  variant="ghost"
+                  size="sm"
+                  onClick={() => toggleLanguage(item.code)}
+                  className={cn(
+                    "h-7 px-2.5 text-[10px] md:text-xs font-bold transition-all",
+                    lang === item.code 
+                      ? "bg-white text-primary shadow-sm" 
+                      : "text-slate-500 hover:text-primary"
+                  )}
                   suppressHydrationWarning
                 >
-                  <Globe className="w-3.5 h-3.5 text-primary" />
-                  <span className="uppercase">{lang}</span>
-                  <ChevronDown className="w-3 h-3 opacity-50" />
+                  {item.label}
                 </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-40">
-                {languages.map((item) => (
-                  <DropdownMenuItem 
-                    key={item.code}
-                    onClick={() => toggleLanguage(item.code)}
-                    className={cn(
-                      "text-xs font-bold cursor-pointer py-2.5",
-                      lang === item.code ? "bg-primary/5 text-primary" : "text-slate-600"
-                    )}
-                  >
-                    {item.label}
-                  </DropdownMenuItem>
-                ))}
-              </DropdownMenuContent>
-            </DropdownMenu>
+              ))}
+            </div>
 
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="lg:hidden">
+                <Button variant="ghost" size="icon" className="lg:hidden" suppressHydrationWarning>
                   <Menu className="w-6 h-6" />
                 </Button>
               </SheetTrigger>
