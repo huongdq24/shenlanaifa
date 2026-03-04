@@ -23,12 +23,12 @@ export function Header() {
   };
 
   const languages = [
-    { code: 'vi', label: 'VN' },
-    { code: 'zh', label: 'CN' },
-    { code: 'en', label: 'EN' }
+    { code: 'vi', label: 'Tiếng Việt' },
+    { code: 'zh', label: '中文 (Chinese)' },
+    { code: 'en', label: 'English' }
   ] as const;
 
-  const currentLangLabel = languages.find(l => l.code === lang)?.label || 'VN';
+  const currentLangLabel = languages.find(l => l.code === lang)?.label || 'Tiếng Việt';
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 animate-in fade-in slide-in-from-top duration-700" suppressHydrationWarning>
@@ -97,17 +97,18 @@ export function Header() {
                   suppressHydrationWarning
                 >
                   <Globe className="w-4 h-4 text-primary" />
-                  <span>{currentLangLabel}</span>
+                  <span className="hidden sm:inline">{currentLangLabel}</span>
+                  <span className="sm:hidden">{lang.toUpperCase()}</span>
                   <ChevronDown className="w-3 h-3 opacity-50" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-24">
+              <DropdownMenuContent align="end" className="w-40">
                 {languages.map((item) => (
                   <DropdownMenuItem
                     key={item.code}
                     onClick={() => toggleLanguage(item.code)}
                     className={cn(
-                      "flex justify-center font-bold text-xs cursor-pointer",
+                      "flex justify-start font-bold text-xs cursor-pointer px-4 py-2",
                       lang === item.code ? "text-primary bg-slate-50" : "text-slate-600"
                     )}
                   >
