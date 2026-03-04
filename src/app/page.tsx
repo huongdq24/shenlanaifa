@@ -100,6 +100,7 @@ export default function Home() {
                 { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
                 { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
                 { step: 3, data: t.advantages.three, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/4_kf2wum.webp', reverse: false },
+                { step: 4, data: t.advantages.four, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589423/5_xbnjto.png', reverse: true },
               ].map((item, idx) => (
                 <div 
                   key={item.step} 
@@ -118,25 +119,6 @@ export default function Home() {
                   </div>
                 </div>
               ))}
-
-              {/* Special 4th Advantage - Personnel Image */}
-              <div className="bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col md:flex-row border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom-12 duration-1000 fill-mode-both">
-                <div className="md:w-1/2 h-64 md:h-80 relative overflow-hidden">
-                  <Image 
-                    src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589423/5_xbnjto.png" 
-                    alt={t.advantages.four.title} 
-                    fill 
-                    className="object-cover object-top group-hover:scale-110 transition-transform duration-1000" 
-                  />
-                </div>
-                <div className="p-6 md:p-10 md:w-1/2 flex items-center gap-6">
-                  <span className="text-7xl md:text-9xl font-black text-white/20 leading-none group-hover:text-white/40 transition-colors duration-500">4</span>
-                  <div>
-                    <h3 className="font-bold text-xl mb-3 text-secondary group-hover:scale-105 transition-transform origin-left">{t.advantages.four.title}</h3>
-                    <p className="text-base text-gray-100 text-justify leading-relaxed">{t.advantages.four.desc}</p>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </section>
