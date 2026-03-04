@@ -28,6 +28,8 @@ export function Header() {
     { code: 'en', label: 'EN' }
   ] as const;
 
+  const currentLangLabel = languages.find(l => l.code === lang)?.label || 'VN';
+
   return (
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 animate-in fade-in slide-in-from-top duration-700" suppressHydrationWarning>
       <div className="container mx-auto px-4 flex items-center justify-between">
@@ -59,6 +61,7 @@ export function Header() {
             <a 
               href="tel:+84989111312" 
               className="flex items-center gap-2 text-slate-700 font-bold text-sm hover:text-primary transition-colors cursor-pointer"
+              suppressHydrationWarning
             >
               <Phone className="w-4 h-4 text-primary animate-pulse" />
               <span>0989111312</span>
@@ -84,26 +87,35 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Language Selector (Direct Selection List) */}
-            <div className="flex items-center bg-slate-100 rounded-md p-0.5 border" suppressHydrationWarning>
-              {languages.map((item) => (
-                <Button
-                  key={item.code}
-                  variant="ghost"
-                  size="sm"
-                  onClick={() => toggleLanguage(item.code)}
-                  className={cn(
-                    "h-7 px-2.5 text-[10px] md:text-xs font-bold transition-all",
-                    lang === item.code 
-                      ? "bg-white text-primary shadow-sm" 
-                      : "text-slate-500 hover:text-primary"
-                  )}
+            {/* Language Selector (Dropdown List) */}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button 
+                  variant="ghost" 
+                  size="sm" 
+                  className="gap-2 text-slate-600 hover:text-primary px-3 transition-all font-bold text-xs" 
                   suppressHydrationWarning
                 >
-                  {item.label}
+                  <Globe className="w-4 h-4 text-primary" />
+                  <span>{currentLangLabel}</span>
+                  <ChevronDown className="w-3 h-3 opacity-50" />
                 </Button>
-              ))}
-            </div>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="w-24">
+                {languages.map((item) => (
+                  <DropdownMenuItem
+                    key={item.code}
+                    onClick={() => toggleLanguage(item.code)}
+                    className={cn(
+                      "flex justify-center font-bold text-xs cursor-pointer",
+                      lang === item.code ? "text-primary bg-slate-50" : "text-slate-600"
+                    )}
+                  >
+                    {item.label}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
 
             <Sheet>
               <SheetTrigger asChild>
@@ -113,7 +125,7 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="right" className="animate-in slide-in-from-right duration-500">
                 <div className="flex flex-col gap-6 mt-10">
-                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold">
+                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold" suppressHydrationWarning>
                     <Phone className="w-5 h-5 animate-pulse" />
                     <span>0989111312</span>
                   </a>
