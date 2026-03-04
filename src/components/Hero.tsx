@@ -82,30 +82,6 @@ export function Hero() {
                   </div>
                 ))}
               </div>
-
-              {/* Action Buttons (Stacked on Mobile) */}
-              <div className="flex flex-col sm:flex-row gap-4 pt-8 md:pt-6 w-full sm:w-auto animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-700">
-                <Button 
-                  size="lg" 
-                  className="bg-primary hover:bg-primary/90 text-white font-bold h-14 md:h-12 px-10 rounded-full shadow-xl transition-all hover:scale-105 active:scale-95 text-lg md:text-base w-full sm:w-auto" 
-                  asChild 
-                  suppressHydrationWarning
-                >
-                  <a href="#products">{t.hero.ctaPrimary}</a>
-                </Button>
-                <Button 
-                  size="lg" 
-                  variant="outline" 
-                  className="bg-white/10 backdrop-blur-md border-white/60 text-white md:bg-white/50 md:border-primary md:text-primary hover:bg-primary/10 font-bold h-14 md:h-12 px-10 rounded-full shadow-md gap-2 transition-all hover:scale-105 active:scale-95 text-lg md:text-base w-full sm:w-auto" 
-                  asChild 
-                  suppressHydrationWarning
-                >
-                  <a href="#presentation-video">
-                    <Play className="w-5 h-5 md:w-4 md:h-4 fill-current" />
-                    {t.hero.ctaSecondary}
-                  </a>
-                </Button>
-              </div>
             </div>
           </div>
         </div>
