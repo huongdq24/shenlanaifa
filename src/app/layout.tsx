@@ -3,8 +3,8 @@ import './globals.css';
 import { LanguageProvider } from '@/hooks/use-translation';
 
 export const metadata: Metadata = {
-  title: 'Shenlanaifa - Giải pháp vật liệu mới hàng đầu',
-  description: 'Công ty TNHH Vật Liệu Mới Shenlanaifa chuyên nghiên cứu, sản xuất và kinh doanh sơn phủ bảo vệ bo mạch.',
+  title: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+  description: 'Công ty TNHH Vật Liệu Mới Shen Lan Ai Fa chuyên nghiên cứu, sản xuất và kinh doanh sơn phủ bảo vệ bo mạch.',
 };
 
 export default function RootLayout({
