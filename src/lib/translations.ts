@@ -22,7 +22,7 @@ export const translations = {
       subtitle: 'Xem video quy trình sản xuất và ứng dụng thực tế của Shenlanaifa',
     },
     applications: {
-      title: 'Lĩnh vực ứng dụng',
+      title: 'Ngành công nghiệp ứng dụng',
       auto: 'Điện tử ô tô',
       autoEn: 'Automotive Electronics',
       home: 'Điện gia dụng',
@@ -62,8 +62,8 @@ export const translations = {
     common: {
       brandSub: 'VẬT LIỆU MỚI',
       yearsExp: 'Năm Kinh Nghiệm',
-      certificates: 'Chứng Nhận',
-      customers: 'Khách Hàng',
+      certificates: 'Chứng nhận chất lượng',
+      customers: 'khách hàng tin chọn',
       seeDetails: 'Xem chi tiết',
       category: 'Danh mục',
       copyright: '© 2026 Công Ty TNHH Vật Liệu Mới Shenlanaifa. Bảo lưu mọi quyền.',
@@ -113,11 +113,12 @@ export const translations = {
     },
     about: {
       title: 'GIỚI THIỆU CÔNG TY',
-      titleFull: 'Công Ty TNHH Vật Liệu Mới Shenlanaifa',
-      sectionSubtitle: 'Về chúng tôi',
-      motto: 'Chuyên tâm · Nỗ lực · Đoàn kết · Quyết thắng',
-      content1: 'Công ty TNHH Vật liệu mới Shenlanaifa là doanh nghiệp công nghệ cao chuyên nghiên cứu, sản xuất và kinh doanh sơn chống ẩm, chống bụi, chống ăn mòn.',
-      content2: 'Chúng tôi sở hữu đội ngũ R&D chuyên nghiệp, hợp tác chặt chẽ với nhiều viện nghiên cứu hóa học, không ngừng nâng cao chất lượng sản phẩm.',
+      titleFull: 'Shenlanaifa New Materials Co., Ltd.',
+      sectionSubtitle: 'Nhà cung cấp giải pháp tổng thể về sơn phủ bảo vệ bo mạch ba trong một',
+      motto: 'Chuyên tâm – Nỗ lực – Đoàn kết – Quyết thắng',
+      content1: 'Công ty TNHH Vật liệu mới Shenlan Aifa Thâm Quyến là doanh nghiệp công nghệ cao chuyên nghiên cứu, sản xuất và kinh doanh sơn chống ẩm, chống bụi, chống ăn mòn.',
+      content2: 'Với năng lực cạnh tranh hàng đầu trong ngành, chúng tôi cung cấp giải pháp tổng thể về sơn ba chống. Shenlan Aifa sở hữu đội ngũ R&D chuyên nghiệp, hợp tác chặt chẽ với nhiều viện nghiên cứu hóa học trong nước, không ngừng nâng cao năng lực nghiên cứu ứng dụng và chất lượng sản phẩm.',
+      content3: 'Công ty cam kết: Đổi mới bền vững – Sản xuất chuyên nghiệp – Dịch vụ hiệu quả – Hợp tác đôi bên cùng có lợi, hướng tới trở thành thương hiệu hàng đầu toàn cầu về giải pháp sơn ba chống.',
     },
     contact: {
       title: 'Liên hệ với chúng tôi',
@@ -158,10 +159,10 @@ export const translations = {
     },
     video: {
       title: '产品介绍',
-      subtitle: '深兰爱法新材料有限公司',
+      subtitle: '观看 Shenlanaifa 产品生产流程及实际应用视频',
     },
     applications: {
-      title: '产品应用领域',
+      title: '应用领域',
       auto: '汽车电子',
       autoEn: 'Automotive Electronics',
       home: '家用电器',
@@ -201,8 +202,8 @@ export const translations = {
     common: {
       brandSub: '新材料',
       yearsExp: '年经验',
-      certificates: '项认证',
-      customers: '家客户',
+      certificates: '质量认证',
+      customers: '家客户信赖',
       seeDetails: '查看详情',
       category: '类别',
       copyright: '© 2026 深兰爱法新材料有限公司. 版权所有.',
@@ -253,10 +254,11 @@ export const translations = {
     about: {
       title: '公司简介',
       titleFull: '深兰爱法新材料有限公司',
-      sectionSubtitle: '关于我们',
+      sectionSubtitle: '三合一电路板涂层整体解决方案供应商',
       motto: '专注 · 努力 · 团结 · 决胜 · 共赢',
-      content1: '深兰爱法新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产与销售的高新技术企业。',
-      content2: '我们拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力与产品质量。',
+      content1: '深圳深兰爱法新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产与销售的高新技术企业。',
+      content2: '凭借行业领先的竞争力，我们提供三防漆整体解决方案。深兰爱法拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力与产品质量。',
+      content3: '公司承诺：持续创新 – 专业生产 – 高效服务 – 合作共赢，致力于成为全球领先的三防漆解决方案品牌。',
     },
     contact: {
       title: '联系我们',
@@ -340,8 +342,8 @@ export const translations = {
     common: {
       brandSub: 'NEW MATERIALS',
       yearsExp: 'Years Exp',
-      certificates: 'Certificates',
-      customers: 'Customers',
+      certificates: 'Quality Certificates',
+      customers: 'trusted customers',
       seeDetails: 'See details',
       category: 'Category',
       copyright: '© 2026 Shenlanaifa New Materials Co., Ltd. All rights reserved.',
@@ -392,10 +394,11 @@ export const translations = {
     about: {
       title: 'COMPANY PROFILE',
       titleFull: 'Shenlanaifa New Materials Co., Ltd.',
-      sectionSubtitle: 'About Us',
-      motto: 'Focus · Effort · Unity · Victory',
-      content1: 'Shenlanaifa New Materials Co., Ltd. is a high-tech enterprise specialized in R&D, production, and sales of moisture-proof, dust-proof, and anti-corrosion conformal coatings.',
-      content2: 'We have a professional R&D team and work closely with multiple chemical research institutes to continuously improve our quality.',
+      sectionSubtitle: 'Total Solution Provider for 3-in-1 Conformal Coating',
+      motto: 'Focus – Effort – Unity – Victory',
+      content1: 'Shenzhen Shenlanaifa New Materials Co., Ltd. is a high-tech enterprise specializing in the R&D, production, and sales of moisture-proof, dust-proof, and anti-corrosion conformal coatings.',
+      content2: 'With leading industry competitiveness, we provide total solutions for conformal coatings. Shenlanaifa has a professional R&D team and works closely with domestic chemical research institutes to continuously improve application research and product quality.',
+      content3: 'Company commitment: Sustainable innovation – Professional production – Efficient service – Win-win cooperation, aiming to become a global leading brand for conformal coating solutions.',
     },
     contact: {
       title: 'Contact Us',

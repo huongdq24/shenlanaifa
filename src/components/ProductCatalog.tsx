@@ -24,17 +24,10 @@ export function ProductCatalog() {
     { id: 'acrylic', data: t.products.acrylic }
   ];
 
-  // Robust title handling for multi-language display
-  const sectionTitle = t.about.sectionSubtitle;
-  let firstPart = sectionTitle;
-  let remainingParts = '';
-
-  // Only split if there are actual spaces (works for VI, EN)
-  if (sectionTitle.includes(' ')) {
-    const subtitleParts = sectionTitle.split(' ');
-    firstPart = subtitleParts[0];
-    remainingParts = subtitleParts.slice(1).join(' ');
-  }
+  // Logic to split the title for coloring if needed
+  const titleParts = t.about.title.split(' ');
+  const firstTitlePart = titleParts.slice(0, 2).join(' ');
+  const secondTitlePart = titleParts.slice(2).join(' ');
 
   return (
     <section id="products" className="py-16 bg-white dark:bg-slate-950 overflow-hidden">
@@ -65,26 +58,30 @@ export function ProductCatalog() {
           {/* Company Intro & Stats */}
           <div className="lg:col-span-7 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-right-8 duration-1000 fill-mode-both">
             <div className="bg-slate-50 dark:bg-slate-900 rounded-xl p-8 shadow-sm h-full border border-slate-100 dark:border-slate-800 hover:shadow-xl transition-shadow duration-500">
-              <div className="flex items-center gap-4 mb-6">
-                <div className="h-10 w-1 bg-primary rounded-full is-visible:animate-in is-visible:slide-in-from-top duration-1000"></div>
-                <div>
-                  <h2 className="text-3xl font-bold uppercase text-slate-800 dark:text-white">
-                    {firstPart} {remainingParts && <span className="text-primary">{remainingParts}</span>}
-                  </h2>
-                  <p className="text-gray-500 dark:text-gray-400 italic mt-1 font-medium">{t.about.motto}</p>
-                </div>
+              
+              {/* Main Title Section */}
+              <div className="text-center mb-8">
+                <h2 className="text-3xl md:text-4xl font-black uppercase mb-2">
+                  <span className="text-primary">{firstTitlePart}</span> <span className="text-slate-800 dark:text-white">{secondTitlePart}</span>
+                </h2>
+                <p className="text-gray-600 dark:text-gray-300 font-medium italic">{t.about.motto}</p>
               </div>
+
+              {/* Subtitle (Green) */}
+              <h3 className="text-lg md:text-xl font-bold text-primary mb-6 text-justify md:text-left">
+                {t.about.sectionSubtitle}
+              </h3>
               
-              <h3 className="text-xl font-bold text-primary mb-4 is-visible:animate-in is-visible:fade-in duration-700 delay-300">{t.about.title}</h3>
-              
-              <div className="flex flex-col md:flex-row gap-6">
-                <div className="flex-1 text-sm text-gray-600 dark:text-gray-300 leading-relaxed space-y-4 text-justify is-visible:animate-in is-visible:fade-in duration-700 delay-500">
+              <div className="flex flex-col md:flex-row gap-8">
+                {/* Text Content */}
+                <div className="flex-1 text-sm md:text-base text-gray-600 dark:text-gray-300 leading-relaxed space-y-4 text-justify">
                   <p>{t.about.content1}</p>
                   <p>{t.about.content2}</p>
-                  <p className="font-medium text-primary">{t.contact.brandDesc}</p>
+                  <p>{t.about.content3}</p>
                 </div>
                 
-                <div className="md:w-48 flex flex-col gap-4">
+                {/* Stats Vertical Green Box */}
+                <div className="md:w-56 bg-primary rounded-lg overflow-hidden flex flex-col shadow-2xl">
                   {[
                     { val: '10+', label: t.common.certificates },
                     { val: '100+', label: t.applications.title },
@@ -92,22 +89,23 @@ export function ProductCatalog() {
                   ].map((stat, i) => (
                     <div 
                       key={i} 
-                      className="bg-primary text-white p-4 rounded text-center shadow-lg hover:-translate-y-2 hover:bg-primary/90 transition-all duration-500 is-visible:animate-in is-visible:zoom-in-50 duration-500"
-                      style={{ animationDelay: `${700 + i * 150}ms` }}
+                      className={`flex-1 flex flex-col items-center justify-center p-6 text-center border-white/10 ${i !== 2 ? 'border-b' : ''}`}
                     >
-                      <div className="text-3xl font-black mb-1">{stat.val}</div>
-                      <div className="text-[10px] uppercase font-bold tracking-wider opacity-90">{stat.label}</div>
+                      <div className="text-4xl font-black text-white mb-2">{stat.val}</div>
+                      <div className="text-[11px] md:text-xs text-white/90 uppercase font-bold tracking-wider leading-tight">
+                        {stat.label}
+                      </div>
                     </div>
                   ))}
                 </div>
               </div>
 
               {/* Certificates Preview */}
-              <div className="mt-8 grid grid-cols-4 gap-2">
+              <div className="mt-8 grid grid-cols-4 gap-4">
                 {certificateImages.map((url, i) => (
                   <div 
                     key={i} 
-                    className="bg-white dark:bg-slate-800 p-1 shadow-md border border-gray-200 dark:border-gray-700 aspect-[3/4] relative overflow-hidden group/cert is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500"
+                    className="bg-white dark:bg-slate-800 p-2 shadow-md border border-gray-200 dark:border-gray-700 aspect-[3/4] relative overflow-hidden group/cert is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500"
                     style={{ animationDelay: `${1200 + (i + 1) * 100}ms` }}
                   >
                     <Image 
