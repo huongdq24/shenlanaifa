@@ -149,7 +149,7 @@ export const translations = {
       aiTool: 'AI 咨询',
     },
     hero: {
-      line1: '三防漆 (三合一电路板涂层)',
+      line1: '深兰爱法三防漆',
       line2: '研发 · 生产 · 销售',
       line3: '解决疑难问题',
       line4: '专注于产品表面防护',
@@ -210,6 +210,8 @@ export const translations = {
       experienceQuote: '专注耕耘十五载',
       deepUnderstanding: '深懂需求 · 长久合作',
       humanInteraction: '灵活的人员互动',
+      techAssuranceTitle: '技术保证 · 放心选择',
+      techAssuranceDesc: '实力雄厚，专业团队',
       heartServiceTitle: '用心服务 · 经验丰富',
       heartServiceDesc: '深谙行业，案例丰富',
       professionalEfficiencyTitle: '专业高效 · 及时响应',
