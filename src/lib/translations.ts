@@ -43,20 +43,20 @@ export const translations = {
     advantages: {
       title: 'Ưu điểm vượt trội',
       one: {
-        title: 'Chất lượng hàng đầu',
-        desc: 'Sản phẩm đạt tiêu chuẩn quốc tế, bảo vệ bo mạch tối ưu trong môi trường khắc nghiệt.'
+        title: 'Thương hiệu hạng nhất',
+        desc: 'Giá cả hạng hai'
       },
       two: {
-        title: 'Công nghệ tiên tiến',
-        desc: 'Nghiên cứu và phát triển liên tục để mang lại giải pháp phủ bề mặt hiệu quả nhất.'
+        title: 'Nhà sản xuất gốc',
+        desc: 'Định giá hợp lý'
       },
       three: {
-        title: 'Dịch vụ chuyên nghiệp',
-        desc: 'Đội ngũ kỹ thuật hỗ trợ 24/7, phản hồi nhanh chóng mọi yêu cầu của khách hàng.'
+        title: '15 năm chuyên tâm',
+        desc: 'Trong lĩnh vực sơn phủ bảo vệ bo mạch'
       },
       four: {
-        title: 'Hợp tác bền vững',
-        desc: 'Chúng tôi cam kết đồng hành lâu dài, mang lại giá trị thực cho đối tác.'
+        title: 'Sản xuất và kiểm tra tiên tiến',
+        desc: 'Đáp ứng nhu cầu của khách hàng về sơn phủ bảo vệ chất lượng cao'
       }
     },
     common: {
@@ -182,20 +182,20 @@ export const translations = {
     advantages: {
       title: '核心优势',
       one: {
-        title: '顶级品质',
-        desc: '产品达到国际标准，在严苛环境下为电路板提供最佳保护。'
+        title: '一流品牌',
+        desc: '二流价格'
       },
       two: {
-        title: '先进技术',
-        desc: '持续研发，为您提供最高效的表面涂层解决方案。'
+        title: '源头厂家',
+        desc: '合理定价'
       },
       three: {
-        title: '专业服务',
-        desc: '技术团队 24/7 提供支持，快速响应客户的各项需求。'
+        title: '15年专注',
+        desc: '深耕电路板三防漆领域'
       },
       four: {
-        title: '长久合作',
-        desc: '我们致力于长期陪伴，为合作伙伴创造真实价值。'
+        title: '先进产线与检测设备',
+        desc: '满足客户对高品质三防漆的需求'
       }
     },
     common: {
@@ -321,20 +321,20 @@ export const translations = {
     advantages: {
       title: 'Our Advantages',
       one: {
-        title: 'Top Quality',
-        desc: 'Products meet international standards, providing optimal protection in harsh environments.'
+        title: 'First-class Brand',
+        desc: 'Second-class Price'
       },
       two: {
-        title: 'Advanced Tech',
-        desc: 'Continuous R&D to bring the most effective surface coating solutions.'
+        title: 'Original Manufacturer',
+        desc: 'Fair Pricing'
       },
       three: {
-        title: 'Professional Service',
-        desc: 'Technical team available 24/7, responding quickly to all customer needs.'
+        title: '15 Years of Focus',
+        desc: 'In the field of conformal coatings'
       },
       four: {
-        title: 'Sustainable Partnership',
-        desc: 'We are committed to long-term cooperation, bringing real value to partners.'
+        title: 'Advanced Production & Testing',
+        desc: 'Meeting customer demands for high-quality protection'
       }
     },
     common: {
