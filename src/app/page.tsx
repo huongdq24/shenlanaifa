@@ -68,7 +68,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden scroll-smooth">
+    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white scroll-smooth">
       <Header />
       <main className="flex-grow">
         <Hero />

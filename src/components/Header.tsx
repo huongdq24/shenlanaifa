@@ -20,10 +20,12 @@ export function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      // Sử dụng ngưỡng 20px để kích hoạt hiệu ứng sớm và mượt hơn
-      setIsScrolled(window.scrollY > 20);
+      // Sử dụng ngưỡng 10px để Header thay đổi trạng thái ngay khi cuộn
+      setIsScrolled(window.scrollY > 10);
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
+    // Kiểm tra ngay lập tức khi mount để đảm bảo đúng trạng thái nếu trang đã được cuộn trước đó
+    handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -43,10 +45,10 @@ export function Header() {
   return (
     <header 
       className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-500 ease-in-out",
+        "fixed top-0 left-0 right-0 z-[100] w-full transition-all duration-500 ease-in-out",
         isScrolled 
-          ? "bg-white/95 backdrop-blur-md shadow-md py-2 border-b border-slate-200" 
-          : "bg-white/60 backdrop-blur-sm py-4 border-b border-transparent"
+          ? "bg-white/95 backdrop-blur-md shadow-lg py-2 border-b border-slate-200" 
+          : "bg-white/70 backdrop-blur-sm py-4 border-b border-transparent"
       )} 
       suppressHydrationWarning
     >
