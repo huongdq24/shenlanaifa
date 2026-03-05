@@ -4,7 +4,6 @@ import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { ProductCatalog } from '@/components/ProductCatalog';
 import { VideoSection } from '@/components/VideoSection';
-import { AIRecommender } from '@/components/AIRecommender';
 import { Footer } from '@/components/Footer';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
@@ -240,10 +239,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        <div className="reveal">
-          <AIRecommender />
-        </div>
 
         <section className="py-16 bg-white dark:bg-slate-950 border-t dark:border-slate-800 overflow-hidden reveal">
           <div className="container mx-auto px-4 text-center">
