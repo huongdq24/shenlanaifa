@@ -232,31 +232,31 @@ export const translations = {
       uv: {
         name: 'UV三防漆',
         code: 'UV系列涂覆胶',
-        desc: '深兰爱法UV系列涂覆胶是一种透明、低粘度、高性能的涂覆材料，满足电子行业最新要求。UV系列拥有不同粘度的全线产品，满足客户 từ 薄涂到厚涂的不同工艺需求。',
+        desc: '深兰爱法UV系列涂覆胶是一种透明、低粘度、高性能的涂覆材料，满足电子行业最新要求。UV系列拥有不同粘度的全线产品，满足客户从薄涂到厚涂的不同工艺需求。',
       },
       pu: {
         name: '聚氨酯三防漆',
         code: '聚氨酯系列涂覆胶',
-        desc: '深兰爱法聚氨酯系列涂覆胶是改性透明的高级电子保护材料，满足电子 and 机械行业最严格的要求。可在室温 and 高温下快速固化，气味低，不含苯等芳香族成分。',
+        desc: '深兰爱法聚氨酯系列涂覆胶是改性透明的高级电子保护材料，满足电子与机械行业最严格的要求。可在室温与高温下快速固化，气味低，不含苯等芳香族成分。',
       },
       silicone: {
         name: '有机硅三防漆',
         code: '有机硅系列涂覆胶',
-        desc: '深兰爱法有机硅系列涂覆胶是单组分改性材料，满足电子行业最新要求，可在室温 and 高温下快速固化。该产品适用于刷涂、喷涂 and 浸涂等多种工艺。',
+        desc: '深兰爱法有机硅系列涂覆胶是单组分改性材料，满足电子行业最新要求，可在室温与高温下快速固化。该产品适用于刷涂、喷涂与浸涂等多种工艺。',
       },
       acrylic: {
         name: '丙烯酸三防漆',
         code: '丙烯酸系列涂覆胶',
-        desc: '深兰爱法丙烯酸系列涂覆胶是透明改性材料，满足电子行业最新要求，可在室温 and 高温下快速固化. 该产品气味低，不含芳香族成分。',
+        desc: '深兰爱法丙烯酸系列涂覆胶是透明改性材料，满足电子行业最新要求，可在室温与高温下快速固化。该产品气味低，不含芳香族成分。',
       },
     },
     about: {
       title: '公司简介',
       titleFull: '深圳市深兰爱法新材料有限公司',
       sectionSubtitle: '关于我们',
-      motto: '专注 · 努力 · 团结 · 决胜',
-      content1: '深圳市深兰爱法新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产 and 销售的高新技术企业。',
-      content2: '我们拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力 and 产品质量。',
+      motto: '专注 · 努力 · 团结 · 决胜 · 共赢',
+      content1: '深圳市深兰爱法新材料有限公司是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产与销售的高新技术企业。',
+      content2: '我们拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力与产品质量。',
     },
     contact: {
       title: '联系我们',
@@ -273,7 +273,7 @@ export const translations = {
       formPhone: '电话号码',
       formMsg: '电话 / 内容 (可选)',
       formSubmit: '发送',
-      brandDesc: '全球领先的三防漆解决方案 brand。',
+      brandDesc: '全球领先的三防漆解决方案品牌。',
       validationError: '请输入邮箱或电话号码',
       success: '咨询已成功发送！',
       error: '发生错误，请稍后再试。'
@@ -400,7 +400,7 @@ export const translations = {
     contact: {
       title: 'Contact Us',
       address: 'Office Address',
-      addressText: 'No. 317 Nguyen Quyen St, Kha Le area, Vo Cuong Ward, Bac Ninh Province, Vietnam',
+      addressText: 'No. 317 Nguyen Quyen St, Kha Le area, Vo Cruong Ward, Bac Ninh Province, Vietnam',
       phone: 'Phone',
       email: 'Email',
       workHours: 'Working Hours',
