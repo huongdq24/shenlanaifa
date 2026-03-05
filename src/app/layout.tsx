@@ -9,6 +9,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'SHENLANAIFA - CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
     description: 'Chuyên nghiên cứu, sản xuất và kinh doanh sơn phủ bảo vệ bo mạch (Conformal Coating) chất lượng cao.',
+    url: 'https://www.slafvn.com/',
+    siteName: 'SHENLANAIFA',
     images: [
       {
         url: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/logo_xf8mj4.webp',
@@ -17,6 +19,7 @@ export const metadata: Metadata = {
         alt: 'Shenlanaifa Logo',
       },
     ],
+    locale: 'vi_VN',
     type: 'website',
   },
   twitter: {
