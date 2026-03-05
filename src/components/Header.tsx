@@ -20,11 +20,10 @@ export function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      // Sử dụng ngưỡng 10px để Header thay đổi trạng thái ngay khi cuộn
-      setIsScrolled(window.scrollY > 10);
+      // Thay đổi trạng thái ngay khi cuộn trang > 20px
+      setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
-    // Kiểm tra ngay lập tức khi mount để đảm bảo đúng trạng thái nếu trang đã được cuộn trước đó
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
@@ -45,7 +44,7 @@ export function Header() {
   return (
     <header 
       className={cn(
-        "fixed top-0 left-0 right-0 z-[100] w-full transition-all duration-500 ease-in-out",
+        "fixed top-0 left-0 right-0 z-40 w-full transition-all duration-700 ease-in-out",
         isScrolled 
           ? "bg-white/95 backdrop-blur-md shadow-lg py-2 border-b border-slate-200" 
           : "bg-white/70 backdrop-blur-sm py-4 border-b border-transparent"
@@ -122,7 +121,7 @@ export function Header() {
                   <ChevronDown className="w-3 h-3 opacity-50" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-48">
+              <DropdownMenuContent align="end" className="w-48 z-50">
                 {languages.map((item) => (
                   <DropdownMenuItem
                     key={item.code}
@@ -144,7 +143,7 @@ export function Header() {
                   <Menu className="w-6 h-6" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right">
+              <SheetContent side="right" className="z-50">
                 <SheetHeader className="sr-only">
                   <SheetTitle>Menu</SheetTitle>
                   <SheetDescription>Navigation</SheetDescription>
