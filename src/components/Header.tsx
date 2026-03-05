@@ -20,7 +20,8 @@ export function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      // Sử dụng ngưỡng 20px để kích hoạt hiệu ứng sớm và mượt hơn
+      setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
@@ -42,16 +43,19 @@ export function Header() {
   return (
     <header 
       className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-700 ease-in-out",
+        "sticky top-0 z-50 w-full transition-all duration-500 ease-in-out",
         isScrolled 
-          ? "bg-white/95 backdrop-blur-md shadow-lg py-2 border-b border-slate-200" 
-          : "bg-white/40 backdrop-blur-sm py-5 border-b border-transparent"
+          ? "bg-white/95 backdrop-blur-md shadow-md py-2 border-b border-slate-200" 
+          : "bg-white/60 backdrop-blur-sm py-4 border-b border-transparent"
       )} 
       suppressHydrationWarning
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
         <div className="flex items-center gap-3 group cursor-pointer">
-          <div className="relative w-10 h-10 md:w-12 md:h-12 overflow-hidden rounded-lg transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
+          <div className={cn(
+            "relative overflow-hidden rounded-lg transition-all duration-500",
+            isScrolled ? "w-8 h-8 md:w-10 md:h-10" : "w-10 h-10 md:w-12 md:h-12"
+          )}>
             <Image 
               src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/logo_xf8mj4.webp" 
               alt="Shenlanaifa Logo" 
@@ -61,10 +65,13 @@ export function Header() {
             />
           </div>
           <div className="flex flex-col">
-            <h1 className="font-black text-lg md:text-xl text-primary leading-none tracking-tight uppercase">
+            <h1 className={cn(
+              "font-black text-primary leading-none tracking-tight uppercase transition-all duration-500",
+              isScrolled ? "text-base md:text-lg" : "text-lg md:text-xl"
+            )}>
               SHENLANAIFA
             </h1>
-            <p className="text-[10px] md:text-[12px] font-bold text-primary/80 uppercase tracking-[0.2em]">
+            <p className="text-[10px] md:text-[11px] font-bold text-primary/80 uppercase tracking-[0.2em]">
               深兰爱法
             </p>
           </div>
@@ -84,7 +91,7 @@ export function Header() {
                 href={socialLinks.facebook} 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="text-primary hover:scale-125 transition-transform duration-300 hover:drop-shadow-[0_0_8px_rgba(22,101,52,0.4)]"
+                className="text-primary hover:scale-125 transition-transform duration-300"
               >
                 <Facebook className="w-5 h-5 fill-current" />
               </a>
@@ -92,7 +99,7 @@ export function Header() {
                 href={socialLinks.instagram} 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="text-primary hover:scale-125 transition-transform duration-300 hover:drop-shadow-[0_0_8px_rgba(22,101,52,0.4)]"
+                className="text-primary hover:scale-125 transition-transform duration-300"
               >
                 <Instagram className="w-5 h-5" />
               </a>
@@ -113,7 +120,7 @@ export function Header() {
                   <ChevronDown className="w-3 h-3 opacity-50" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-48 animate-in fade-in zoom-in-95 duration-200">
+              <DropdownMenuContent align="end" className="w-48">
                 {languages.map((item) => (
                   <DropdownMenuItem
                     key={item.code}
@@ -135,20 +142,20 @@ export function Header() {
                   <Menu className="w-6 h-6" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="transition-transform duration-500">
+              <SheetContent side="right">
                 <SheetHeader className="sr-only">
                   <SheetTitle>Menu</SheetTitle>
                   <SheetDescription>Navigation</SheetDescription>
                 </SheetHeader>
                 <div className="flex flex-col gap-6 mt-10">
-                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold animate-in slide-in-from-right delay-100">
-                    <Phone className="w-5 h-5 animate-float" />
+                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold">
+                    <Phone className="w-5 h-5" />
                     <span>0989111312</span>
                   </a>
                   <nav className="flex flex-col gap-4 text-lg font-bold">
-                    <a href="#products" className="hover:text-primary transition-all hover:translate-x-2 animate-in slide-in-from-right delay-200">{t.nav.products}</a>
-                    <a href="#applications" className="hover:text-primary transition-all hover:translate-x-2 animate-in slide-in-from-right delay-300">{t.nav.applications}</a>
-                    <a href="#contact" className="hover:text-primary transition-all hover:translate-x-2 animate-in slide-in-from-right delay-400">{t.nav.contact}</a>
+                    <a href="#products" className="hover:text-primary transition-all">{t.nav.products}</a>
+                    <a href="#applications" className="hover:text-primary transition-all">{t.nav.applications}</a>
+                    <a href="#contact" className="hover:text-primary transition-all">{t.nav.contact}</a>
                   </nav>
                 </div>
               </SheetContent>
