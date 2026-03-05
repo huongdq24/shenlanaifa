@@ -60,7 +60,7 @@ export const translations = {
       }
     },
     common: {
-      brandSub: 'VẬT LIỆU MỚI',
+      brandSub: '深兰爱法',
       yearsExp: 'Năm Kinh Nghiệm',
       certificates: 'Chứng nhận chất lượng',
       customers: 'khách hàng tin chọn',
@@ -200,7 +200,7 @@ export const translations = {
       }
     },
     common: {
-      brandSub: '新材料',
+      brandSub: '深兰爱法',
       yearsExp: '年经验',
       certificates: '质量认证',
       customers: '家客户信赖',
@@ -340,7 +340,7 @@ export const translations = {
       }
     },
     common: {
-      brandSub: 'NEW MATERIALS',
+      brandSub: '深兰爱法',
       yearsExp: 'Years Exp',
       certificates: 'Quality Certificates',
       customers: 'trusted customers',
