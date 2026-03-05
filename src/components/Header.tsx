@@ -20,9 +20,9 @@ export function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      setIsScrolled(window.scrollY > 50);
     };
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -42,10 +42,10 @@ export function Header() {
   return (
     <header 
       className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300",
+        "sticky top-0 z-50 w-full transition-all duration-700 ease-in-out",
         isScrolled 
-          ? "bg-white/95 backdrop-blur-md shadow-md py-2 border-b" 
-          : "bg-white/95 backdrop-blur-md py-4 border-b shadow-sm"
+          ? "bg-white/95 backdrop-blur-md shadow-lg py-2 border-b border-slate-200" 
+          : "bg-white/40 backdrop-blur-sm py-5 border-b border-transparent"
       )} 
       suppressHydrationWarning
     >

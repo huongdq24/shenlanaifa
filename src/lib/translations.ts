@@ -299,7 +299,7 @@ export const translations = {
     contact: {
       title: '联系我们',
       address: '公司地址',
-      addressText: '越南北宁省北宁市和乐坊武琼街 317 号',
+      addressText: '越南北宁省北宁市和乐坊武 Quỳnh 街 317 号',
       phone: '电话',
       email: '电子邮件',
       workHours: '工作时间',
