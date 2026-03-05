@@ -3,23 +3,26 @@ import './globals.css';
 import { LanguageProvider } from '@/hooks/use-translation';
 
 export const metadata: Metadata = {
-  title: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
-  description: 'Công ty TNHH Vật Liệu Mới Shen Lan Ai Fa chuyên nghiên cứu, sản xuất và kinh doanh sơn phủ bảo vệ bo mạch.',
+  title: 'SHENLANAIFA - CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+  description: 'Chuyên nghiên cứu, sản xuất và kinh doanh sơn phủ bảo vệ bo mạch (Conformal Coating) chất lượng cao. Giải pháp bảo vệ bề mặt sản phẩm điện tử hàng đầu tại Việt Nam.',
+  keywords: 'Shenlanaifa, sơn phủ bo mạch, conformal coating, bảo vệ bo mạch, vật liệu mới, slafvn',
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.Node;
 }>) {
   return (
     <html lang="vi" suppressHydrationWarning>
       <head>
+        <link rel="icon" href="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/logo_xf8mj4.webp" type="image/webp" />
+        <link rel="apple-touch-icon" href="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/logo_xf8mj4.webp" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
       </head>
-      <body className="font-body antialiased overflow-x-hidden" suppressHydrationWarning>
+      <body className="font-body antialiased" suppressHydrationWarning>
         <LanguageProvider>
           {children}
         </LanguageProvider>
