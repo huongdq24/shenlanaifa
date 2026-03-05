@@ -31,11 +31,10 @@ export function Header() {
   const currentLangLabel = languages.find(l => l.code === lang)?.label || 'Tiếng Việt';
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 animate-in fade-in slide-in-from-top duration-700" suppressHydrationWarning>
+    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 transition-all duration-500 animate-in fade-in slide-in-from-top-4" suppressHydrationWarning>
       <div className="container mx-auto px-4 flex items-center justify-between">
-        {/* Logo Section */}
         <div className="flex items-center gap-3 group cursor-pointer">
-          <div className="relative w-10 h-10 md:w-12 md:h-12 overflow-hidden rounded-lg transition-transform duration-500 group-hover:scale-110">
+          <div className="relative w-10 h-10 md:w-12 md:h-12 overflow-hidden rounded-lg transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
             <Image 
               src="https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/logo_xf8mj4.webp" 
               alt="Shenlanaifa Logo" 
@@ -54,16 +53,13 @@ export function Header() {
           </div>
         </div>
 
-        {/* Right Section: Contact & Socials */}
         <div className="flex items-center gap-4 md:gap-8">
-          {/* Contact Details (Desktop) */}
           <div className="hidden lg:flex items-center gap-6">
             <a 
               href="tel:+84989111312" 
-              className="flex items-center gap-2 text-slate-700 font-bold text-sm hover:text-primary transition-colors cursor-pointer"
-              suppressHydrationWarning
+              className="flex items-center gap-2 text-slate-700 font-bold text-sm hover:text-primary transition-all group"
             >
-              <Phone className="w-4 h-4 text-primary animate-pulse" />
+              <Phone className="w-4 h-4 text-primary group-hover:scale-125 transition-transform" />
               <span>0989111312</span>
             </a>
             <div className="flex items-center gap-3">
@@ -71,7 +67,7 @@ export function Header() {
                 href={socialLinks.facebook} 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="text-primary hover:scale-125 transition-transform duration-300"
+                className="text-primary hover:scale-125 transition-transform duration-300 hover:drop-shadow-[0_0_8px_rgba(22,101,52,0.4)]"
               >
                 <Facebook className="w-5 h-5 fill-current" />
               </a>
@@ -79,7 +75,7 @@ export function Header() {
                 href={socialLinks.instagram} 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="text-primary hover:scale-125 transition-transform duration-300"
+                className="text-primary hover:scale-125 transition-transform duration-300 hover:drop-shadow-[0_0_8px_rgba(22,101,52,0.4)]"
               >
                 <Instagram className="w-5 h-5" />
               </a>
@@ -87,14 +83,12 @@ export function Header() {
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Language Selector (Dropdown List) */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button 
                   variant="ghost" 
                   size="sm" 
-                  className="gap-2 text-slate-600 hover:text-primary px-3 transition-all font-bold text-xs" 
-                  suppressHydrationWarning
+                  className="gap-2 text-slate-600 hover:text-primary px-3 transition-all font-bold text-xs hover:bg-primary/5" 
                 >
                   <Globe className="w-4 h-4 text-primary" />
                   <span className="hidden sm:inline">{currentLangLabel}</span>
@@ -102,14 +96,14 @@ export function Header() {
                   <ChevronDown className="w-3 h-3 opacity-50" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-48">
+              <DropdownMenuContent align="end" className="w-48 animate-in fade-in zoom-in-95 duration-200">
                 {languages.map((item) => (
                   <DropdownMenuItem
                     key={item.code}
                     onClick={() => toggleLanguage(item.code)}
                     className={cn(
-                      "flex justify-start font-bold text-xs cursor-pointer px-4 py-2",
-                      lang === item.code ? "text-primary bg-slate-50" : "text-slate-600"
+                      "flex justify-start font-bold text-xs cursor-pointer px-4 py-2 transition-colors",
+                      lang === item.code ? "text-primary bg-primary/5" : "text-slate-600 hover:bg-slate-50"
                     )}
                   >
                     {item.label}
@@ -120,43 +114,25 @@ export function Header() {
 
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="lg:hidden" suppressHydrationWarning>
+                <Button variant="ghost" size="icon" className="lg:hidden hover:bg-primary/5 transition-colors">
                   <Menu className="w-6 h-6" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="animate-in slide-in-from-right duration-500">
+              <SheetContent side="right" className="transition-transform duration-500">
                 <SheetHeader className="sr-only">
                   <SheetTitle>Menu</SheetTitle>
-                  <SheetDescription>Navigation links for mobile users</SheetDescription>
+                  <SheetDescription>Navigation</SheetDescription>
                 </SheetHeader>
                 <div className="flex flex-col gap-6 mt-10">
-                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold" suppressHydrationWarning>
-                    <Phone className="w-5 h-5 animate-pulse" />
+                  <a href="tel:+84989111312" className="flex items-center gap-4 text-primary font-bold animate-in slide-in-from-right delay-100">
+                    <Phone className="w-5 h-5 animate-float" />
                     <span>0989111312</span>
                   </a>
-                  <nav className="flex flex-col gap-4 text-lg font-medium">
-                    <a href="#products" className="hover:text-primary transition-colors hover:translate-x-1 transition-transform">{t.nav.products}</a>
-                    <a href="#applications" className="hover:text-primary transition-colors hover:translate-x-1 transition-transform">{t.nav.applications}</a>
-                    <a href="#contact" className="hover:text-primary transition-colors hover:translate-x-1 transition-transform">{t.nav.contact}</a>
+                  <nav className="flex flex-col gap-4 text-lg font-bold">
+                    <a href="#products" className="hover:text-primary transition-all hover:translate-x-2 animate-in slide-in-from-right delay-200">{t.nav.products}</a>
+                    <a href="#applications" className="hover:text-primary transition-all hover:translate-x-2 animate-in slide-in-from-right delay-300">{t.nav.applications}</a>
+                    <a href="#contact" className="hover:text-primary transition-all hover:translate-x-2 animate-in slide-in-from-right delay-400">{t.nav.contact}</a>
                   </nav>
-                  <div className="flex items-center gap-4 pt-4 border-t">
-                    <a 
-                      href={socialLinks.facebook} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
-                      className="text-primary hover:scale-125 transition-transform"
-                    >
-                      <Facebook className="w-6 h-6" />
-                    </a>
-                    <a 
-                      href={socialLinks.instagram} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
-                      className="text-primary hover:scale-125 transition-transform"
-                    >
-                      <Instagram className="w-6 h-6" />
-                    </a>
-                  </div>
                 </div>
               </SheetContent>
             </Sheet>

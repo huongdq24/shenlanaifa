@@ -1,33 +1,34 @@
-
 'use client';
 
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { ProductCatalog } from '@/components/ProductCatalog';
 import { VideoSection } from '@/components/VideoSection';
+import { AIRecommender } from '@/components/AIRecommender';
 import { Footer } from '@/components/Footer';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
 import { ShieldCheck, Leaf, Zap, Shield, Users, EyeOff, TrendingUp } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 
 export default function Home() {
   const { t } = useTranslation();
 
   useEffect(() => {
-    // Intersection Observer for scroll animations
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
+    const observerOptions = {
+      threshold: 0.15,
+      rootMargin: '0px 0px -50px 0px'
+    };
 
-    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, observerOptions);
+
+    const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
     revealElements.forEach((el) => observer.observe(el));
 
     return () => {
@@ -67,7 +68,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden scroll-smooth" suppressHydrationWarning>
+    <div className="min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden scroll-smooth">
       <Header />
       <main className="flex-grow">
         <Hero />
@@ -80,19 +81,17 @@ export default function Home() {
           <VideoSection />
         </div>
 
-        {/* Quality quote */}
         <section className="py-12 bg-slate-50 dark:bg-slate-900 border-y dark:border-slate-800 overflow-hidden reveal">
-          <div className="container mx-auto px-4 text-center is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom-4 duration-1000">
-             <h2 className="text-xl md:text-2xl font-bold uppercase tracking-widest text-slate-800 dark:text-white">
+          <div className="container mx-auto px-4 text-center">
+             <h2 className="text-xl md:text-2xl font-bold uppercase tracking-widest text-slate-800 dark:text-white animate-pulse-soft">
                {t.common.qualityQuote}
              </h2>
           </div>
         </section>
 
-        {/* Advantages Green Section */}
-        <section className="py-24 bg-primary text-white relative reveal">
+        <section className="py-24 bg-primary text-white relative overflow-hidden">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-20 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
+            <div className="text-center mb-20 reveal">
               <h2 className="text-3xl md:text-5xl font-black uppercase mb-4 tracking-tighter">{t.about.titleFull}</h2>
               <p className="text-xl md:text-2xl text-green-200 font-medium italic opacity-90">{t.common.experienceQuote}</p>
               <div className="w-24 h-1.5 bg-secondary mx-auto mt-6 rounded-full"></div>
@@ -107,13 +106,12 @@ export default function Home() {
               ].map((item, idx) => (
                 <div 
                   key={item.step} 
-                  className={`flex flex-col ${item.reverse ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-stretch gap-0 rounded-3xl overflow-hidden bg-white/5 backdrop-blur-md border border-white/10 shadow-2xl group hover:bg-white/10 transition-all duration-700 is-visible:animate-in is-visible:fade-in ${item.reverse ? 'is-visible:slide-in-from-right-12' : 'is-visible:slide-in-from-left-12'} duration-1000 fill-mode-both`}
-                  style={{ animationDelay: `${idx * 150}ms` }}
+                  className={`flex flex-col ${item.reverse ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-stretch gap-0 rounded-3xl overflow-hidden bg-white/5 backdrop-blur-md border border-white/10 shadow-2xl group hover:bg-white/10 transition-all duration-700 ${item.reverse ? 'reveal-right' : 'reveal-left'}`}
+                  style={{ transitionDelay: `${idx * 150}ms` }}
                 >
                   <div className={`relative p-10 md:p-16 lg:w-3/5 flex flex-col justify-center ${item.reverse ? 'lg:items-end lg:text-right' : 'lg:items-start lg:text-left'}`}>
-                    {/* Header with Step Number and Title */}
                     <div className={`flex items-center gap-6 mb-8 w-full ${item.reverse ? 'lg:flex-row-reverse' : ''}`}>
-                      <span className="text-6xl md:text-9xl font-black text-secondary leading-none select-none drop-shadow-xl shrink-0">
+                      <span className="text-6xl md:text-9xl font-black text-secondary leading-none select-none drop-shadow-xl shrink-0 group-hover:scale-110 transition-transform duration-700">
                         {item.step}
                       </span>
                       <div className="h-20 w-1.5 bg-secondary hidden md:block rounded-full opacity-50"></div>
@@ -121,8 +119,6 @@ export default function Home() {
                         {item.data.title}
                       </h3>
                     </div>
-
-                    {/* Content */}
                     <div className="relative z-10 w-full">
                       <p className="text-base md:text-xl text-white leading-relaxed whitespace-pre-line font-medium text-justify">
                         {item.data.desc}
@@ -144,20 +140,19 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Application Grid */}
-        <section id="applications" className="py-20 bg-white dark:bg-slate-950 reveal">
+        <section id="applications" className="py-20 bg-white dark:bg-slate-950">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
+            <div className="text-center mb-12 reveal">
               <h2 className="text-2xl md:text-3xl font-bold uppercase text-primary mb-2">{t.applications.title}</h2>
               <p className="text-gray-500 dark:text-gray-400 italic">{t.common.deepUnderstanding}</p>
-              <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full is-visible:animate-in is-visible:zoom-in duration-1000"></div>
+              <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full"></div>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-3xl mx-auto px-4">
               {appFields.map((field, idx) => (
                 <div 
                   key={idx} 
-                  className="relative group overflow-hidden rounded-xl aspect-square shadow-lg hover:shadow-2xl transition-all duration-500 is-visible:animate-in is-visible:fade-in is-visible:zoom-in-95 duration-700 fill-mode-both border dark:border-slate-800"
-                  style={{ animationDelay: `${idx * 100}ms` }}
+                  className="relative group overflow-hidden rounded-xl aspect-square shadow-lg hover:shadow-2xl transition-all duration-500 reveal border dark:border-slate-800"
+                  style={{ transitionDelay: `${idx * 50}ms` }}
                 >
                   <Image 
                     src={field.img} 
@@ -178,12 +173,11 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Why choose us icons grid (Dark version) */}
-        <section className="py-16 bg-primary text-white border-t border-white/10 reveal">
+        <section className="py-16 bg-primary text-white border-t border-white/10">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold uppercase mb-12 relative inline-block is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
+            <h2 className="text-2xl md:text-3xl font-bold uppercase mb-12 relative inline-block reveal">
               {t.advantages.title}
-              <span className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-1/2 h-0.5 bg-secondary is-visible:animate-in is-visible:slide-in-from-left duration-1000"></span>
+              <span className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-1/2 h-0.5 bg-secondary"></span>
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 max-w-5xl mx-auto">
               {[
@@ -196,8 +190,8 @@ export default function Home() {
               ].map((item, idx) => (
                 <div 
                   key={idx} 
-                  className="flex flex-col items-center group is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500 fill-mode-both"
-                  style={{ animationDelay: `${idx * 100}ms` }}
+                  className="flex flex-col items-center group reveal"
+                  style={{ transitionDelay: `${idx * 100}ms` }}
                 >
                   <div className="mb-3 text-secondary group-hover:scale-125 group-hover:rotate-6 transition-all duration-500">
                     {item.icon}
@@ -209,10 +203,9 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Human Interaction section */}
-        <section className="py-20 bg-slate-50 dark:bg-slate-900 overflow-hidden reveal">
+        <section className="py-20 bg-slate-50 dark:bg-slate-900 overflow-hidden">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row items-center gap-12 bg-white dark:bg-slate-800 rounded-2xl p-6 md:p-8 shadow-sm max-w-5xl mx-auto is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom-12 duration-1000">
+            <div className="flex flex-col md:flex-row items-center gap-12 bg-white dark:bg-slate-800 rounded-2xl p-6 md:p-8 shadow-sm max-w-5xl mx-auto reveal">
               <div className="md:w-1/2 relative h-64 w-full md:h-80 rounded-xl overflow-hidden shadow-lg group">
                 <Image 
                   src="https://picsum.photos/seed/team/800/600" 
@@ -223,8 +216,8 @@ export default function Home() {
                 />
               </div>
               <div className="md:w-1/2 space-y-6">
-                <div className="flex items-center gap-3 text-primary is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-right duration-700">
-                  <Users className="w-8 h-8 md:w-10 md:h-10 text-primary animate-bounce" />
+                <div className="flex items-center gap-3 text-primary reveal-right">
+                  <Users className="w-8 h-8 md:w-10 md:h-10 text-primary animate-float" />
                   <h2 className="text-xl md:text-2xl font-bold uppercase text-slate-800 dark:text-white">{t.common.humanInteraction}</h2>
                 </div>
                 <ul className="space-y-4">
@@ -235,8 +228,8 @@ export default function Home() {
                   ].map((item, i) => (
                     <li 
                       key={i} 
-                      className="is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-right duration-700 fill-mode-both"
-                      style={{ animationDelay: `${400 + i * 200}ms` }}
+                      className="reveal-right"
+                      style={{ transitionDelay: `${300 + i * 150}ms` }}
                     >
                       <h4 className="font-bold text-primary group-hover:translate-x-1 transition-transform">{item.title}</h4>
                       <p className="text-sm text-gray-500">{item.desc}</p>
@@ -248,17 +241,20 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Client Brands */}
+        <div className="reveal">
+          <AIRecommender />
+        </div>
+
         <section className="py-16 bg-white dark:bg-slate-950 border-t dark:border-slate-800 overflow-hidden reveal">
           <div className="container mx-auto px-4 text-center">
-            <h3 className="text-xl font-bold text-primary mb-2 is-visible:animate-in is-visible:fade-in duration-1000">{t.common.ourClients}</h3>
-            <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8 is-visible:animate-in is-visible:fade-in duration-1000 delay-200">{t.common.lookForwardToService}</p>
-            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-700">
+            <h3 className="text-xl font-bold text-primary mb-2">{t.common.ourClients}</h3>
+            <p className="text-base md:text-lg font-bold text-slate-700 dark:text-slate-200 mb-8 opacity-80">{t.common.lookForwardToService}</p>
+            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 items-center opacity-60 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-700">
               {clientLogos.map((logo, i) => (
                 <div 
                   key={i} 
-                  className="relative h-12 md:h-16 w-full flex items-center justify-center hover:scale-110 transition-all cursor-default is-visible:animate-in is-visible:fade-in is-visible:zoom-in duration-500 fill-mode-both"
-                  style={{ animationDelay: `${i * 100}ms` }}
+                  className="relative h-12 md:h-16 w-full flex items-center justify-center hover:scale-110 transition-all cursor-default reveal"
+                  style={{ transitionDelay: `${i * 50}ms` }}
                 >
                   <Image 
                     src={logo} 

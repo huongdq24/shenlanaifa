@@ -21,6 +21,24 @@ export const translations = {
       title: 'Giới thiệu sản phẩm',
       subtitle: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
     },
+    ai: {
+      badge: 'Công cụ thông minh',
+      title: 'Tư vấn sản phẩm bằng AI',
+      description: 'Nhập yêu cầu kỹ thuật của bạn, AI của chúng tôi sẽ đề xuất loại keo phủ phù hợp nhất.',
+      appLabel: 'Mô tả ứng dụng',
+      inputPlaceholder: 'Ví dụ: Phủ bảo vệ cho mạch điều khiển máy giặt, hoạt động trong môi trường ẩm ướt...',
+      envLabel: 'Điều kiện môi trường',
+      envPlaceholder: 'Nhiệt độ, độ ẩm, hóa chất...',
+      propLabel: 'Đặc tính mong muốn',
+      propPlaceholder: 'Cách điện, nhanh khô, trong suốt...',
+      materialLabel: 'Vật liệu bề mặt',
+      materialPlaceholder: 'PCB, nhựa, kim loại...',
+      loading: 'Đang phân tích...',
+      submit: 'Nhận đề xuất ngay',
+      resultTitle: 'Đề xuất từ AI',
+      resultSubtitle: 'Dựa trên phân tích yêu cầu kỹ thuật của bạn',
+      emptyState: 'Vui lòng nhập thông tin bên trái để nhận đề xuất từ chuyên gia AI.'
+    },
     applications: {
       title: 'Ngành công nghiệp ứng dụng',
       auto: 'Điện tử ô tô',
@@ -93,7 +111,7 @@ export const translations = {
       uv: {
         name: 'KEO PHỦ UV',
         code: 'UV系列涂覆胶',
-        desc: 'Là vật liệu phủ trong suốt, độ nhớt thấp, hiệu suất cao, đáp ứng các yêu cầu môi nhất của ngành điện tử. Dòng UV có đầy đủ các loại sản phẩm với độ nhớt khác nhau.',
+        desc: 'Là vật liệu phủ trong suốt, độ nhớt thấp, hiệu suất cao, đáp ứng các yêu cầu mới nhất của ngành điện tử. Dòng UV có đầy đủ các loại sản phẩm với độ nhớt khác nhau.',
       },
       pu: {
         name: 'KEO POLYURETHANE',
@@ -160,6 +178,24 @@ export const translations = {
     video: {
       title: '产品介绍',
       subtitle: '越南深兰爱法新材料有限公司',
+    },
+    ai: {
+      badge: '智能工具',
+      title: 'AI 产品推荐',
+      description: '输入您的技术要求，我们的 AI 将为您推荐最合适的涂覆材料。',
+      appLabel: '应用描述',
+      inputPlaceholder: '例如：洗衣机控制板防护，在潮湿环境下运行...',
+      envLabel: '环境条件',
+      envPlaceholder: '温度、湿度、化学接触...',
+      propLabel: '理想性能',
+      propPlaceholder: '绝缘、快速干燥、透明...',
+      materialLabel: '表面材料',
+      materialPlaceholder: 'PCB、塑料、金属...',
+      loading: '正在分析...',
+      submit: '立即获取建议',
+      resultTitle: 'AI 推荐结果',
+      resultSubtitle: '基于您的技术要求分析',
+      emptyState: '请在左侧输入信息以获取 AI 专家的建议。'
     },
     applications: {
       title: '应用领域',
@@ -300,6 +336,24 @@ export const translations = {
     video: {
       title: 'Product Introduction',
       subtitle: 'Vietnam Shenlan Aifa New Materials Co., Ltd.',
+    },
+    ai: {
+      badge: 'Smart Tool',
+      title: 'AI Product Advisor',
+      description: 'Enter your technical requirements, and our AI will recommend the best coating solution.',
+      appLabel: 'Application Description',
+      inputPlaceholder: 'e.g., Protection for washing machine control boards in humid environments...',
+      envLabel: 'Environmental Conditions',
+      envPlaceholder: 'Temperature, humidity, chemicals...',
+      propLabel: 'Desired Properties',
+      propPlaceholder: 'Insulation, fast curing, transparent...',
+      materialLabel: 'Surface Material',
+      materialPlaceholder: 'PCB, plastic, metal...',
+      loading: 'Analyzing...',
+      submit: 'Get Recommendation',
+      resultTitle: 'AI Recommendation',
+      resultSubtitle: 'Based on your technical requirements analysis',
+      emptyState: 'Please enter information on the left to receive advice from our AI expert.'
     },
     applications: {
       title: 'Application Areas',
