@@ -134,7 +134,7 @@ export const translations = {
       titleFull: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
       sectionSubtitle: 'Nhà cung cấp giải pháp tổng thể về sơn phủ bảo vệ bo mạch ba trong một',
       motto: 'Chuyên tâm – Nỗ lực – Đoàn kết – Quyết thắng – Cùng thắng',
-      content1: 'Công ty TNHH Vật liệu mới Shen Lan Ai Fa là doanh nghiệp công nghệ cao chuyên nghiên cứu, sản xuất và kinh doanh sơn chống ẩm, chống bụi, chống ăn mòn.',
+      content1: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA là doanh nghiệp công nghệ cao chuyên nghiên cứu, sản xuất và kinh doanh sơn chống ẩm, chống bụi, chống ăn mòn.',
       content2: 'Với năng lực cạnh tranh hàng đầu trong ngành, chúng tôi cung cấp giải pháp tổng thể về sơn ba chống. Shen Lan Ai Fa sở hữu đội ngũ R&D chuyên nghiệp, hợp tác chặt chẽ với nhiều viện nghiên cứu hóa học trong nước, không ngừng nâng cao năng lực nghiên cứu ứng dụng và chất lượng sản phẩm.',
       content3: 'Công ty cam kết: Đổi mới bền vững – Sản xuất chuyên nghiệp – Dịch vụ hiệu quả – Hợp tác đôi bên cùng có lợi, hướng tới trở thành thương hiệu hàng đầu toàn cầu về giải pháp sơn ba chống.',
     },
@@ -220,7 +220,7 @@ export const translations = {
       title: '核心优势',
       one: {
         title: '一流品牌；二流价格',
-        desc: '源头厂家；合理定价\n15年专注深耕电路板三防漆领域\n先进产线与检测设备，满足客户对高品质三防漆的需求'
+        desc: '源头厂家；合理定价\n15年专注深耕电路板三防漆领域\n先进产线 with 检测设备，满足客户对高品质三防漆的需求'
       },
       two: {
         title: '强大后盾 – 安心、信任',
@@ -274,17 +274,17 @@ export const translations = {
       pu: {
         name: '聚氨酯三防漆',
         code: '聚氨酯系列涂覆胶',
-        desc: '深兰爱法聚氨酯系列涂覆胶是改性透明的高级电子保护材料，满足电子与机械行业最严格的要求。可在室温与高温下快速固化，气味低，不含苯等芳香族成分。',
+        desc: '深兰爱法聚氨酯系列涂覆胶是改性透明的高级电子保护材料，满足电子 with 机械行业最严格的要求。可在室温 with 高温下快速固化，气味低，不含苯等芳香族成分。',
       },
       silicone: {
         name: '有机硅三防漆',
         code: '有机硅系列涂覆胶',
-        desc: '深兰爱法有机硅系列涂覆胶是单组分改性材料，满足电子行业最新要求，可在室温与高温下快速固化。该产品适用于刷涂、喷涂与浸涂等多种工艺。',
+        desc: '深兰爱法有机硅系列涂覆胶是单组分改性材料，满足电子行业最新要求，可在室温 with 高温下快速固化。该产品适用于刷涂、喷涂 with 浸涂等多种工艺。',
       },
       acrylic: {
         name: '丙烯酸三防漆',
         code: '丙烯酸系列涂覆胶',
-        desc: '深兰爱法丙烯酸系列涂覆胶是透明改性材料，满足电子行业最新要求，可在室温与高温下快速固化。该产品气味低，不含芳香族成分。',
+        desc: '深兰爱法丙烯酸系列涂覆胶是透明改性材料，满足电子行业最新要求，可在室温 with 高温下快速固化。该产品气味低，不含芳香族成分。',
       },
     },
     about: {
@@ -292,7 +292,7 @@ export const translations = {
       titleFull: '越南深兰爱法新材料有限公司',
       sectionSubtitle: '三合一电路板涂层整体解决方案供应商',
       motto: '专注 · 努力 · 团结 · 决胜 · 共赢',
-      content1: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA 是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产 与 销售的高新技术企业。',
+      content1: '越南深兰爱法新材料有限公司 是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产 与 销售的高新技术企业。',
       content2: '凭借行业领先的竞争力，我们提供三防漆整体解决方案。深兰爱法拥有专业的研发团队，与国内多家化工研究院紧密合作，不断提升应用研究能力 与 产品质量。',
       content3: '公司承诺：持续创新 – 专业生产 – 高效服务 – 合作共赢，致力于成为全球领先的三防漆解决方案 brand。',
     },
@@ -450,7 +450,7 @@ export const translations = {
       titleFull: 'Vietnam Shenlan Aifa New Materials Co., Ltd.',
       sectionSubtitle: 'Total Solution Provider for 3-in-1 Conformal Coating',
       motto: 'Focus – Effort – Unity – Victory – Win-win',
-      content1: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA is a high-tech enterprise specializing in the R&D, production, and sales of moisture-proof, dust-proof, and anti-corrosion conformal coatings.',
+      content1: 'Vietnam Shenlan Aifa New Materials Co., Ltd. is a high-tech enterprise specializing in the R&D, production, and sales of moisture-proof, dust-proof, and anti-corrosion conformal coatings.',
       content2: 'With leading industry competitiveness, we provide total solutions for conformal coatings. Shenlanaifa has a professional R&D team and works closely with domestic chemical research institutes to continuously improve application research and product quality.',
       content3: 'Company commitment: Sustainable innovation – Professional production – Efficient service – Win-win cooperation, aiming to become a global leading brand for conformal coating solutions.',
     },
