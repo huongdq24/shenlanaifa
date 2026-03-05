@@ -96,7 +96,7 @@ export default function Home() {
               <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
             </div>
             
-            <div className="space-y-8 max-w-5xl mx-auto">
+            <div className="space-y-8 max-w-6xl mx-auto">
               {[
                 { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
                 { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
@@ -108,14 +108,14 @@ export default function Home() {
                   className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl is-visible:animate-in is-visible:fade-in ${item.reverse ? 'is-visible:slide-in-from-right-12' : 'is-visible:slide-in-from-left-12'} duration-1000 fill-mode-both`}
                   style={{ animationDelay: `${idx * 200}ms` }}
                 >
-                  <div className="p-6 md:p-8 md:w-1/2 flex items-start gap-4">
+                  <div className="p-8 md:p-10 md:w-1/2 flex items-start gap-4">
                     <span className="text-6xl md:text-8xl font-black text-white/20 leading-none group-hover:text-white/40 transition-colors duration-500">{item.step}</span>
-                    <div>
-                      <h3 className="font-bold text-lg mb-2 text-secondary group-hover:scale-105 transition-transform origin-left">{item.data.title}</h3>
-                      <p className="text-sm text-gray-200 text-justify leading-relaxed">{item.data.desc}</p>
+                    <div className="flex-1">
+                      <h3 className="font-bold text-xl mb-2 text-secondary group-hover:scale-105 transition-transform origin-left">{item.data.title}</h3>
+                      <p className="text-sm md:text-base text-gray-200 text-justify leading-relaxed">{item.data.desc}</p>
                     </div>
                   </div>
-                  <div className="md:w-1/2 h-48 md:h-auto relative overflow-hidden">
+                  <div className="md:w-1/2 h-64 md:h-auto relative overflow-hidden">
                     <Image src={item.img} alt={item.data.title} fill className="object-cover group-hover:scale-110 transition-transform duration-1000" />
                   </div>
                 </div>

@@ -56,7 +56,7 @@ export const translations = {
       },
       four: {
         title: 'Sản xuất và kiểm tra tiên tiến',
-        desc: 'Đáp ứng nhu cầu của khách hàng về sơn phủ bảo vệ chất lượng cao'
+        desc: 'Dây chuyền sản xuất và thiết bị kiểm tra tiên tiến, đáp ứng nhu cầu của khách hàng về sơn phủ bảo vệ chất lượng cao'
       }
     },
     common: {
@@ -195,7 +195,7 @@ export const translations = {
       },
       four: {
         title: '先进产线与检测设备',
-        desc: '满足客户对高品质三防漆的需求'
+        desc: '先进产线与检测设备，满足客户对高品质三防漆的需求'
       }
     },
     common: {
@@ -334,7 +334,7 @@ export const translations = {
       },
       four: {
         title: 'Advanced Production & Testing',
-        desc: 'Meeting customer demands for high-quality protection'
+        desc: 'Advanced production lines and testing equipment, meeting customer demands for high-quality protection'
       }
     },
     common: {
