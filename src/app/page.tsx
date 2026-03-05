@@ -89,7 +89,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Advantages Green Section - FIXED OVERLAP & NUMBERS */}
+        {/* Advantages Green Section */}
         <section className="py-24 bg-primary text-white relative reveal">
           <div className="container mx-auto px-4">
             <div className="text-center mb-20 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
@@ -111,18 +111,20 @@ export default function Home() {
                   style={{ animationDelay: `${idx * 150}ms` }}
                 >
                   <div className={`relative p-10 md:p-16 lg:w-3/5 flex flex-col justify-center ${item.reverse ? 'lg:items-end lg:text-right' : 'lg:items-start lg:text-left'}`}>
-                    {/* Background Large Number - Adjusted for visibility */}
-                    <span className="text-[12rem] md:text-[16rem] font-black text-white/20 leading-none select-none absolute top-4 left-4 md:top-8 md:left-8 pointer-events-none group-hover:text-white/30 transition-colors duration-700 z-0">
-                      {item.step}
-                    </span>
-                    
-                    {/* Content on top of number */}
-                    <div className="relative z-10 w-full">
-                      <h3 className="font-black text-2xl md:text-4xl text-secondary uppercase tracking-tighter leading-tight mb-4 group-hover:translate-x-2 transition-transform duration-500 drop-shadow-md">
+                    {/* Header with Step Number and Title */}
+                    <div className={`flex items-center gap-6 mb-8 w-full ${item.reverse ? 'lg:flex-row-reverse' : ''}`}>
+                      <span className="text-6xl md:text-9xl font-black text-secondary leading-none select-none drop-shadow-xl shrink-0">
+                        {item.step}
+                      </span>
+                      <div className="h-20 w-1.5 bg-secondary hidden md:block rounded-full opacity-50"></div>
+                      <h3 className="font-black text-2xl md:text-4xl text-white uppercase tracking-tighter leading-tight drop-shadow-md">
                         {item.data.title}
                       </h3>
-                      <div className={`w-20 h-1.5 bg-secondary mb-8 rounded-full ${item.reverse ? 'lg:ml-auto' : ''}`}></div>
-                      <p className="text-base md:text-xl text-white leading-relaxed whitespace-pre-line font-medium opacity-100 text-justify">
+                    </div>
+
+                    {/* Content */}
+                    <div className="relative z-10 w-full">
+                      <p className="text-base md:text-xl text-white leading-relaxed whitespace-pre-line font-medium text-justify">
                         {item.data.desc}
                       </p>
                     </div>
