@@ -158,7 +158,7 @@ export const translations = {
     },
     video: {
       title: '产品介绍',
-      subtitle: '观看深兰爱法产品生产流程及实际应用视频',
+      subtitle: '观看 Shenlanaifa 产品生产流程及实际应用视频',
     },
     applications: {
       title: '产品应用领域',
@@ -199,7 +199,7 @@ export const translations = {
       }
     },
     common: {
-      brandSub: '深兰爱法',
+      brandSub: '新材料',
       yearsExp: '年经验',
       certificates: '项认证',
       customers: '家客户',
