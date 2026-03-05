@@ -20,7 +20,6 @@ export function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      // Thay đổi trạng thái ngay khi cuộn trang > 20px
       setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
@@ -49,7 +48,6 @@ export function Header() {
           ? "bg-white/95 backdrop-blur-md shadow-lg py-2 border-b border-slate-200" 
           : "bg-white/70 backdrop-blur-sm py-4 border-b border-transparent"
       )} 
-      suppressHydrationWarning
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
         <div className="flex items-center gap-3 group cursor-pointer">

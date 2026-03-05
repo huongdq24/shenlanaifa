@@ -44,6 +44,7 @@ export function ScrollToProgress() {
         onClick={scrollToTop}
         className="relative flex items-center justify-center w-14 h-14 bg-white dark:bg-slate-800 rounded-full shadow-2xl hover:scale-110 transition-transform group border border-slate-100 dark:border-slate-700"
         aria-label="Back to Top"
+        suppressHydrationWarning
       >
         {/* Progress Circle (Water filling effect) */}
         <svg className="w-full h-full transform -rotate-90 absolute">

@@ -74,7 +74,7 @@ export function Footer() {
   };
 
   return (
-    <footer id="contact" className="bg-primary text-white pt-16 pb-8 border-t-4 border-secondary" suppressHydrationWarning>
+    <footer id="contact" className="bg-primary text-white pt-16 pb-8 border-t-4 border-secondary">
       <div className="container mx-auto px-4">
         <h2 className="text-center text-2xl font-bold uppercase mb-12 tracking-wider">{t.contact.title}</h2>
         
@@ -133,7 +133,6 @@ export function Footer() {
                 required
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                suppressHydrationWarning
               />
               <Input 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
@@ -141,7 +140,6 @@ export function Footer() {
                 type="email"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                suppressHydrationWarning
               />
               <Input 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none h-10" 
@@ -149,20 +147,17 @@ export function Footer() {
                 type="tel"
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                suppressHydrationWarning
               />
               <Textarea 
                 className="bg-white text-gray-800 placeholder:text-gray-400 border-none min-h-[80px]" 
                 placeholder={t.contact.formMsg}
                 value={formData.message}
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                suppressHydrationWarning
               />
               <Button 
                 type="submit"
                 disabled={loading}
                 className="w-full bg-secondary hover:bg-secondary/90 text-white font-bold h-10 shadow-lg gap-2"
-                suppressHydrationWarning
               >
                 {loading && <Loader2 className="w-4 h-4 animate-spin" />}
                 {t.contact.formSubmit}
