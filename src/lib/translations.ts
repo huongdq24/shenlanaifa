@@ -60,7 +60,7 @@ export const translations = {
       }
     },
     common: {
-      brandSub: '深蓝耐发',
+      brandSub: 'VẬT LIỆU MỚI',
       yearsExp: 'Năm Kinh Nghiệm',
       certificates: 'Chứng Nhận',
       customers: 'Khách Hàng',
@@ -336,7 +336,7 @@ export const translations = {
       }
     },
     common: {
-      brandSub: 'SHENLANAIFA',
+      brandSub: 'NEW MATERIALS',
       yearsExp: 'Years Exp',
       certificates: 'Certificates',
       customers: 'Customers',
