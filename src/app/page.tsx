@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Header } from '@/components/Header';
@@ -88,15 +89,16 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Advantages Green Section */}
-        <section className="py-20 bg-primary text-white relative reveal">
+        {/* Advantages Green Section - REDESIGNED */}
+        <section className="py-24 bg-primary text-white relative reveal">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
-              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
-              <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
+            <div className="text-center mb-20 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
+              <h2 className="text-3xl md:text-5xl font-black uppercase mb-4 tracking-tighter">{t.about.titleFull}</h2>
+              <p className="text-xl md:text-2xl text-green-200 font-medium italic opacity-90">{t.common.experienceQuote}</p>
+              <div className="w-24 h-1.5 bg-secondary mx-auto mt-6 rounded-full"></div>
             </div>
             
-            <div className="space-y-8 max-w-6xl mx-auto">
+            <div className="space-y-16 max-w-7xl mx-auto">
               {[
                 { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
                 { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
@@ -105,21 +107,31 @@ export default function Home() {
               ].map((item, idx) => (
                 <div 
                   key={item.step} 
-                  className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl is-visible:animate-in is-visible:fade-in ${item.reverse ? 'is-visible:slide-in-from-right-12' : 'is-visible:slide-in-from-left-12'} duration-1000 fill-mode-both`}
-                  style={{ animationDelay: `${idx * 200}ms` }}
+                  className={`flex flex-col ${item.reverse ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-stretch gap-0 rounded-3xl overflow-hidden bg-white/5 backdrop-blur-md border border-white/10 shadow-2xl group hover:bg-white/10 transition-all duration-700 is-visible:animate-in is-visible:fade-in ${item.reverse ? 'is-visible:slide-in-from-right-12' : 'is-visible:slide-in-from-left-12'} duration-1000 fill-mode-both`}
+                  style={{ animationDelay: `${idx * 150}ms` }}
                 >
-                  <div className={`p-8 md:p-12 md:w-1/2 flex items-start gap-6 ${item.reverse ? 'md:justify-end md:text-right' : 'md:justify-start md:text-left'}`}>
-                    <div className={`flex flex-col gap-2 ${item.reverse ? 'items-end' : 'items-start'}`}>
-                       <span className="text-7xl md:text-9xl font-black text-white/30 leading-none group-hover:text-white/50 transition-colors duration-500 mb-2">{item.step}</span>
-                       <div className="flex-1">
-                        <h3 className="font-bold text-xl md:text-2xl mb-4 text-secondary group-hover:scale-105 transition-all duration-500 origin-left uppercase tracking-tight">{item.data.title}</h3>
-                        <p className="text-sm md:text-base text-gray-200 text-justify leading-relaxed whitespace-pre-line font-medium">{item.data.desc}</p>
-                      </div>
+                  <div className={`p-10 md:p-16 lg:w-3/5 flex flex-col justify-center ${item.reverse ? 'lg:items-end lg:text-right' : 'lg:items-start lg:text-left'}`}>
+                    <div className="relative mb-6">
+                       <span className="text-9xl md:text-[12rem] font-black text-white/10 leading-none select-none absolute -top-12 -left-4 pointer-events-none group-hover:text-white/20 transition-colors duration-700">
+                        {item.step}
+                       </span>
+                       <h3 className="relative font-black text-2xl md:text-4xl text-secondary uppercase tracking-tighter leading-tight mb-6 group-hover:translate-x-2 transition-transform duration-500">
+                        {item.data.title}
+                       </h3>
                     </div>
+                    <div className={`w-20 h-1 bg-secondary mb-8 rounded-full ${item.reverse ? 'lg:ml-auto' : ''}`}></div>
+                    <p className="text-base md:text-xl text-gray-100 leading-relaxed whitespace-pre-line font-medium opacity-90 text-justify">
+                      {item.data.desc}
+                    </p>
                   </div>
-                  <div className="md:w-1/2 h-80 md:h-auto relative overflow-hidden">
-                    <Image src={item.img} alt={item.data.title} fill className="object-cover group-hover:scale-110 transition-transform duration-1000" />
-                    <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500"></div>
+                  <div className="lg:w-2/5 min-h-[400px] relative overflow-hidden">
+                    <Image 
+                      src={item.img} 
+                      alt={item.data.title} 
+                      fill 
+                      className="object-cover group-hover:scale-110 transition-transform duration-[2000ms] ease-out" 
+                    />
+                    <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-700"></div>
                   </div>
                 </div>
               ))}
