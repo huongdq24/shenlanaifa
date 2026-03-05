@@ -1,4 +1,3 @@
-
 'use client';
 
 import { Header } from '@/components/Header';
@@ -93,7 +92,7 @@ export default function Home() {
         <section className="py-20 bg-primary text-white relative reveal">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
-              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.common.qualityQuote}</h2>
+              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
               <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
             </div>
             
