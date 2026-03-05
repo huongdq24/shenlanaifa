@@ -84,7 +84,7 @@ export function Footer() {
             <h3 className="font-bold text-lg uppercase border-b border-white/20 pb-2 mb-4 inline-block">{t.contact.address}</h3>
             
             <a 
-              href="https://www.google.com/maps/search/?api=1&query=317+Nguyễn+Quyền,+Khu+Khả+Lễ,+Võ+Cường,+Bắc+Ninh" 
+              href="https://www.google.com/maps/search/?api=1&query=317+Nguyễn+Quyền,+Võ+Cường,+Thành+phố+Bắc+Ninh" 
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-start gap-3 text-sm text-green-100 hover:text-white transition-colors group"
