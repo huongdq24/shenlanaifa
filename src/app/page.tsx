@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Header } from '@/components/Header';
@@ -101,7 +102,7 @@ export default function Home() {
                 { step: 1, data: t.advantages.one, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772544247/2_ekwc5s.png', reverse: false },
                 { step: 2, data: t.advantages.two, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/3_y3otoo.webp', reverse: true },
                 { step: 3, data: t.advantages.three, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/4_kf2wum.webp', reverse: false },
-                { step: 4, data: t.advantages.four, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772589423/5_xbnjto.png', reverse: true },
+                { step: 4, data: t.advantages.four, img: 'https://res.cloudinary.com/dqhgnzmtk/image/upload/v1772539876/5_ntymn3.webp', reverse: true },
               ].map((item, idx) => (
                 <div 
                   key={item.step} 
