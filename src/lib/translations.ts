@@ -43,20 +43,20 @@ export const translations = {
     advantages: {
       title: 'Ưu điểm vượt trội',
       one: {
-        title: 'Thương hiệu hạng nhất',
-        desc: 'Giá cả hạng hai'
+        title: 'Thương hiệu hạng nhất; Giá cả hạng hai',
+        desc: 'Nhà sản xuất gốc; Định giá hợp lý\n15 năm chuyên tâm trong lĩnh vực sơn phủ bảo vệ bo mạch\nDây chuyền sản xuất và thiết bị kiểm tra tiên tiến, đáp ứng nhu cầu của khách hàng về sơn phủ bảo vệ chất lượng cao'
       },
       two: {
-        title: 'Nhà sản xuất gốc',
-        desc: 'Định giá hợp lý'
+        title: 'Hậu thuẫn vững chắc – An tâm, tin tưởng',
+        desc: 'Doanh nghiệp công nghệ cao cấp quốc gia, sản xuất tại khu công nghiệp hóa chất trọng điểm cấp tỉnh.\nSở hữu đội ngũ tiến sĩ vật liệu mới du học nước ngoài, thuộc thế hệ tiên phong trong ngành.\nĐối tác tin cậy, cung cấp sơn phủ bảo vệ cho nhiều tập đoàn trong Top 500 thế giới và các thương hiệu lớn như: BYD Auto, Emerson Network Power, Vertiv, Flextronics, Hua Mei Yi Da, Xu Ji Electr,...'
       },
       three: {
-        title: '15 năm chuyên tâm',
-        desc: 'Trong lĩnh vực sơn phủ bảo vệ bo mạch'
+        title: 'Công nghệ tiên tiến – Chất lượng đảm bảo',
+        desc: 'Sở hữu nhiều công nghệ sáng chế độc quyền, đội ngũ R&D hơn 10 người cùng phòng thí nghiệm độc lập.\nĐạt chứng nhận hệ thống quản lý chất lượng ISO9001 và quản lý môi trường ISO14001.\nDây chuyền sản xuất và thiết bị kiểm tra tiên tiến, đáp ứng nhu cầu của khách hàng về sơn phủ bảo vệ chất lượng cao'
       },
       four: {
-        title: 'Sản xuất và kiểm tra tiên tiến',
-        desc: 'Dây chuyền sản xuất và thiết bị kiểm tra tiên tiến, đáp ứng nhu cầu của khách hàng về sơn phủ bảo vệ chất lượng cao'
+        title: 'Phản hồi nhanh chóng – Dịch vụ hậu mãi tận tâm',
+        desc: 'Hệ thống logistics và dịch vụ hậu mãi hoàn chỉnh, giúp khách hàng hoàn toàn yên tâm.\nĐội ngũ chăm sóc khách hàng phản hồi trong vòng 1 phút, hỗ trợ trực tuyến 24/7.\nĐội ngũ kỹ sư chuyên nghiệp cung cấp dịch vụ tư vấn kỹ thuật 1 kèm 1 tận tình như “người đồng hành”'
       }
     },
     common: {
@@ -182,20 +182,20 @@ export const translations = {
     advantages: {
       title: '核心优势',
       one: {
-        title: '一流品牌',
-        desc: '二流价格'
+        title: '一流品牌；二流价格',
+        desc: '源头厂家；合理定价\n15年专注深耕电路板三防漆领域\n先进产线与检测设备，满足客户对高品质三防漆的需求'
       },
       two: {
-        title: '源头厂家',
-        desc: '合理定价'
+        title: '强大后盾 – 安心、信任',
+        desc: '国家高新技术企业，在省级重点化工园区生产。\n拥有海外留学归来的新材料博士团队，行业先锋。\n可靠合作伙伴，为比亚迪、艾默生、维谛、伟创力等全球500强及各大品牌提供保护。'
       },
       three: {
-        title: '15年专注',
-        desc: '深耕电路板三防漆领域'
+        title: '先进技术 – 质量保证',
+        desc: '拥有多项专利技术，10人以上研发团队及独立实验室。\n通过ISO9001质量管理体系及ISO14001环境管理体系认证。\n先进生产及检测设备，确保高品质产出。'
       },
       four: {
-        title: '先进产线与检测设备',
-        desc: '先进产线与检测设备，满足客户对高品质三防漆的需求'
+        title: '快速响应 – 贴心售后',
+        desc: '完善的物流及售后体系，让客户全程无忧。\n客服团队1分钟内响应，24/7在线支持。\n专业工程师提供1对1技术咨询，如“同行者”般贴心。'
       }
     },
     common: {
@@ -321,20 +321,20 @@ export const translations = {
     advantages: {
       title: 'Our Advantages',
       one: {
-        title: 'First-class Brand',
-        desc: 'Second-class Price'
+        title: 'First-class Brand; Second-class Price',
+        desc: 'Original Manufacturer; Fair Pricing\n15 Years of Focus in conformal coatings\nAdvanced production lines and testing equipment, meeting customer demands'
       },
       two: {
-        title: 'Original Manufacturer',
-        desc: 'Fair Pricing'
+        title: 'Strong Support – Peace of Mind, Trust',
+        desc: 'National high-tech enterprise, producing in key industrial parks.\nExpert R&D team with overseas PhDs, industry pioneers.\nReliable partner for Fortune 500 brands like BYD, Emerson, Vertiv, Flextronics, etc.'
       },
       three: {
-        title: '15 Years of Focus',
-        desc: 'In the field of conformal coatings'
+        title: 'Advanced Tech – Quality Guaranteed',
+        desc: 'Multiple patented technologies, 10+ R&D staff and independent labs.\nCertified by ISO9001 and ISO14001 systems.\nAdvanced production and testing facilities ensure high-quality output.'
       },
       four: {
-        title: 'Advanced Production & Testing',
-        desc: 'Advanced production lines and testing equipment, meeting customer demands for high-quality protection'
+        title: 'Quick Response – Heartfelt Service',
+        desc: 'Complete logistics and after-sales system.\nCustomer service responds within 1 minute, 24/7 online support.\nProfessional engineers providing 1-on-1 technical consultation.'
       }
     },
     common: {

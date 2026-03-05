@@ -92,7 +92,7 @@ export default function Home() {
         <section className="py-20 bg-primary text-white relative reveal">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 is-visible:animate-in is-visible:fade-in is-visible:slide-in-from-bottom duration-700">
-              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.about.titleFull}</h2>
+              <h2 className="text-2xl md:text-4xl font-bold uppercase mb-2">{t.common.qualityQuote}</h2>
               <p className="text-lg md:text-xl text-green-100 font-light">{t.common.experienceQuote}</p>
             </div>
             
@@ -108,15 +108,18 @@ export default function Home() {
                   className={`bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden flex flex-col ${item.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} border border-white/20 group hover:bg-white/20 transition-all duration-500 hover:shadow-2xl is-visible:animate-in is-visible:fade-in ${item.reverse ? 'is-visible:slide-in-from-right-12' : 'is-visible:slide-in-from-left-12'} duration-1000 fill-mode-both`}
                   style={{ animationDelay: `${idx * 200}ms` }}
                 >
-                  <div className="p-8 md:p-10 md:w-1/2 flex items-start gap-4">
-                    <span className="text-6xl md:text-8xl font-black text-white/20 leading-none group-hover:text-white/40 transition-colors duration-500">{item.step}</span>
-                    <div className="flex-1">
-                      <h3 className="font-bold text-xl mb-2 text-secondary group-hover:scale-105 transition-transform origin-left">{item.data.title}</h3>
-                      <p className="text-sm md:text-base text-gray-200 text-justify leading-relaxed">{item.data.desc}</p>
+                  <div className={`p-8 md:p-12 md:w-1/2 flex items-start gap-6 ${item.reverse ? 'md:justify-end md:text-right' : 'md:justify-start md:text-left'}`}>
+                    <div className={`flex flex-col gap-2 ${item.reverse ? 'items-end' : 'items-start'}`}>
+                       <span className="text-7xl md:text-9xl font-black text-white/30 leading-none group-hover:text-white/50 transition-colors duration-500 mb-2">{item.step}</span>
+                       <div className="flex-1">
+                        <h3 className="font-bold text-xl md:text-2xl mb-4 text-secondary group-hover:scale-105 transition-all duration-500 origin-left uppercase tracking-tight">{item.data.title}</h3>
+                        <p className="text-sm md:text-base text-gray-200 text-justify leading-relaxed whitespace-pre-line font-medium">{item.data.desc}</p>
+                      </div>
                     </div>
                   </div>
-                  <div className="md:w-1/2 h-64 md:h-auto relative overflow-hidden">
+                  <div className="md:w-1/2 h-80 md:h-auto relative overflow-hidden">
                     <Image src={item.img} alt={item.data.title} fill className="object-cover group-hover:scale-110 transition-transform duration-1000" />
+                    <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500"></div>
                   </div>
                 </div>
               ))}
@@ -132,7 +135,6 @@ export default function Home() {
               <p className="text-gray-500 dark:text-gray-400 italic">{t.common.deepUnderstanding}</p>
               <div className="w-24 h-1 bg-secondary mx-auto mt-4 rounded-full is-visible:animate-in is-visible:zoom-in duration-1000"></div>
             </div>
-            {/* Using max-w-3xl (768px) to make images around ~240-300px on desktop for higher sharpness */}
             <div className="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-3xl mx-auto px-4">
               {appFields.map((field, idx) => (
                 <div 
@@ -148,7 +150,6 @@ export default function Home() {
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-700" 
                     data-ai-hint={field.hint}
                   />
-                  {/* Adjusted positioning to center text within the blue bar (pb-[14%]) */}
                   <div className="absolute inset-0 flex items-end justify-center pb-[20.5%] pointer-events-none">
                     <span className="text-white font-black text-[10px] md:text-xs text-center px-3 uppercase tracking-wider drop-shadow-md group-hover:scale-110 transition-transform duration-500">
                       {field.title}
