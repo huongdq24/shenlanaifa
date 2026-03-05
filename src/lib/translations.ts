@@ -19,7 +19,7 @@ export const translations = {
     },
     video: {
       title: 'Giới thiệu sản phẩm',
-      subtitle: '越南深兰爱法新材料有限公司 / Vietnam Shenlan Aifa New Materials Co., Ltd. / CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+      subtitle: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
     },
     ai: {
       badge: 'Công cụ thông minh',
@@ -131,7 +131,7 @@ export const translations = {
     },
     about: {
       title: 'GIỚI THIỆU CÔNG TY',
-      titleFull: '越南深兰爱法新材料有限公司 / Vietnam Shenlan Aifa New Materials Co., Ltd. / CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+      titleFull: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
       sectionSubtitle: 'Nhà cung cấp giải pháp tổng thể về sơn phủ bảo vệ bo mạch ba trong một',
       motto: 'Chuyên tâm – Nỗ lực – Đoàn kết – Quyết thắng – Cùng thắng',
       content1: 'Công ty TNHH Vật liệu mới Shen Lan Ai Fa là doanh nghiệp công nghệ cao chuyên nghiên cứu, sản xuất và kinh doanh sơn chống ẩm, chống bụi, chống ăn mòn.',
@@ -177,7 +177,7 @@ export const translations = {
     },
     video: {
       title: '产品介绍',
-      subtitle: '越南深兰爱法新材料有限公司 / Vietnam Shenlan Aifa New Materials Co., Ltd. / CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+      subtitle: '越南深兰爱法新材料有限公司',
     },
     ai: {
       badge: '智能工具',
@@ -289,7 +289,7 @@ export const translations = {
     },
     about: {
       title: '公司简介',
-      titleFull: '越南深兰爱法新材料有限公司 / Vietnam Shenlan Aifa New Materials Co., Ltd. / CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+      titleFull: '越南深兰爱法新材料有限公司',
       sectionSubtitle: '三合一电路板涂层整体解决方案供应商',
       motto: '专注 · 努力 · 团结 · 决胜 · 共赢',
       content1: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA 是一家专业从事防潮、防尘、防腐蚀三防漆研发、生产 与 销售的高新技术企业。',
@@ -335,7 +335,7 @@ export const translations = {
     },
     video: {
       title: 'Product Introduction',
-      subtitle: '越南深兰爱法新材料有限公司 / Vietnam Shenlan Aifa New Materials Co., Ltd. / CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+      subtitle: 'Vietnam Shenlan Aifa New Materials Co., Ltd.',
     },
     ai: {
       badge: 'Smart Tool',
@@ -447,7 +447,7 @@ export const translations = {
     },
     about: {
       title: 'COMPANY PROFILE',
-      titleFull: '越南深兰爱法新材料有限公司 / Vietnam Shenlan Aifa New Materials Co., Ltd. / CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA',
+      titleFull: 'Vietnam Shenlan Aifa New Materials Co., Ltd.',
       sectionSubtitle: 'Total Solution Provider for 3-in-1 Conformal Coating',
       motto: 'Focus – Effort – Unity – Victory – Win-win',
       content1: 'CÔNG TY TNHH VẬT LIỆU MỚI SHEN LAN AI FA is a high-tech enterprise specializing in the R&D, production, and sales of moisture-proof, dust-proof, and anti-corrosion conformal coatings.',
