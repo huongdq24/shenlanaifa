@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/hooks/use-translation';
 import { Button } from '@/components/ui/button';
@@ -16,6 +16,15 @@ import { cn } from '@/lib/utils';
 
 export function Header() {
   const { t, lang, toggleLanguage } = useTranslation();
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const socialLinks = {
     facebook: "https://www.facebook.com/people/S%C6%A1n-Ph%E1%BB%A7-B%E1%BA%A3o-V%E1%BB%87-Bo-M%E1%BA%A1ch-Shenlan-Aifa/61566172888573/",
@@ -31,7 +40,15 @@ export function Header() {
   const currentLangLabel = languages.find(l => l.code === lang)?.label || 'Tiếng Việt';
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b shadow-sm py-3 transition-all duration-500 animate-in fade-in slide-in-from-top-4" suppressHydrationWarning>
+    <header 
+      className={cn(
+        "sticky top-0 z-50 w-full transition-all duration-300",
+        isScrolled 
+          ? "bg-white/95 backdrop-blur-md shadow-md py-2 border-b" 
+          : "bg-white/95 backdrop-blur-md py-4 border-b shadow-sm"
+      )} 
+      suppressHydrationWarning
+    >
       <div className="container mx-auto px-4 flex items-center justify-between">
         <div className="flex items-center gap-3 group cursor-pointer">
           <div className="relative w-10 h-10 md:w-12 md:h-12 overflow-hidden rounded-lg transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
@@ -48,7 +65,7 @@ export function Header() {
               SHENLANAIFA
             </h1>
             <p className="text-[10px] md:text-[12px] font-bold text-primary/80 uppercase tracking-[0.2em]">
-              {t.common.brandSub}
+              深兰爱法
             </p>
           </div>
         </div>

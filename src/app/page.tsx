@@ -5,6 +5,7 @@ import { Hero } from '@/components/Hero';
 import { ProductCatalog } from '@/components/ProductCatalog';
 import { VideoSection } from '@/components/VideoSection';
 import { Footer } from '@/components/Footer';
+import { ScrollToProgress } from '@/components/ScrollToProgress';
 import { useTranslation } from '@/hooks/use-translation';
 import Image from 'next/image';
 import { ShieldCheck, Leaf, Zap, Shield, Users, EyeOff, TrendingUp } from 'lucide-react';
@@ -110,7 +111,7 @@ export default function Home() {
                 >
                   <div className={`relative p-10 md:p-16 lg:w-3/5 flex flex-col justify-center ${item.reverse ? 'lg:items-end lg:text-right' : 'lg:items-start lg:text-left'}`}>
                     <div className={`flex items-center gap-6 mb-8 w-full ${item.reverse ? 'lg:flex-row-reverse' : ''}`}>
-                      <span className="text-6xl md:text-9xl font-black text-secondary leading-none select-none drop-shadow-xl shrink-0 group-hover:scale-110 transition-transform duration-700">
+                      <span className="text-6xl md:text-9xl font-black text-secondary/30 leading-none select-none drop-shadow-xl shrink-0 group-hover:text-secondary transition-colors duration-700">
                         {item.step}
                       </span>
                       <div className="h-20 w-1.5 bg-secondary hidden md:block rounded-full opacity-50"></div>
@@ -264,6 +265,7 @@ export default function Home() {
         </section>
       </main>
       <Footer />
+      <ScrollToProgress />
     </div>
   );
 }
