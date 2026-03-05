@@ -20,6 +20,7 @@ export function Hero() {
   return (
     <section className="relative w-full overflow-hidden" suppressHydrationWarning>
       <div className="relative w-full h-[750px] md:h-[700px] lg:h-[800px]">
+        {/* PC Banner */}
         <div className="hidden md:block absolute inset-0 animate-in fade-in zoom-in-110 duration-[2000ms]">
           <Image 
             src={pcBanner} 
@@ -29,6 +30,7 @@ export function Hero() {
             priority
           />
         </div>
+        {/* Mobile Banner */}
         <div className="block md:hidden absolute inset-0 animate-in fade-in zoom-in-110 duration-[2000ms]">
           <Image 
             src={mobileBanner} 
@@ -40,7 +42,8 @@ export function Hero() {
           <div className="absolute inset-0 bg-slate-900/40 md:hidden" />
         </div>
 
-        <div className="absolute inset-0 flex items-start md:items-center pt-10 md:pt-0">
+        {/* Content Overlay */}
+        <div className="absolute inset-0 flex items-start md:items-center pt-28 md:pt-0">
           <div className="container mx-auto px-6 h-full flex flex-col justify-start md:justify-center">
             <div className="max-w-3xl space-y-4 md:space-y-6">
               <div className="space-y-2">
@@ -58,6 +61,7 @@ export function Hero() {
                 </p>
               </div>
 
+              {/* Quick Icons */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 pt-8 max-w-sm md:max-w-none animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-800 fill-mode-both">
                 {appIcons.map((item, idx) => (
                   <div key={idx} className="flex flex-col items-center text-center group">
