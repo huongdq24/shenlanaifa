@@ -95,7 +95,7 @@ export const translations = {
       heartServiceDesc: 'Hiểu rõ ngành nghề, nhiều dự án đã thực hiện',
       professionalEfficiencyTitle: 'Chuyên nghiệp - Phản hồi kịp thời',
       professionalEfficiencyDesc: 'Tiết kiệm thời gian, hỗ trợ khách hàng 24/7',
-      ourClients: 'Khách hàng chúng tôi phục vụ',
+      ourClients: 'Chúng tôi đang phục vụ khách hàng',
       lookForwardToService: 'Mong đợi được phục vụ quý khách',
       transparentLabel: 'Không màu, trong suốt',
       protectChips: 'Bảo vệ chip điện tử',
@@ -194,7 +194,7 @@ export const translations = {
       loading: '正在分析...',
       submit: '立即获取建议',
       resultTitle: 'AI 推荐结果',
-      resultSubtitle: '基于您的技术要求分析',
+      resultSubtitle: '基于您的技术要求 analysis',
       emptyState: '请在左侧输入信息以获取 AI 专家的建议。'
     },
     applications: {
