@@ -288,7 +288,7 @@ export const translations = {
       aiTool: 'AI Advisor',
     },
     hero: {
-      line1: '3-IN-1 CONFORMAL COATING',
+      line1: 'SHENLANAIFA CONFORMAL COATING',
       line2: 'RESEARCH · PRODUCTION · SALES',
       line3: 'SOLVING CHALLENGES',
       line4: 'SPECIALIZING IN SURFACE PROTECTION',
